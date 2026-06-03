@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI世代：從政治哲學反思人工智慧的衝擊 | The Political Philosophy of AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1a365d 0%, #2c5282 40%, #2b6cb0 70%, #3182ce 100%);
+      color: white;
+      padding: 4rem 0 3rem;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.2rem; font-weight: 800; line-height: 1.4; margin-bottom: 0.5rem; }
+    .hero .en-title { font-size: 1.1rem; font-weight: 300; opacity: 0.85; margin-bottom: 0.5rem; }
+    .hero .author { font-size: 0.95rem; opacity: 0.7; margin-top: 1rem; }
+    .chapter-grid { display: grid; gap: 1rem; margin: 2rem 0; }
+    .chapter-link {
+      display: block;
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+      transition: all 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .chapter-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      border-color: var(--primary-light);
+    }
+    .chapter-link .ch-num {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+    .chapter-link .ch-title-zh {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.2rem;
+    }
+    .chapter-link .ch-title-en {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+    .chapter-link .ch-desc {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+    .chapter-link::after {
+      content: '→';
+      position: absolute;
+      right: 1.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.3rem;
+      color: var(--primary-light);
+      opacity: 0;
+      transition: all 0.25s;
+    }
+    .chapter-link:hover::after { opacity: 1; right: 1.2rem; }
+    .intro-text {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      padding: 1rem 0;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 1.6rem; }
+      .chapter-link { padding: 1.2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-title">
+        <span class="lang-zh">AI世代 — 互動式教材</span>
+        <span class="lang-en">Philosophy of AI — Interactive Textbook</span>
+      </a>
+      <button class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>
+        <span class="lang-zh">AI世代：從政治哲學反思人工智慧的衝擊</span>
+        <span class="lang-en">The Political Philosophy of AI: An Introduction</span>
+      </h1>
+      <div class="en-title">
+        <span class="lang-zh">The Political Philosophy of AI: An Introduction</span>
+        <span class="lang-en">AI世代：從政治哲學反思人工智慧的衝擊</span>
+      </div>
+      <div class="author">
+        <span class="lang-zh">馬克．科克爾柏格 (Mark Coeckelbergh) 著 ｜ 鄭楷立 譯</span>
+        <span class="lang-en">by Mark Coeckelbergh ｜ Chinese translation by Cheng Kai-Li</span>
+      </div>
+      <div class="author" style="margin-top:0.5rem; opacity:0.6; font-size:0.85rem;">
+        <span class="lang-zh">互動式課程教材</span>
+        <span class="lang-en">Interactive Course Companion</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" style="padding-top: 1.5rem; padding-bottom: 2rem;">
+    <div class="intro-text">
+      <p class="lang-zh">本互動式教材根據 Mark Coeckelbergh《AI世代：從政治哲學反思人工智慧的衝擊》一書編製，涵蓋全書七個章節的核心概念、理論分析與實際案例。每章附有隨機練習題，幫助同學鞏固學習成果。</p>
+      <p class="lang-en">This interactive companion is based on Mark Coeckelbergh's <em>The Political Philosophy of AI: An Introduction</em>, covering core concepts, theoretical analyses, and real-world cases across all seven chapters. Each chapter includes randomized quiz questions to help reinforce your learning.</p>
+    </div>
+
+    <div class="chapter-grid">
+      <a href="chapters/ch1-introduction.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第一章</span>
+          <span class="lang-en">Chapter 1</span>
+        </div>
+        <div class="ch-title-zh lang-zh">導論</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Introduction</div>
+        <div class="ch-desc">
+          <span class="lang-zh">為何人工智慧是政治議題？科技與政治的關係、本書架構與核心問題意識。</span>
+          <span class="lang-en">Why is AI a political issue? The relationship between technology and politics, the book's structure, and core questions.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch2-freedom.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第二章</span>
+          <span class="lang-en">Chapter 2</span>
+        </div>
+        <div class="ch-title-zh lang-zh">自由：人工智慧的操控與機器人奴役</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Freedom: Manipulation by AI and Robot Slavery</div>
+        <div class="ch-desc">
+          <span class="lang-zh">消極自由與積極自由、自主性、推力與操控、演算法的自由威脅、機器人奴役的倫理。</span>
+          <span class="lang-en">Negative and positive freedom, autonomy, nudging and manipulation, algorithmic threats to freedom, ethics of robot slavery.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch3-equality-justice.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第三章</span>
+          <span class="lang-en">Chapter 3</span>
+        </div>
+        <div class="ch-title-zh lang-zh">平等與正義：由人工智慧所造成的偏見與歧視</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Equality and Justice: Bias and Discrimination by AI</div>
+        <div class="ch-desc">
+          <span class="lang-zh">演算法偏見、數位落差、分配正義、資料正義、結構性不平等與AI的關係。</span>
+          <span class="lang-en">Algorithmic bias, digital divide, distributive justice, data justice, structural inequality and AI.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch4-democracy.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第四章</span>
+          <span class="lang-en">Chapter 4</span>
+        </div>
+        <div class="ch-title-zh lang-zh">民主：同溫層效應與機器極權主義</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Democracy: Echo Chambers and Machine Totalitarianism</div>
+        <div class="ch-desc">
+          <span class="lang-zh">同溫層與過濾氣泡、假新聞、民主理論、數位民主、極權主義的科技威脅。</span>
+          <span class="lang-en">Echo chambers, filter bubbles, fake news, democratic theory, digital democracy, technological threats to freedom.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch5-power.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第五章</span>
+          <span class="lang-en">Chapter 5</span>
+        </div>
+        <div class="ch-title-zh lang-zh">權力：經由數據的監控與（自我）規訓</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Power: Surveillance and (Self-)disciplining by Data</div>
+        <div class="ch-desc">
+          <span class="lang-zh">傅柯的權力理論、全景監獄、生命權力、數據權力、監控資本主義、自我規訓。</span>
+          <span class="lang-en">Foucault's power theory, panopticon, biopower, data power, surveillance capitalism, self-disciplining.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch6-non-humans.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第六章</span>
+          <span class="lang-en">Chapter 6</span>
+        </div>
+        <div class="ch-title-zh lang-zh">關於非人類的問題？環境政治與後人類主義</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">What about Non-Humans? Environmental Politics and Posthumanism</div>
+        <div class="ch-desc">
+          <span class="lang-zh">動物權利、環境影響、AI的碳足跡、後人類主義、人類中心主義的批判。</span>
+          <span class="lang-en">Animal rights, environmental impact, AI's carbon footprint, posthumanism, critique of anthropocentrism.</span>
+        </div>
+      </a>
+
+      <a href="chapters/ch7-conclusion.html" class="chapter-link">
+        <div class="ch-num">
+          <span class="lang-zh">第七章</span>
+          <span class="lang-en">Chapter 7</span>
+        </div>
+        <div class="ch-title-zh lang-zh">結論：政治技術</div>
+        <div class="ch-title-en lang-en" style="font-size:1.2rem;font-weight:700;color:var(--primary);">Conclusion: Political Technologies</div>
+        <div class="ch-desc">
+          <span class="lang-zh">科技的政治性、技術公民身份、AI治理的未來方向、反思與行動。</span>
+          <span class="lang-en">The political nature of technology, technological citizenship, future directions for AI governance, reflection and action.</span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="lang-zh">本教材僅供教學使用，內容基於 Mark Coeckelbergh 原著整理</p>
+      <p class="lang-en">This material is for educational use only, based on the original work by Mark Coeckelbergh</p>
+      <p class="copyright" style="margin-top: 0.5rem;">© 2025 葉欲禾 (Gary Yu-Ho Yeh). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

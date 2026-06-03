@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第二章：自由 | Chapter 2: Freedom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="site-title">
+        <span class="lang-zh">AI世代 — 互動式教材</span>
+        <span class="lang-en">Philosophy of AI — Interactive Textbook</span>
+      </a>
+      <button class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <section class="chapter-hero">
+    <div class="container">
+      <div class="chapter-number"><span class="lang-zh">第二章</span><span class="lang-en">Chapter 2</span></div>
+      <h1><span class="lang-zh">自由：人工智慧的操控與機器人奴役</span><span class="lang-en">Freedom: Manipulation by AI and Robot Slavery</span></h1>
+      <p class="subtitle"><span class="lang-zh">AI時代下的自由概念與威脅</span><span class="lang-en">Concepts of freedom and threats in the age of AI</span></p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Learning Objectives -->
+    <div class="objectives">
+      <h3><span class="lang-zh">學習目標</span><span class="lang-en">Learning Objectives</span></h3>
+      <ul>
+        <li><span class="lang-zh">理解消極自由與積極自由的區別及其在AI時代的意涵</span><span class="lang-en">Understand the distinction between negative and positive freedom and their implications in the AI era</span></li>
+        <li><span class="lang-zh">分析康德自主性概念如何受到演算法操控的威脅</span><span class="lang-en">Analyze how Kant's concept of autonomy is threatened by algorithmic manipulation</span></li>
+        <li><span class="lang-zh">比較推力（nudging）與操控（manipulation）的倫理界線</span><span class="lang-en">Compare the ethical boundaries between nudging and manipulation</span></li>
+        <li><span class="lang-zh">評估演算法推薦系統、過濾氣泡與暗黑模式對自由的影響</span><span class="lang-en">Evaluate the impact of recommendation algorithms, filter bubbles, and dark patterns on freedom</span></li>
+        <li><span class="lang-zh">探討共和主義自由觀（非支配）對AI治理的啟示</span><span class="lang-en">Explore what republican freedom (non-domination) implies for AI governance</span></li>
+        <li><span class="lang-zh">反思機器人奴役問題與現代科技產業中的勞動剝削</span><span class="lang-en">Reflect on robot slavery and labor exploitation in modern tech industries</span></li>
+      </ul>
+    </div>
+
+    <!-- Section 1: Introduction to Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.1 為何自由是AI時代的核心議題？</span><span class="lang-en">2.1 Why Is Freedom a Central Issue in the AI Era?</span></h2>
+      <p><span class="lang-zh">自由是政治哲學中最根本的價值之一。從古希臘到當代民主社會，自由一直是政治制度正當性的基石。然而，在人工智慧時代，自由面臨全新的挑戰：演算法可以在我們不知不覺中影響我們的選擇，推薦系統塑造我們所見的世界，監控技術追蹤我們的一舉一動。這些技術是否侵犯了我們的自由？如果是，它們侵犯的是哪一種自由？</span><span class="lang-en">Freedom is one of the most fundamental values in political philosophy. From ancient Greece to contemporary democratic societies, freedom has been the cornerstone of political legitimacy. However, in the age of AI, freedom faces entirely new challenges: algorithms can influence our choices without our awareness, recommendation systems shape the world we see, and surveillance technologies track our every move. Do these technologies violate our freedom? If so, what kind of freedom do they violate?</span></p>
+      <p><span class="lang-zh">Coeckelbergh 指出，要回答這些問題，我們首先需要理解「自由」這個概念的多層含義。政治哲學家對自由有非常不同的理解，而每一種理解都會導致我們對AI的不同評價。本章將探討自由的三大傳統——消極自由、積極自由與共和主義自由——並分析AI技術如何以不同方式威脅每一種自由。</span><span class="lang-en">Coeckelbergh points out that to answer these questions, we first need to understand the multiple layers of meaning in the concept of "freedom." Political philosophers have very different understandings of freedom, and each understanding leads to different evaluations of AI. This chapter explores the three major traditions of freedom — negative freedom, positive freedom, and republican freedom — and analyzes how AI technologies threaten each in different ways.</span></p>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">核心問題</span><span class="lang-en">Core Question</span></div>
+        <p><span class="lang-zh">AI技術是否正在以我們難以察覺的方式侵蝕我們的自由？當演算法「替我們做決定」或「引導我們做決定」時，我們還是自由的嗎？</span><span class="lang-en">Is AI technology eroding our freedom in ways that are difficult for us to perceive? When algorithms "make decisions for us" or "guide us toward decisions," are we still free?</span></p>
+      </div>
+    </div>
+
+    <!-- Section 2: Negative Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.2 消極自由：免於干涉的自由</span><span class="lang-en">2.2 Negative Freedom: Freedom from Interference</span></h2>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">以賽亞・柏林 (Isaiah Berlin, 1909-1997)</span><span class="lang-en">Isaiah Berlin (1909-1997)</span></div>
+        <p><span class="lang-zh">英國政治哲學家，生於拉脫維亞的猶太裔家庭。其1958年的經典演講〈兩種自由的概念〉（Two Concepts of Liberty）是20世紀政治哲學最具影響力的文本之一。柏林區分了「消極自由」與「積極自由」，深刻影響了後來所有關於自由的討論。</span><span class="lang-en">British political philosopher, born to a Jewish family in Latvia. His 1958 classic lecture "Two Concepts of Liberty" is one of the most influential texts in 20th-century political philosophy. Berlin distinguished between "negative freedom" and "positive freedom," profoundly shaping all subsequent discussions of freedom.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">什麼是消極自由？</span><span class="lang-en">What Is Negative Freedom?</span></h3>
+      <p><span class="lang-zh">消極自由（negative liberty）指的是<strong>免於外在干涉或強制的自由</strong>——即沒有他人阻礙你做你想做的事。這裡的「消極」並非貶義，而是指這種自由定義的是「不受什麼」（freedom from），而非「有能力做什麼」。</span><span class="lang-en">Negative liberty refers to <strong>freedom from external interference or coercion</strong> — the absence of obstacles placed by others that prevent you from doing what you want. The word "negative" is not pejorative here; it indicates that this type of freedom is defined by what one is free <em>from</em>, not what one is free <em>to do</em>.</span></p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">消極自由 (Negative Liberty)</span><span class="lang-en">Negative Liberty</span></div>
+        <p><span class="lang-zh">「我是自由的，意味著沒有人干涉我的行動。我被干涉的範圍愈小，我的自由就愈大。」消極自由關注的是行動者周圍的外在空間——外在障礙和約束的缺席。</span><span class="lang-en">"I am free to the extent that no one interferes with my actions. The less I am interfered with, the greater my freedom." Negative freedom concerns the external space around the agent — the absence of external obstacles and constraints.</span></p>
+      </div>
+
+      <p><span class="lang-zh">在消極自由的框架下，政府和其他權力機構的角色應該是最小化的：只要不傷害他人，個人應該被允許按照自己的意願行事。這與古典自由主義（classical liberalism）的傳統密切相關，也是約翰・斯圖爾特・穆勒（John Stuart Mill）「傷害原則」的核心思想。</span><span class="lang-en">Under the framework of negative freedom, the role of government and other institutions of power should be minimized: as long as one does not harm others, individuals should be allowed to act according to their own wishes. This is closely tied to the tradition of classical liberalism and is at the core of John Stuart Mill's "harm principle."</span></p>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">約翰・斯圖爾特・穆勒 (John Stuart Mill, 1806-1873)</span><span class="lang-en">John Stuart Mill (1806-1873)</span></div>
+        <p><span class="lang-zh">英國哲學家，功利主義的重要代表。其《論自由》（On Liberty, 1859）提出著名的「傷害原則」（harm principle）：社會或國家唯一有正當理由對個人行使權力的情況，就是為了防止對他人的傷害。穆勒極力捍衛思想自由與言論自由，認為這些是社會進步的根本條件。</span><span class="lang-en">British philosopher and key figure in utilitarianism. His <em>On Liberty</em> (1859) proposed the famous "harm principle": the only legitimate reason for society or the state to exercise power over an individual is to prevent harm to others. Mill vigorously defended freedom of thought and speech, viewing them as fundamental conditions for social progress.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">AI對消極自由的威脅</span><span class="lang-en">AI Threats to Negative Freedom</span></h3>
+      <p><span class="lang-zh">從消極自由的角度來看，AI威脅自由的方式主要有以下幾種：</span><span class="lang-en">From the perspective of negative freedom, AI threatens freedom in several key ways:</span></p>
+      <ul>
+        <li><span class="lang-zh"><strong>審查與內容過濾：</strong>AI驅動的內容審核系統可能過度封鎖言論，限制個人表達自由。</span><span class="lang-en"><strong>Censorship and content filtering:</strong> AI-powered content moderation systems may over-block speech, restricting individuals' freedom of expression.</span></li>
+        <li><span class="lang-zh"><strong>監控與行為追蹤：</strong>無所不在的監控系統（如臉部辨識、位置追蹤）直接限制了個人的行動自由。</span><span class="lang-en"><strong>Surveillance and behavioral tracking:</strong> Ubiquitous surveillance systems (such as facial recognition, location tracking) directly restrict individuals' freedom of movement.</span></li>
+        <li><span class="lang-zh"><strong>自動化執法：</strong>預測性警務（predictive policing）和自動罰款系統使干涉更加系統化和全面化。</span><span class="lang-en"><strong>Automated enforcement:</strong> Predictive policing and automated penalty systems make interference more systematic and comprehensive.</span></li>
+      </ul>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：監控的寒蟬效應</span><span class="lang-en">Case: The Chilling Effect of Surveillance</span></div>
+        <p><span class="lang-zh">研究顯示，當人們知道自己被監控時，會自我審查行為和言論——即使沒有實際的強制或干涉發生。例如，當人們知道政府可能監控網路通訊時，他們會避免搜尋敏感議題、減少在社交媒體上表達異議。這種「寒蟬效應」（chilling effect）顯示，監控本身即使不直接干涉行為，也會間接縮小自由的空間。</span><span class="lang-en">Research shows that when people know they are being monitored, they self-censor their behavior and speech — even if no actual coercion or interference occurs. For example, when people know that government may monitor online communications, they avoid searching for sensitive topics and reduce expressing dissent on social media. This "chilling effect" demonstrates that surveillance itself, even without directly interfering with behavior, indirectly narrows the space of freedom.</span></p>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">延伸思考：消極自由的限制</span><span class="lang-en">Further Thinking: Limitations of Negative Freedom</span>
+        </button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">然而，Coeckelbergh 指出，僅從消極自由的角度理解AI的威脅是不夠的。消極自由主要關注的是明確的、有意的干涉，但AI對自由的許多威脅並不表現為直接的干涉或強制。演算法推薦系統並沒有「禁止」你做任何事，它只是讓某些選項比其他選項更容易被看到。社交媒體的過濾氣泡並沒有「阻止」你獲取某些資訊，它只是把那些資訊推得更遠。這些微妙的影響是消極自由的概念框架所難以捕捉的。</span><span class="lang-en">However, Coeckelbergh points out that understanding AI's threats solely from the perspective of negative freedom is insufficient. Negative freedom primarily concerns clear, intentional interference, but many of AI's threats to freedom do not take the form of direct interference or coercion. A recommendation algorithm does not "forbid" you from doing anything; it merely makes some options more visible than others. Social media filter bubbles do not "block" you from accessing certain information; they simply push that information further away. These subtle influences are difficult to capture within the conceptual framework of negative freedom.</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Positive Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.3 積極自由：自我實現與自主性</span><span class="lang-en">2.3 Positive Freedom: Self-Realization and Autonomy</span></h2>
+
+      <h3><span class="lang-zh">什麼是積極自由？</span><span class="lang-en">What Is Positive Freedom?</span></h3>
+      <p><span class="lang-zh">柏林所定義的積極自由（positive liberty）指的是<strong>成為自己主人的自由</strong>——即自我實現、自我治理的能力。這不僅是「沒有人阻止我」，更是「我能夠按照理性和自主意志行動」。積極自由問的是：「誰在統治我？」而不只是「我受到多少限制？」</span><span class="lang-en">Positive liberty, as defined by Berlin, refers to the <strong>freedom to be one's own master</strong> — the capacity for self-realization and self-governance. This is not merely "no one is stopping me" but "I am able to act according to reason and autonomous will." Positive freedom asks: "Who governs me?" rather than just "How much am I restricted?"</span></p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">積極自由 (Positive Liberty)</span><span class="lang-en">Positive Liberty</span></div>
+        <p><span class="lang-zh">「我希望我的生命和決定取決於我自己，而非取決於任何外在力量。我希望成為自己意志的工具，而非他人意志的工具。我希望成為主體，而非客體。」積極自由強調的是自我掌控、理性自治與自我實現的能力。</span><span class="lang-en">"I wish my life and decisions to depend on myself, not on external forces. I wish to be the instrument of my own will, not of other people's. I wish to be a subject, not an object." Positive freedom emphasizes self-mastery, rational self-governance, and the capacity for self-realization.</span></p>
+      </div>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">伊曼努爾・康德 (Immanuel Kant, 1724-1804)</span><span class="lang-en">Immanuel Kant (1724-1804)</span></div>
+        <p><span class="lang-zh">德國哲學家，啟蒙時代最重要的思想家之一。康德的「自主性」（autonomy）概念是積極自由傳統的核心：真正的自由意味著按照自己為自己制定的道德法則行動（自我立法），而非受制於外在的慾望、衝動或他人的操控。康德的定言令式（categorical imperative）要求我們始終將人視為目的，而非僅僅視為手段。</span><span class="lang-en">German philosopher and one of the most important thinkers of the Enlightenment. Kant's concept of "autonomy" is central to the positive freedom tradition: genuine freedom means acting according to moral laws one gives to oneself (self-legislation), rather than being subject to external desires, impulses, or manipulation by others. Kant's categorical imperative requires that we always treat persons as ends in themselves, never merely as means.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">自主性與AI</span><span class="lang-en">Autonomy and AI</span></h3>
+      <p><span class="lang-zh">從積極自由的角度來看，AI對自由的威脅更加深層。問題不僅是AI是否「阻止」我們做某些事，而是AI是否正在侵蝕我們<strong>自主決定的能力本身</strong>。如果我們的偏好、信念和選擇是由演算法塑造的，那麼我們是否真的在「自我治理」？</span><span class="lang-en">From the perspective of positive freedom, AI's threat to freedom is much deeper. The question is not just whether AI "prevents" us from doing things, but whether AI is eroding our <strong>very capacity for autonomous decision-making</strong>. If our preferences, beliefs, and choices are shaped by algorithms, are we truly "self-governing"?</span></p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：Netflix推薦系統</span><span class="lang-en">Case: Netflix Recommendation System</span></div>
+        <p><span class="lang-zh">Netflix的推薦演算法根據你的觀看歷史、評分和行為模式來推薦節目。Netflix估計其80%的觀看時間來自推薦。雖然你「自由地」選擇觀看，但你看到的選項本身就已經被演算法精心策劃了。你以為是「自己的選擇」，但這個選擇的範圍和呈現方式都是由演算法決定的。這引發了一個關於自主性的深刻問題：如果你的選擇空間是由他人（或機器）設計的，你的選擇還算是自主的嗎？</span><span class="lang-en">Netflix's recommendation algorithm suggests shows based on your viewing history, ratings, and behavioral patterns. Netflix estimates that 80% of viewing time comes from recommendations. Although you "freely" choose to watch, the options you see have already been carefully curated by algorithms. You may think it is "your own choice," but the scope and presentation of that choice are determined by the algorithm. This raises a profound question about autonomy: if the space of your choices is designed by someone (or something) else, is your choice truly autonomous?</span></p>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">延伸思考：柏林對積極自由的警告</span><span class="lang-en">Further Thinking: Berlin's Warning about Positive Freedom</span>
+        </button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">柏林自己對積極自由抱持警惕態度。他擔心積極自由的概念可能被濫用——如果有人宣稱知道什麼是你的「真正的」自我或「真正的」利益，他們就可能以「解放」之名行壓迫之實。歷史上，許多極權政體正是以「真正的自由」或「更高的自由」之名限制人民的實際自由。這對AI時代也有重要啟示：如果科技公司或政府以「我們比你更了解你需要什麼」為由來設計演算法，這是否就是一種新形式的家長式統治？</span><span class="lang-en">Berlin himself was cautious about positive freedom. He worried that the concept could be abused — if someone claims to know what your "true" self or "real" interests are, they could oppress in the name of "liberation." Historically, many totalitarian regimes restricted people's actual freedom in the name of "true freedom" or "higher freedom." This has important implications for the AI era: if tech companies or governments design algorithms on the grounds that "we know what you need better than you do," is this a new form of paternalistic rule?</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Diagram 1: Freedom Spectrum -->
+    <div class="content-card">
+      <h2><span class="lang-zh">自由概念的光譜</span><span class="lang-en">The Spectrum of Freedom Concepts</span></h2>
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg" style="max-width:800px;">
+          <!-- Background gradient bar -->
+          <defs>
+            <linearGradient id="freedomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#3182ce;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#805ad5;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#d69e2e;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+
+          <!-- Main spectrum bar -->
+          <rect x="80" y="130" width="640" height="16" rx="8" fill="url(#freedomGrad)" opacity="0.3"/>
+
+          <!-- Negative Freedom -->
+          <g class="clickable" onmouseover="showTooltip(event, '消極自由強調免於外在干涉與強制。代表人物：柏林、穆勒。核心問題：「有多少門是對我開著的？」', 'Negative freedom emphasizes absence of external interference and coercion. Key figures: Berlin, Mill. Core question: How many doors are open to me?')" onmouseout="hideTooltip()">
+            <circle cx="160" cy="138" r="40" fill="#3182ce" opacity="0.15" stroke="#3182ce" stroke-width="2"/>
+            <circle cx="160" cy="138" r="8" fill="#3182ce"/>
+            <text x="160" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#2b6cb0">
+              <tspan class="lang-zh">消極自由</tspan>
+              <tspan class="lang-en">Negative Freedom</tspan>
+            </text>
+            <text x="160" y="200" text-anchor="middle" font-size="12" fill="#4a5568">
+              <tspan class="lang-zh">免於干涉</tspan>
+              <tspan class="lang-en">Freedom FROM</tspan>
+            </text>
+            <text x="160" y="218" text-anchor="middle" font-size="11" fill="#718096">Berlin, Mill</text>
+          </g>
+
+          <!-- Positive Freedom -->
+          <g class="clickable" onmouseover="showTooltip(event, '積極自由強調自我實現與自主治理的能力。代表人物：康德、盧梭、黑格爾。核心問題：「誰在統治我？我是自己的主人嗎？」', 'Positive freedom emphasizes self-realization and capacity for self-governance. Key figures: Kant, Rousseau, Hegel. Core question: Who governs me? Am I my own master?')" onmouseout="hideTooltip()">
+            <circle cx="400" cy="138" r="40" fill="#805ad5" opacity="0.15" stroke="#805ad5" stroke-width="2"/>
+            <circle cx="400" cy="138" r="8" fill="#805ad5"/>
+            <text x="400" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#6b46c1">
+              <tspan class="lang-zh">積極自由</tspan>
+              <tspan class="lang-en">Positive Freedom</tspan>
+            </text>
+            <text x="400" y="200" text-anchor="middle" font-size="12" fill="#4a5568">
+              <tspan class="lang-zh">自我實現</tspan>
+              <tspan class="lang-en">Freedom TO</tspan>
+            </text>
+            <text x="400" y="218" text-anchor="middle" font-size="11" fill="#718096">Kant, Rousseau</text>
+          </g>
+
+          <!-- Republican Freedom -->
+          <g class="clickable" onmouseover="showTooltip(event, '共和主義自由強調不受任意權力的支配。即使目前沒有受到干涉，只要有人擁有可以任意干涉你的權力，你就不是自由的。代表人物：乃迪（Pettit）。', 'Republican freedom emphasizes non-domination — freedom from arbitrary power. Even if you are not currently interfered with, you are not free if someone has the power to interfere arbitrarily. Key figure: Pettit.')" onmouseout="hideTooltip()">
+            <circle cx="640" cy="138" r="40" fill="#d69e2e" opacity="0.15" stroke="#d69e2e" stroke-width="2"/>
+            <circle cx="640" cy="138" r="8" fill="#d69e2e"/>
+            <text x="640" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#b7791f">
+              <tspan class="lang-zh">共和主義自由</tspan>
+              <tspan class="lang-en">Republican Freedom</tspan>
+            </text>
+            <text x="640" y="200" text-anchor="middle" font-size="12" fill="#4a5568">
+              <tspan class="lang-zh">免於支配</tspan>
+              <tspan class="lang-en">Non-domination</tspan>
+            </text>
+            <text x="640" y="218" text-anchor="middle" font-size="11" fill="#718096">Pettit</text>
+          </g>
+
+          <!-- Arrows between concepts -->
+          <line x1="210" y1="138" x2="350" y2="138" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="6,3"/>
+          <line x1="450" y1="138" x2="590" y2="138" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="6,3"/>
+
+          <!-- Labels below -->
+          <text x="280" y="260" text-anchor="middle" font-size="11" fill="#a0aec0">
+            <tspan class="lang-zh">外在障礙 → 內在能力</tspan>
+            <tspan class="lang-en">External obstacles → Internal capacity</tspan>
+          </text>
+          <text x="520" y="260" text-anchor="middle" font-size="11" fill="#a0aec0">
+            <tspan class="lang-zh">自我治理 → 權力結構</tspan>
+            <tspan class="lang-en">Self-governance → Power structures</tspan>
+          </text>
+
+          <!-- AI relevance row -->
+          <rect x="80" y="290" width="640" height="70" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1"/>
+          <text x="400" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#2d3748">
+            <tspan class="lang-zh">AI時代的自由威脅</tspan>
+            <tspan class="lang-en">AI-era threats to freedom</tspan>
+          </text>
+          <text x="160" y="338" text-anchor="middle" font-size="11" fill="#4a5568">
+            <tspan class="lang-zh">監控、審查</tspan>
+            <tspan class="lang-en">Surveillance, censorship</tspan>
+          </text>
+          <text x="400" y="338" text-anchor="middle" font-size="11" fill="#4a5568">
+            <tspan class="lang-zh">操控、推力</tspan>
+            <tspan class="lang-en">Manipulation, nudging</tspan>
+          </text>
+          <text x="640" y="338" text-anchor="middle" font-size="11" fill="#4a5568">
+            <tspan class="lang-zh">平台壟斷、演算法支配</tspan>
+            <tspan class="lang-en">Platform monopoly, algo power</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 2.1：三種自由概念的光譜與AI威脅（點擊圓圈查看詳細說明）</span>
+          <span class="lang-en">Figure 2.1: The spectrum of three freedom concepts and AI threats (hover over circles for details)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comparison Grid: Negative vs Positive Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">消極自由 vs. 積極自由</span><span class="lang-en">Negative vs. Positive Freedom</span></h2>
+      <div class="comparison-grid">
+        <div class="comparison-card" style="border-top: 3px solid #3182ce;">
+          <h4><span class="lang-zh">消極自由</span><span class="lang-en">Negative Freedom</span></h4>
+          <ul>
+            <li><span class="lang-zh">免於外在干涉</span><span class="lang-en">Freedom from external interference</span></li>
+            <li><span class="lang-zh">關注外在障礙的缺席</span><span class="lang-en">Concerns absence of external obstacles</span></li>
+            <li><span class="lang-zh">「有多少門對我開著？」</span><span class="lang-en">"How many doors are open to me?"</span></li>
+            <li><span class="lang-zh">政府角色：最小化干涉</span><span class="lang-en">Government role: minimize interference</span></li>
+            <li><span class="lang-zh">AI威脅：監控、審查、自動執法</span><span class="lang-en">AI threat: surveillance, censorship, automated enforcement</span></li>
+          </ul>
+        </div>
+        <div class="comparison-card" style="border-top: 3px solid #805ad5;">
+          <h4><span class="lang-zh">積極自由</span><span class="lang-en">Positive Freedom</span></h4>
+          <ul>
+            <li><span class="lang-zh">自我實現與自主治理</span><span class="lang-en">Self-realization and self-governance</span></li>
+            <li><span class="lang-zh">關注自主決定的能力</span><span class="lang-en">Concerns capacity for autonomous decision-making</span></li>
+            <li><span class="lang-zh">「誰在統治我？」</span><span class="lang-en">"Who governs me?"</span></li>
+            <li><span class="lang-zh">政府角色：促進自主條件</span><span class="lang-en">Government role: promote conditions for autonomy</span></li>
+            <li><span class="lang-zh">AI威脅：操控、推力、偏好塑造</span><span class="lang-en">AI threat: manipulation, nudging, preference shaping</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 4: Republican Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.4 共和主義自由：免於支配</span><span class="lang-en">2.4 Republican Freedom: Non-Domination</span></h2>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">菲利普・乃迪 (Philip Pettit, 1945-)</span><span class="lang-en">Philip Pettit (1945-)</span></div>
+        <p><span class="lang-zh">愛爾蘭裔政治哲學家，任教於普林斯頓大學。Pettit 提出「作為非支配的自由」（freedom as non-domination），是當代共和主義政治理論最重要的代表。他認為自由的核心不僅是不受干涉，更重要的是不受他人的<strong>任意權力</strong>所支配——即使那個權力目前沒有被行使。</span><span class="lang-en">Irish-born political philosopher at Princeton University. Pettit proposed "freedom as non-domination," making him the most important contemporary representative of republican political theory. He argues that the core of freedom is not merely the absence of interference, but more importantly the absence of <strong>arbitrary power</strong> over oneself — even if that power is not currently being exercised.</span></p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">非支配的自由 (Freedom as Non-Domination)</span><span class="lang-en">Freedom as Non-Domination</span></div>
+        <p><span class="lang-zh">即使一個仁慈的主人從不懲罰奴隸，奴隸仍然不是自由的——因為主人隨時<strong>可以</strong>任意懲罰他。自由不僅要求沒有實際的干涉，更要求沒有人擁有可以任意對你行使的權力。支配的特徵是：另一方有能力任意干涉你的生活，而你無力阻止。</span><span class="lang-en">Even if a benevolent master never punishes a slave, the slave is still not free — because the master <strong>could</strong> arbitrarily punish them at any time. Freedom requires not only the absence of actual interference, but also the absence of anyone having arbitrary power over you. Domination is characterized by: another party having the capacity to interfere arbitrarily in your life, and you being unable to prevent it.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">AI作為「仁慈的主人」？</span><span class="lang-en">AI as "Benevolent Master"?</span></h3>
+      <p><span class="lang-zh">Pettit 的非支配概念對AI治理有極深遠的啟示。科技公司掌握了巨大的數據和演算法權力。即使Google或Facebook目前沒有濫用這些權力，<strong>它們擁有這樣做的能力</strong>本身就構成了一種支配。社群媒體平台可以任意修改演算法、改變隱私政策、刪除內容或封鎖帳號，而使用者幾乎無力對抗。這就像Pettit筆下「仁慈的主人」：即使主人目前很善良，奴隸依然處於被支配的狀態。</span><span class="lang-en">Pettit's concept of non-domination has profound implications for AI governance. Tech companies wield enormous power through data and algorithms. Even if Google or Facebook do not currently abuse this power, <strong>the very fact that they have the capacity to do so</strong> constitutes a form of domination. Social media platforms can arbitrarily change algorithms, modify privacy policies, delete content, or ban accounts, and users have little power to resist. This resembles Pettit's "benevolent master": even if the master is currently kind, the slave remains in a state of domination.</span></p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：平台權力與使用者</span><span class="lang-en">Case: Platform Power and Users</span></div>
+        <p><span class="lang-zh">想像你是一位依賴YouTube賺取收入的內容創作者。YouTube隨時可以修改其演算法或內容政策，導致你的影片不再被推薦、收入大幅下降，甚至帳號被封鎖。你對這些決定幾乎沒有申訴管道。即使YouTube目前沒有這樣做，它擁有這種任意權力的事實就意味著你在某種意義上是不自由的——你處於被支配的狀態。</span><span class="lang-en">Imagine you are a content creator who depends on YouTube for income. YouTube can change its algorithm or content policies at any time, causing your videos to no longer be recommended, your income to drop dramatically, or even your account to be banned. You have virtually no appeal process for these decisions. Even if YouTube has not done this, the very fact that it possesses this arbitrary power means that in a certain sense you are not free — you are in a state of domination.</span></p>
+      </div>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">亞歷西斯・德・托克維爾 (Alexis de Tocqueville, 1805-1859)</span><span class="lang-en">Alexis de Tocqueville (1805-1859)</span></div>
+        <p><span class="lang-zh">法國政治思想家，在其經典著作《民主在美國》中提出「軟性專制」（soft despotism）的概念：一種權力不是透過暴力統治，而是透過溫和地管理人民生活的細節來控制他們。這個概念與AI時代的「溫和控制」高度相關——演算法不需要使用武力，只需要持續引導你的注意力和選擇，就能夠實現一種軟性的支配。</span><span class="lang-en">French political thinker who, in his classic work <em>Democracy in America</em>, proposed the concept of "soft despotism": a power that does not rule through violence but controls people by gently managing the details of their lives. This concept is highly relevant to "soft control" in the AI era — algorithms do not need to use force; they only need to continuously guide your attention and choices to achieve a soft form of domination.</span></p>
+      </div>
+    </div>
+
+    <!-- Section 5: Nudging and Manipulation -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.5 推力與操控：AI如何影響我們的選擇</span><span class="lang-en">2.5 Nudging and Manipulation: How AI Shapes Our Choices</span></h2>
+
+      <h3><span class="lang-zh">什麼是推力（Nudging）？</span><span class="lang-en">What Is Nudging?</span></h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">乘斯・桑斯坦 & 理查・塞勒 (Cass Sunstein & Richard Thaler)</span><span class="lang-en">Cass Sunstein & Richard Thaler</span></div>
+        <p><span class="lang-zh">桑斯坦（法學家）與塞勒（諾貝爾經濟學獎得主）在其2008年著作《推力》（Nudge）中提出了「自由家長主義」（libertarian paternalism）的概念。他們認為，透過精心設計「選擇架構」（choice architecture），可以引導人們做出更好的決定，同時保留選擇自由。推力的核心理念是：不禁止任何選項，只是改變選項的呈現方式，使「更好的」選擇更容易被選到。</span><span class="lang-en">Sunstein (legal scholar) and Thaler (Nobel laureate in economics) proposed the concept of "libertarian paternalism" in their 2008 book <em>Nudge</em>. They argued that through careful design of "choice architecture," people can be guided toward better decisions while preserving freedom of choice. The core idea of nudging is: do not prohibit any option, just change how options are presented so that the "better" choice is easier to select.</span></p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">推力 (Nudge)</span><span class="lang-en">Nudge</span></div>
+        <p><span class="lang-zh">推力是一種「選擇架構」的設計策略，透過改變選項的呈現方式來引導行為，但不限制任何選項。例如：將水果放在自助餐台前方比將甜點放在前方更能促進健康飲食，但兩者都仍然可以選擇。推力的三個特徵：(1) 保留所有選項、(2) 不使用強制、(3) 引導朝向「更好的」方向。</span><span class="lang-en">A nudge is a design strategy for "choice architecture" that guides behavior by changing how options are presented, without restricting any option. For example: placing fruit at the front of a cafeteria line promotes healthier eating compared to placing desserts first, but both remain available. Three features of a nudge: (1) all options are preserved, (2) no coercion is used, (3) it guides toward a "better" direction.</span></p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：日常生活中的推力</span><span class="lang-en">Case: Nudging in Everyday Life</span></div>
+        <p><span class="lang-zh"><strong>預設選項的力量：</strong>許多國家的器官捐贈政策採用「預設同意」（opt-out）而非「預設不同意」（opt-in），大幅提升了捐贈率。同樣地，手機App的預設隱私設定通常設為分享數據（需要你主動關閉），這就是一種推力。你仍然可以選擇不分享，但「預設」的力量使大多數人不會去改變設定。</span><span class="lang-en"><strong>The power of defaults:</strong> Many countries use "opt-out" organ donation policies instead of "opt-in," dramatically increasing donation rates. Similarly, smartphone apps' default privacy settings are typically set to share data (requiring you to actively turn them off), which is a form of nudging. You can still choose not to share, but the power of "defaults" means most people never change the setting.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">從推力到操控</span><span class="lang-en">From Nudging to Manipulation</span></h3>
+      <p><span class="lang-zh">Coeckelbergh 指出，推力與操控之間存在一個模糊但重要的界線。當AI技術被用來影響人們的行為時，關鍵問題是：這種影響是否尊重了人的自主性？是否透明？是否符合被影響者的利益？當演算法利用人類心理弱點（如損失厭惡、社會壓力、注意力限制）來引導行為，且這樣做的目的是為了平台或廣告商的利益而非使用者的利益時，推力就跨越了操控的界線。</span><span class="lang-en">Coeckelbergh points out that there is a blurry but important boundary between nudging and manipulation. When AI technology is used to influence people's behavior, the key questions are: Does this influence respect human autonomy? Is it transparent? Does it serve the interests of the person being influenced? When algorithms exploit human psychological vulnerabilities (such as loss aversion, social pressure, attention limitations) to guide behavior, and do so for the benefit of platforms or advertisers rather than users, nudging crosses the line into manipulation.</span></p>
+
+      <!-- Diagram 2: Nudging vs Manipulation -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" style="max-width:800px;">
+          <!-- Title -->
+          <text x="400" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3748">
+            <tspan class="lang-zh">推力與操控的光譜</tspan>
+            <tspan class="lang-en">The Nudging-to-Manipulation Spectrum</tspan>
+          </text>
+
+          <!-- Spectrum bar -->
+          <defs>
+            <linearGradient id="nudgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#48bb78;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#ed8936;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#e53e3e;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <rect x="100" y="55" width="600" height="12" rx="6" fill="url(#nudgeGrad)" opacity="0.4"/>
+
+          <!-- Labels on spectrum -->
+          <text x="100" y="85" text-anchor="start" font-size="12" font-weight="600" fill="#48bb78">
+            <tspan class="lang-zh">合理推力</tspan><tspan class="lang-en">Legitimate Nudge</tspan>
+          </text>
+          <text x="400" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#ed8936">
+            <tspan class="lang-zh">灰色地帶</tspan><tspan class="lang-en">Grey Area</tspan>
+          </text>
+          <text x="700" y="85" text-anchor="end" font-size="12" font-weight="600" fill="#e53e3e">
+            <tspan class="lang-zh">操控</tspan><tspan class="lang-en">Manipulation</tspan>
+          </text>
+
+          <!-- Green zone - Legitimate Nudge -->
+          <g class="clickable" onmouseover="showTooltip(event, '合理推力：透明、尊重自主性、符合使用者利益。例如：健康App提醒你喝水。', 'Legitimate nudge: transparent, respects autonomy, serves user interest. Example: health app reminding you to drink water.')" onmouseout="hideTooltip()">
+            <rect x="60" y="100" width="200" height="130" rx="10" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+            <text x="160" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#276749">
+              <tspan class="lang-zh">合理推力</tspan><tspan class="lang-en">Legitimate Nudge</tspan>
+            </text>
+            <text x="80" y="148" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2713; 透明公開</tspan><tspan class="lang-en">&#x2713; Transparent</tspan>
+            </text>
+            <text x="80" y="168" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2713; 保留所有選項</tspan><tspan class="lang-en">&#x2713; All options preserved</tspan>
+            </text>
+            <text x="80" y="188" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2713; 符合使用者利益</tspan><tspan class="lang-en">&#x2713; Serves user interest</tspan>
+            </text>
+            <text x="80" y="208" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2713; 容易選擇退出</tspan><tspan class="lang-en">&#x2713; Easy to opt out</tspan>
+            </text>
+          </g>
+
+          <!-- Orange zone - Grey area -->
+          <g class="clickable" onmouseover="showTooltip(event, '灰色地帶：部分透明、目的不完全明確。例如：電商網站的「限時優惠」倒數計時器。', 'Grey area: partially transparent, purpose not entirely clear. Example: e-commerce countdown timers for limited-time offers.')" onmouseout="hideTooltip()">
+            <rect x="300" y="100" width="200" height="130" rx="10" fill="#fffaf0" stroke="#ed8936" stroke-width="2"/>
+            <text x="400" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#c05621">
+              <tspan class="lang-zh">灰色地帶</tspan><tspan class="lang-en">Grey Area</tspan>
+            </text>
+            <text x="320" y="148" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x25CB; 部分透明</tspan><tspan class="lang-en">&#x25CB; Partially transparent</tspan>
+            </text>
+            <text x="320" y="168" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x25CB; 利用心理偏誤</tspan><tspan class="lang-en">&#x25CB; Exploits biases</tspan>
+            </text>
+            <text x="320" y="188" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x25CB; 混合利益</tspan><tspan class="lang-en">&#x25CB; Mixed interests</tspan>
+            </text>
+            <text x="320" y="208" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x25CB; 退出較困難</tspan><tspan class="lang-en">&#x25CB; Harder to opt out</tspan>
+            </text>
+          </g>
+
+          <!-- Red zone - Manipulation -->
+          <g class="clickable" onmouseover="showTooltip(event, '操控：隱蔽、利用心理弱點、不符合使用者利益。例如：暗黑模式使取消訂閱極其困難。', 'Manipulation: hidden, exploits psychological vulnerabilities, against user interest. Example: dark patterns making unsubscription extremely difficult.')" onmouseout="hideTooltip()">
+            <rect x="540" y="100" width="200" height="130" rx="10" fill="#fff5f5" stroke="#e53e3e" stroke-width="2"/>
+            <text x="640" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#c53030">
+              <tspan class="lang-zh">操控</tspan><tspan class="lang-en">Manipulation</tspan>
+            </text>
+            <text x="560" y="148" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2717; 隱蔽不透明</tspan><tspan class="lang-en">&#x2717; Hidden, opaque</tspan>
+            </text>
+            <text x="560" y="168" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2717; 利用心理弱點</tspan><tspan class="lang-en">&#x2717; Exploits vulnerabilities</tspan>
+            </text>
+            <text x="560" y="188" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2717; 不符合使用者利益</tspan><tspan class="lang-en">&#x2717; Against user interest</tspan>
+            </text>
+            <text x="560" y="208" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">&#x2717; 極難退出</tspan><tspan class="lang-en">&#x2717; Very hard to opt out</tspan>
+            </text>
+          </g>
+
+          <!-- Examples row -->
+          <rect x="60" y="250" width="200" height="60" rx="8" fill="#f0fff4" stroke="#c6f6d5" stroke-width="1"/>
+          <text x="160" y="275" text-anchor="middle" font-size="11" fill="#276749">
+            <tspan class="lang-zh">例：健康App提醒喝水</tspan><tspan class="lang-en">Ex: Health app water reminder</tspan>
+          </text>
+          <text x="160" y="295" text-anchor="middle" font-size="11" fill="#276749">
+            <tspan class="lang-zh">學校將水果放在前排</tspan><tspan class="lang-en">School puts fruit at front</tspan>
+          </text>
+
+          <rect x="300" y="250" width="200" height="60" rx="8" fill="#fffaf0" stroke="#fbd38d" stroke-width="1"/>
+          <text x="400" y="275" text-anchor="middle" font-size="11" fill="#c05621">
+            <tspan class="lang-zh">例：「限時優惠」倒數</tspan><tspan class="lang-en">Ex: "Limited time" countdown</tspan>
+          </text>
+          <text x="400" y="295" text-anchor="middle" font-size="11" fill="#c05621">
+            <tspan class="lang-zh">「已有N人正在瀏覽」</tspan><tspan class="lang-en">"N people viewing this now"</tspan>
+          </text>
+
+          <rect x="540" y="250" width="200" height="60" rx="8" fill="#fff5f5" stroke="#fed7d7" stroke-width="1"/>
+          <text x="640" y="275" text-anchor="middle" font-size="11" fill="#c53030">
+            <tspan class="lang-zh">例：暗黑模式取消訂閱</tspan><tspan class="lang-en">Ex: Dark pattern unsubscribe</tspan>
+          </text>
+          <text x="640" y="295" text-anchor="middle" font-size="11" fill="#c53030">
+            <tspan class="lang-zh">無限滾動設計</tspan><tspan class="lang-en">Infinite scroll design</tspan>
+          </text>
+
+          <!-- Key question -->
+          <rect x="150" y="335" width="500" height="60" rx="10" fill="#ebf8ff" stroke="#bee3f8" stroke-width="2"/>
+          <text x="400" y="358" text-anchor="middle" font-size="12" font-weight="600" fill="#2b6cb0">
+            <tspan class="lang-zh">關鍵問題：這種影響是否尊重自主性？是否透明？</tspan>
+            <tspan class="lang-en">Key question: Does this influence respect autonomy? Is it transparent?</tspan>
+          </text>
+          <text x="400" y="380" text-anchor="middle" font-size="12" font-weight="600" fill="#2b6cb0">
+            <tspan class="lang-zh">是否符合被影響者的利益？</tspan>
+            <tspan class="lang-en">Does it serve the interests of the person being influenced?</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 2.2：推力到操控的光譜與實例（點擊各區域查看詳細說明）</span>
+          <span class="lang-en">Figure 2.2: The nudging-to-manipulation spectrum with examples (hover over zones for details)</span>
+        </div>
+      </div>
+
+      <h3><span class="lang-zh">暗黑模式（Dark Patterns）</span><span class="lang-en">Dark Patterns</span></h3>
+      <p><span class="lang-zh">「暗黑模式」是一種故意設計的使用者介面，目的是誘騙使用者做出非出於自願的行為。這些設計利用人類認知偏誤和注意力限制，使使用者在不知不覺中同意某些條款、購買額外服務或分享個人資料。暗黑模式是操控的典型案例，它直接違背了康德將人視為目的（而非手段）的原則。</span><span class="lang-en">"Dark patterns" are deliberately designed user interfaces intended to trick users into performing actions they did not intend. These designs exploit human cognitive biases and attention limitations, causing users to unknowingly agree to terms, purchase additional services, or share personal data. Dark patterns are a classic case of manipulation, directly violating Kant's principle of treating people as ends (not merely as means).</span></p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：常見的暗黑模式</span><span class="lang-en">Case: Common Dark Patterns</span></div>
+        <p><span class="lang-zh"><strong>1. 確認羞辱（Confirmshaming）：</strong>「不，我不想省錢」——用讓人羞愧的措辭來阻止使用者拒絕。<br><strong>2. 蟑螂旅館（Roach Motel）：</strong>註冊容易、取消訂閱極難——Amazon Prime的取消流程曾被批評需要多達六個步驟。<br><strong>3. 隱藏成本（Hidden Costs）：</strong>在結帳的最後一步才加上額外費用。<br><strong>4. 誘餌與轉換（Bait and Switch）：</strong>使用者想做一件事，結果卻觸發了完全不同的操作。</span><span class="lang-en"><strong>1. Confirmshaming:</strong> "No, I don't want to save money" — using shame-inducing language to discourage users from declining.<br><strong>2. Roach Motel:</strong> Easy to sign up, extremely hard to cancel — Amazon Prime's cancellation process was criticized for requiring up to six steps.<br><strong>3. Hidden Costs:</strong> Adding extra charges only at the final checkout step.<br><strong>4. Bait and Switch:</strong> User intends one action but triggers a completely different operation.</span></p>
+      </div>
+    </div>
+
+    <!-- Section 6: Algorithmic Manipulation -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.6 演算法操控的機制</span><span class="lang-en">2.6 Mechanisms of Algorithmic Manipulation</span></h2>
+
+      <p><span class="lang-zh">Coeckelbergh 分析了AI演算法如何系統性地影響我們的自由。這不僅僅是個別的暗黑模式，而是一整套相互強化的技術機制。</span><span class="lang-en">Coeckelbergh analyzes how AI algorithms systematically affect our freedom. This is not merely about individual dark patterns, but an entire set of mutually reinforcing technical mechanisms.</span></p>
+
+      <!-- Diagram 3: Algorithmic Manipulation Flowchart -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" style="max-width:800px;">
+          <!-- Title -->
+          <text x="400" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3748">
+            <tspan class="lang-zh">演算法操控的運作流程</tspan>
+            <tspan class="lang-en">How Algorithmic Manipulation Works</tspan>
+          </text>
+
+          <!-- Step 1: Data Collection -->
+          <g class="clickable" onmouseover="showTooltip(event, '資料收集：追蹤你的點擊、瀏覽、停留時間、位置、購買紀錄等。每一次互動都成為數據。', 'Data Collection: Tracking your clicks, browsing, dwell time, location, purchase history, etc. Every interaction becomes data.')" onmouseout="hideTooltip()">
+            <rect x="280" y="45" width="240" height="55" rx="10" fill="#ebf8ff" stroke="#3182ce" stroke-width="2"/>
+            <text x="400" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#2b6cb0">
+              <tspan class="lang-zh">1. 資料收集</tspan><tspan class="lang-en">1. Data Collection</tspan>
+            </text>
+            <text x="400" y="88" text-anchor="middle" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">點擊、瀏覽、位置、購買紀錄</tspan><tspan class="lang-en">Clicks, browsing, location, purchases</tspan>
+            </text>
+          </g>
+
+          <!-- Arrow -->
+          <line x1="400" y1="100" x2="400" y2="125" stroke="#a0aec0" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Step 2: Profiling -->
+          <g class="clickable" onmouseover="showTooltip(event, '用戶畫像：根據收集的資料建構你的「數位分身」——預測你的性格、偏好、弱點和行為模式。', 'User Profiling: Constructing your digital double from collected data — predicting your personality, preferences, vulnerabilities, and behavioral patterns.')" onmouseout="hideTooltip()">
+            <rect x="280" y="125" width="240" height="55" rx="10" fill="#fefcbf" stroke="#d69e2e" stroke-width="2"/>
+            <text x="400" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#b7791f">
+              <tspan class="lang-zh">2. 用戶畫像</tspan><tspan class="lang-en">2. User Profiling</tspan>
+            </text>
+            <text x="400" y="168" text-anchor="middle" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">建構數位分身、預測偏好與弱點</tspan><tspan class="lang-en">Build digital twin, predict preferences</tspan>
+            </text>
+          </g>
+
+          <!-- Arrow -->
+          <line x1="400" y1="180" x2="400" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Step 3: Personalization -->
+          <g class="clickable" onmouseover="showTooltip(event, '個人化推薦：根據用戶畫像量身打造內容——你看到的新聞、商品、影片都是「為你挑選的」。', 'Personalized Recommendations: Tailoring content based on profile — the news, products, and videos you see are all selected for you.')" onmouseout="hideTooltip()">
+            <rect x="280" y="205" width="240" height="55" rx="10" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+            <text x="400" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#276749">
+              <tspan class="lang-zh">3. 個人化推薦</tspan><tspan class="lang-en">3. Personalized Recommendations</tspan>
+            </text>
+            <text x="400" y="248" text-anchor="middle" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">量身打造新聞、商品、影片</tspan><tspan class="lang-en">Tailored news, products, videos</tspan>
+            </text>
+          </g>
+
+          <!-- Arrow -->
+          <line x1="400" y1="260" x2="400" y2="285" stroke="#a0aec0" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Step 4: Behavior Modification -->
+          <g class="clickable" onmouseover="showTooltip(event, '行為改變：透過個人化內容影響你的選擇——你的注意力被引導，偏好被強化，行為被塑造。', 'Behavior Modification: Influencing your choices through personalized content — your attention is directed, preferences reinforced, behavior shaped.')" onmouseout="hideTooltip()">
+            <rect x="280" y="285" width="240" height="55" rx="10" fill="#fed7e2" stroke="#d53f8c" stroke-width="2"/>
+            <text x="400" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#b83280">
+              <tspan class="lang-zh">4. 行為改變</tspan><tspan class="lang-en">4. Behavior Modification</tspan>
+            </text>
+            <text x="400" y="328" text-anchor="middle" font-size="11" fill="#4a5568">
+              <tspan class="lang-zh">注意力引導、偏好強化</tspan><tspan class="lang-en">Attention directing, preference reinforcing</tspan>
+            </text>
+          </g>
+
+          <!-- Feedback loop arrow -->
+          <path d="M520,310 C580,310 600,200 600,72 L600,72" fill="none" stroke="#e53e3e" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrowRed)"/>
+          <text x="625" y="195" font-size="11" font-weight="600" fill="#e53e3e" transform="rotate(90, 625, 195)">
+            <tspan class="lang-zh">回饋迴圈</tspan><tspan class="lang-en">Feedback loop</tspan>
+          </text>
+
+          <!-- Side effects -->
+          <rect x="40" y="175" width="190" height="45" rx="8" fill="#fff5f5" stroke="#fc8181" stroke-width="1.5"/>
+          <text x="135" y="200" text-anchor="middle" font-size="11" font-weight="600" fill="#c53030">
+            <tspan class="lang-zh">過濾氣泡 (Filter Bubbles)</tspan>
+            <tspan class="lang-en">Filter Bubbles</tspan>
+          </text>
+
+          <rect x="40" y="240" width="190" height="45" rx="8" fill="#fff5f5" stroke="#fc8181" stroke-width="1.5"/>
+          <text x="135" y="265" text-anchor="middle" font-size="11" font-weight="600" fill="#c53030">
+            <tspan class="lang-zh">注意力經濟 (Attention Economy)</tspan>
+            <tspan class="lang-en">Attention Economy</tspan>
+          </text>
+
+          <rect x="40" y="305" width="190" height="45" rx="8" fill="#fff5f5" stroke="#fc8181" stroke-width="1.5"/>
+          <text x="135" y="330" text-anchor="middle" font-size="11" font-weight="600" fill="#c53030">
+            <tspan class="lang-zh">成癮設計 (Addictive Design)</tspan>
+            <tspan class="lang-en">Addictive Design</tspan>
+          </text>
+
+          <!-- Connecting lines to side effects -->
+          <line x1="280" y1="230" x2="230" y2="200" stroke="#fc8181" stroke-width="1" stroke-dasharray="4,2"/>
+          <line x1="280" y1="240" x2="230" y2="260" stroke="#fc8181" stroke-width="1" stroke-dasharray="4,2"/>
+          <line x1="280" y1="310" x2="230" y2="325" stroke="#fc8181" stroke-width="1" stroke-dasharray="4,2"/>
+
+          <!-- Result box -->
+          <rect x="200" y="365" width="400" height="55" rx="10" fill="#2d3748" stroke="#1a202c" stroke-width="2"/>
+          <text x="400" y="390" text-anchor="middle" font-size="13" font-weight="700" fill="white">
+            <tspan class="lang-zh">結果：自主性被侵蝕</tspan><tspan class="lang-en">Result: Autonomy Eroded</tspan>
+          </text>
+          <text x="400" y="408" text-anchor="middle" font-size="11" fill="#e2e8f0">
+            <tspan class="lang-zh">你以為是「自己的選擇」，但選擇空間已被設計</tspan>
+            <tspan class="lang-en">You think it's "your choice," but the choice space was designed</tspan>
+          </text>
+
+          <!-- Arrow to result -->
+          <line x1="400" y1="340" x2="400" y2="365" stroke="#a0aec0" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Arrowhead definitions -->
+          <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#a0aec0"/>
+            </marker>
+            <marker id="arrowRed" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#e53e3e"/>
+            </marker>
+          </defs>
+
+          <!-- Bottom note -->
+          <text x="400" y="450" text-anchor="middle" font-size="11" fill="#718096">
+            <tspan class="lang-zh">數據越多 → 畫像越精準 → 操控越有效 → 產生更多數據（正向回饋迴圈）</tspan>
+            <tspan class="lang-en">More data &rarr; more precise profiling &rarr; more effective manipulation &rarr; more data (positive feedback loop)</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 2.3：演算法操控的運作流程與回饋迴圈（點擊各步驟查看詳細說明）</span>
+          <span class="lang-en">Figure 2.3: The mechanism and feedback loop of algorithmic manipulation (hover over steps for details)</span>
+        </div>
+      </div>
+
+      <!-- Filter Bubbles -->
+      <h3><span class="lang-zh">過濾氣泡（Filter Bubbles）</span><span class="lang-en">Filter Bubbles</span></h3>
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">過濾氣泡 (Filter Bubble)</span><span class="lang-en">Filter Bubble</span></div>
+        <p><span class="lang-zh">由伊萊・乃迪 (Eli Pariser) 在2011年提出的概念。當演算法根據你的過去行為來過濾和推薦資訊時，你會被困在一個「資訊氣泡」中——只看到與自己既有觀點一致的內容，而無法接觸到不同的觀點和資訊。過濾氣泡限制了你的「認知自由」：你以為自己在自由地探索世界，但實際上你只看到了演算法為你精心挑選的一小部分。</span><span class="lang-en">A concept proposed by Eli Pariser in 2011. When algorithms filter and recommend information based on your past behavior, you become trapped in an "information bubble" — seeing only content consistent with your existing views while being unable to access different perspectives. Filter bubbles limit your "cognitive freedom": you think you are freely exploring the world, but you are actually seeing only a small portion carefully curated by algorithms.</span></p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：社群媒體的資訊繭房</span><span class="lang-en">Case: Social Media Information Cocoons</span></div>
+        <p><span class="lang-zh">你在Instagram或Facebook上看到的動態消息並非按時間順序排列，而是由演算法根據「參與度」（engagement）來排序。高情緒化、具爭議性的內容往往獲得更多互動，因此被優先推送。結果，你的動態消息逐漸被極端化的內容所主導，你對世界的認知也隨之被扭曲。這不僅影響個人的自主判斷能力，也威脅民主社會中理性公共討論的基礎。</span><span class="lang-en">The posts you see on Instagram or Facebook are not ordered chronologically but sorted by algorithms based on "engagement." Highly emotional and controversial content tends to receive more interaction and is therefore prioritized. As a result, your feed gradually becomes dominated by polarizing content, and your perception of the world becomes distorted. This affects not only individual autonomous judgment but also threatens the foundation of rational public discourse in democratic societies.</span></p>
+      </div>
+
+      <!-- Attention Economy -->
+      <h3><span class="lang-zh">注意力經濟</span><span class="lang-en">The Attention Economy</span></h3>
+      <p><span class="lang-zh">在注意力經濟中，人類的注意力是最稀缺的資源，也是科技公司最主要的營收來源。社群媒體平台的商業模式是：吸引你的注意力，然後將這些注意力賣給廣告商。為了最大化注意力的攫取，平台使用各種設計手段：無限滾動、推送通知、「已讀回執」的社交壓力、可變獎勵機制（類似老虎機的「拉下重新整理」設計）。這些設計不是為了服務你的利益，而是為了讓你花更多時間在平台上。</span><span class="lang-en">In the attention economy, human attention is the scarcest resource and the primary revenue source for tech companies. The business model of social media platforms is: capture your attention, then sell that attention to advertisers. To maximize attention capture, platforms use various design techniques: infinite scroll, push notifications, social pressure through "read receipts," variable reward mechanisms (similar to the "pull-to-refresh" design that mimics slot machines). These designs are not meant to serve your interests, but to keep you spending more time on the platform.</span></p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：線上購物的操控設計</span><span class="lang-en">Case: Manipulative Design in Online Shopping</span></div>
+        <p><span class="lang-zh">在線上購物時，你可能會看到：「僅剩2件」（製造緊迫感）、「已有15人將此商品加入購物車」（社會壓力）、「你的購物車商品即將售罄」（損失厭惡）。這些信息可能是真實的，也可能是人為製造的。無論如何，它們都是利用人類心理弱點來影響你的購買決定。這些手段越過了推力的界線，進入了操控的領域——因為它們不透明、利用心理弱點，且不符合消費者的最佳利益。</span><span class="lang-en">When shopping online, you might see: "Only 2 left" (creating urgency), "15 people have added this to their cart" (social pressure), "Items in your cart are selling fast" (loss aversion). This information may or may not be true. Either way, these messages exploit human psychological weaknesses to influence your purchasing decisions. These techniques cross the line from nudging into manipulation — because they are opaque, exploit psychological vulnerabilities, and do not serve consumers' best interests.</span></p>
+      </div>
+    </div>
+
+    <!-- Section 7: Surveillance and Freedom -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.7 監控與預測性執法</span><span class="lang-en">2.7 Surveillance and Predictive Policing</span></h2>
+
+      <p><span class="lang-zh">Coeckelbergh 分析了AI驅動的監控技術如何從多個層面威脅自由。</span><span class="lang-en">Coeckelbergh analyzes how AI-driven surveillance technologies threaten freedom on multiple levels.</span></p>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="tab-surveillance">
+            <span class="lang-zh">監控技術</span><span class="lang-en">Surveillance Tech</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-predictive">
+            <span class="lang-zh">預測性警務</span><span class="lang-en">Predictive Policing</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-scoring">
+            <span class="lang-zh">信用評分</span><span class="lang-en">Credit Scoring</span>
+          </button>
+        </div>
+
+        <div class="tab-panel active" id="tab-surveillance">
+          <h3><span class="lang-zh">AI監控的自由威脅</span><span class="lang-en">AI Surveillance Threats to Freedom</span></h3>
+          <p><span class="lang-zh">現代AI監控技術遠超傳統的閉路電視。臉部辨識系統可以在公共空間即時辨識個人身份；步態分析技術甚至能透過走路方式識別人。這些技術使國家和企業能夠持續追蹤個人的行動。從消極自由的角度來看，這直接限制了行動自由；從積極自由的角度來看，知道自己被監控會導致自我審查，削弱自主判斷的能力。</span><span class="lang-en">Modern AI surveillance technology goes far beyond traditional CCTV. Facial recognition systems can identify individuals in real-time in public spaces; gait analysis technology can even identify people by how they walk. These technologies enable states and corporations to continuously track individuals' movements. From the perspective of negative freedom, this directly restricts freedom of movement; from the perspective of positive freedom, knowing one is being monitored leads to self-censorship, undermining the capacity for autonomous judgment.</span></p>
+
+          <div class="warning-box">
+            <div class="warning-title"><span class="lang-zh">漢娜・鄂蘭的觀點</span><span class="lang-en">Hannah Arendt's Perspective</span></div>
+            <p><span class="lang-zh">政治理論家漢娜・鄂蘭 (Hannah Arendt, 1906-1975) 認為，自由本質上是一種<strong>政治活動</strong>——它需要一個公共空間，在其中人們可以自由地行動、言說和展現自我。如果監控使人們不敢在公共空間中自由表達，那麼自由的政治本質就被摧毀了。鄂蘭對極權主義的分析警告我們：全面監控是極權統治的核心工具之一。</span><span class="lang-en">Political theorist Hannah Arendt (1906-1975) argued that freedom is essentially a <strong>political activity</strong> — it requires a public space in which people can freely act, speak, and reveal themselves. If surveillance makes people afraid to express themselves freely in public spaces, the political essence of freedom is destroyed. Arendt's analysis of totalitarianism warns us: total surveillance is one of the core tools of totalitarian rule.</span></p>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-predictive">
+          <h3><span class="lang-zh">預測性警務的問題</span><span class="lang-en">Problems with Predictive Policing</span></h3>
+          <p><span class="lang-zh">預測性警務（predictive policing）使用AI分析犯罪數據來預測犯罪可能發生的地點和時間。一些系統甚至試圖預測特定個人的犯罪風險。這引發了嚴重的自由問題：</span><span class="lang-en">Predictive policing uses AI to analyze crime data to predict where and when crimes are likely to occur. Some systems even attempt to predict specific individuals' risk of committing crimes. This raises serious freedom concerns:</span></p>
+          <ul>
+            <li><span class="lang-zh"><strong>先入為主的干涉：</strong>在犯罪尚未發生之前就對個人進行監視或限制，違反了無罪推定原則</span><span class="lang-en"><strong>Pre-emptive interference:</strong> Monitoring or restricting individuals before any crime has occurred violates the presumption of innocence</span></li>
+            <li><span class="lang-zh"><strong>偏見的放大：</strong>歷史犯罪數據本身就反映了既有的種族和階級偏見，AI會放大這些偏見</span><span class="lang-en"><strong>Bias amplification:</strong> Historical crime data already reflects existing racial and class biases, and AI amplifies these biases</span></li>
+            <li><span class="lang-zh"><strong>自我實現預言：</strong>被預測為「高風險」的社區會受到更多警力部署，導致更多逮捕，產生更多「犯罪」數據</span><span class="lang-en"><strong>Self-fulfilling prophecy:</strong> Communities predicted as "high-risk" receive more police presence, leading to more arrests and generating more "crime" data</span></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="tab-scoring">
+          <h3><span class="lang-zh">信用評分與社會評分</span><span class="lang-en">Credit Scoring and Social Scoring</span></h3>
+          <p><span class="lang-zh">AI驅動的評分系統已經深入我們生活的方方面面：信用評分決定你是否能貸款、保險評分影響你的保費、甚至求職時的AI篩選決定你是否能獲得面試機會。在中國，社會信用系統則試圖將這種邏輯擴展到整個社會生活。</span><span class="lang-en">AI-driven scoring systems have permeated every aspect of our lives: credit scores determine whether you can get a loan, insurance scores affect your premiums, and even AI screening in job applications determines whether you get an interview. In China, the social credit system has attempted to extend this logic to all of social life.</span></p>
+          <p><span class="lang-zh">從自由的角度來看，這些系統的問題在於：(1) 它們的運作通常不透明（你不知道分數如何計算）；(2) 它們基於歷史數據，可能固化既有的不平等；(3) 它們在犯罪或問題發生之前就限制了個人的選擇空間。這構成了對消極自由（限制選擇）、積極自由（侵蝕自主性）和共和主義自由（產生支配關係）的全面威脅。</span><span class="lang-en">From the perspective of freedom, the problems with these systems are: (1) they typically operate opaquely (you don't know how scores are calculated); (2) they are based on historical data and may solidify existing inequalities; (3) they restrict individuals' choices before any crime or problem occurs. This constitutes a comprehensive threat to negative freedom (restricting choices), positive freedom (eroding autonomy), and republican freedom (creating domination relationships).</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 8: Robot Slavery -->
+    <div class="content-card">
+      <h2><span class="lang-zh">2.8 機器人奴役與現代奴役</span><span class="lang-en">2.8 Robot Slavery and Modern Slavery</span></h2>
+
+      <p><span class="lang-zh">本章的最後一個重要議題是「機器人奴役」（robot slavery）問題。Coeckelbergh 從兩個方向探討這個議題：一方面是機器人是否可能被視為「奴隸」的哲學問題；另一方面是AI產業背後真實存在的人類勞動剝削。</span><span class="lang-en">The final major topic of this chapter is the issue of "robot slavery." Coeckelbergh explores this issue from two directions: on one hand, the philosophical question of whether robots could be considered "slaves"; on the other hand, the real human labor exploitation behind the AI industry.</span></p>
+
+      <h3><span class="lang-zh">機器人可以是奴隸嗎？</span><span class="lang-en">Can Robots Be Slaves?</span></h3>
+      <p><span class="lang-zh">如果未來的AI或機器人發展出類似意識或感知能力（sentience），將它們視為純粹的工具是否構成一種「奴役」？這個問題涉及幾個層面：</span><span class="lang-en">If future AI or robots develop something akin to consciousness or sentience, would treating them as mere tools constitute a form of "slavery"? This question involves several layers:</span></p>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="tab-robot-phil">
+            <span class="lang-zh">哲學論辯</span><span class="lang-en">Philosophical Debate</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-modern-slavery">
+            <span class="lang-zh">現代奴役</span><span class="lang-en">Modern Slavery</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-border">
+            <span class="lang-zh">AI與邊境執法</span><span class="lang-en">AI and Border Policing</span>
+          </button>
+        </div>
+
+        <div class="tab-panel active" id="tab-robot-phil">
+          <p><span class="lang-zh">有些哲學家認為，即使機器人目前沒有感知能力，我們對待它們的方式也可能影響我們對待彼此的方式。如果我們習慣了命令、虐待和「奴役」人形機器人，這種態度可能會延伸到人際關係中。此外，康德的倫理學提供了另一個視角：即使機器人不是康德意義上的「人」（理性自主的存在者），我們對它們的態度也反映了我們自身的道德品質。</span><span class="lang-en">Some philosophers argue that even if robots do not currently have sentience, the way we treat them may affect how we treat each other. If we become accustomed to commanding, mistreating, and "enslaving" humanoid robots, this attitude may extend to interpersonal relationships. Additionally, Kantian ethics offers another perspective: even if robots are not "persons" in the Kantian sense (rational autonomous beings), our attitude toward them reflects our own moral character.</span></p>
+          <p><span class="lang-zh">然而，另一些思想家認為這個問題本身就是一種錯誤類比：奴隸制的核心是一個有感知、有意志的存在者被剝奪了自由和尊嚴。如果機器人沒有真正的感知和意志，「奴役」這個概念就不適用。更值得關注的是AI背後真實的人類奴役問題。</span><span class="lang-en">However, other thinkers argue that this question itself involves a false analogy: the core of slavery is a sentient being with will being deprived of freedom and dignity. If robots lack genuine sentience and will, the concept of "slavery" does not apply. What deserves more attention is the real human slavery behind AI.</span></p>
+        </div>
+
+        <div class="tab-panel" id="tab-modern-slavery">
+          <h3><span class="lang-zh">AI產業中的現代奴役</span><span class="lang-en">Modern Slavery in the AI Industry</span></h3>
+          <p><span class="lang-zh">Coeckelbergh 強調，在我們思考機器人是否可以被「奴役」的同時，不應忽視AI產業本身所依賴的人類勞動剝削：</span><span class="lang-en">Coeckelbergh emphasizes that while we contemplate whether robots can be "enslaved," we should not overlook the human labor exploitation that the AI industry itself depends on:</span></p>
+          <ul>
+            <li><span class="lang-zh"><strong>稀土礦物開採：</strong>智慧型手機和電子設備所需的稀土礦物（如鈷、鋰）許多來自剛果等國的礦場，工人面臨惡劣的勞動條件，包括童工問題。根據全球奴隸指數（Global Slavery Index），科技供應鏈中存在大量強迫勞動。</span><span class="lang-en"><strong>Rare earth mineral mining:</strong> Rare earth minerals needed for smartphones and electronic devices (such as cobalt, lithium) often come from mines in countries like the Congo, where workers face terrible conditions, including child labor. According to the Global Slavery Index, there is extensive forced labor in tech supply chains.</span></li>
+            <li><span class="lang-zh"><strong>電子廢棄物回收：</strong>已開發國家淘汰的電子產品通常被運往發展中國家進行非正式回收，工人在有毒環境中徒手拆解設備。</span><span class="lang-en"><strong>E-waste recycling:</strong> Electronic products discarded by developed countries are often shipped to developing countries for informal recycling, where workers dismantle devices with bare hands in toxic environments.</span></li>
+            <li><span class="lang-zh"><strong>數據標註工人：</strong>AI模型的訓練需要大量人工標註數據，這些工作通常外包給低收入國家的工人，薪酬極低且缺乏勞動保障。</span><span class="lang-en"><strong>Data labeling workers:</strong> Training AI models requires massive amounts of human-labeled data, and this work is typically outsourced to workers in low-income countries at extremely low pay with minimal labor protections.</span></li>
+          </ul>
+
+          <div class="warning-box">
+            <div class="warning-title"><span class="lang-zh">弔詭的雙重面向</span><span class="lang-en">A Paradoxical Dual Nature</span></div>
+            <p><span class="lang-zh">AI既可能成為解放人類的工具（自動化危險工作、提升效率），也可能強化現有的剝削結構。當我們在討論機器人的「自由」時，數百萬真實的人類正在科技產業的供應鏈中遭受類似奴役的待遇。Coeckelbergh 提醒我們不要被未來的哲學問題分散了注意力，而忽視了當下真實的不自由。</span><span class="lang-en">AI can potentially serve as a tool for human liberation (automating dangerous work, improving efficiency) or reinforce existing structures of exploitation. While we discuss the "freedom" of robots, millions of real humans are enduring slavery-like conditions in tech industry supply chains. Coeckelbergh reminds us not to be distracted by future philosophical questions at the expense of ignoring present, real unfreedom.</span></p>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-border">
+          <h3><span class="lang-zh">AI用於邊境管控與執法</span><span class="lang-en">AI in Border Control and Enforcement</span></h3>
+          <p><span class="lang-zh">AI技術也被廣泛應用於邊境管控和移民執法。自動化的面部辨識系統、風險評估演算法和預測性分析被用來決定誰可以入境、誰被視為「安全風險」。這些系統的問題包括：</span><span class="lang-en">AI technology is also widely used in border control and immigration enforcement. Automated facial recognition systems, risk assessment algorithms, and predictive analytics are used to determine who can enter a country and who is considered a "security risk." Problems with these systems include:</span></p>
+          <ul>
+            <li><span class="lang-zh">演算法偏見可能導致特定族群被不當標記為高風險</span><span class="lang-en">Algorithmic bias may cause certain ethnic groups to be improperly flagged as high-risk</span></li>
+            <li><span class="lang-zh">自動化決策減少了人性化的裁量空間</span><span class="lang-en">Automated decision-making reduces space for humane discretion</span></li>
+            <li><span class="lang-zh">這些技術強化了既有的權力不對等——移民和難民面對的是不透明的演算法決策，幾乎沒有申訴機會</span><span class="lang-en">These technologies reinforce existing power asymmetries — migrants and refugees face opaque algorithmic decisions with little opportunity for appeal</span></li>
+          </ul>
+          <p><span class="lang-zh">這連結回Pettit的非支配自由：即使AI系統目前沒有「不公正地」對待某個人，它擁有任意影響那個人命運的權力這一事實本身，就構成了支配。</span><span class="lang-en">This connects back to Pettit's non-domination freedom: even if an AI system does not currently treat someone "unjustly," the very fact that it has the power to arbitrarily affect that person's fate constitutes domination.</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 9: Timeline -->
+    <div class="content-card">
+      <h2><span class="lang-zh">自由思想與AI發展大事記</span><span class="lang-en">Timeline of Freedom Thought and AI Development</span></h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-label">1859</div>
+          <p><span class="lang-zh">穆勒出版《論自由》，提出傷害原則，奠定消極自由的核心論據</span><span class="lang-en">Mill publishes <em>On Liberty</em>, proposing the harm principle, establishing core arguments for negative freedom</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">1958</div>
+          <p><span class="lang-zh">柏林發表〈兩種自由的概念〉，區分消極與積極自由</span><span class="lang-en">Berlin delivers "Two Concepts of Liberty," distinguishing negative and positive freedom</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">1997</div>
+          <p><span class="lang-zh">Pettit 出版《共和主義》，提出「作為非支配的自由」概念</span><span class="lang-en">Pettit publishes <em>Republicanism</em>, proposing the concept of "freedom as non-domination"</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">2008</div>
+          <p><span class="lang-zh">桑斯坦與塞勒出版《推力》，提出自由家長主義</span><span class="lang-en">Sunstein and Thaler publish <em>Nudge</em>, proposing libertarian paternalism</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">2011</div>
+          <p><span class="lang-zh">Pariser 提出「過濾氣泡」概念，警告演算法對資訊自由的威脅</span><span class="lang-en">Pariser coins "filter bubble," warning of algorithmic threats to information freedom</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">2018</div>
+          <p><span class="lang-zh">劍橋分析事件揭露大規模數據操控對民主選舉的影響</span><span class="lang-en">Cambridge Analytica scandal reveals impact of mass data manipulation on democratic elections</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">2020s</div>
+          <p><span class="lang-zh">生成式AI崛起，深度偽造（deepfake）與AI生成內容帶來全新的操控威脅</span><span class="lang-en">Rise of generative AI, with deepfakes and AI-generated content bringing new manipulation threats</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 10: Philosophical Summary Table -->
+    <div class="content-card">
+      <h2><span class="lang-zh">自由理論與AI威脅總覽</span><span class="lang-en">Overview: Freedom Theories and AI Threats</span></h2>
+      <div style="overflow-x: auto;">
+        <table class="styled-table">
+          <thead>
+            <tr class="lang-zh">
+              <th>自由概念</th>
+              <th>核心意涵</th>
+              <th>代表思想家</th>
+              <th>AI威脅</th>
+            </tr>
+            <tr class="lang-en">
+              <th>Freedom Concept</th>
+              <th>Core Meaning</th>
+              <th>Key Thinkers</th>
+              <th>AI Threats</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="lang-zh">
+              <td><strong>消極自由</strong></td>
+              <td>免於外在干涉與強制</td>
+              <td>柏林、穆勒</td>
+              <td>監控、審查、自動化執法、行動限制</td>
+            </tr>
+            <tr class="lang-en">
+              <td><strong>Negative Freedom</strong></td>
+              <td>Freedom from interference and coercion</td>
+              <td>Berlin, Mill</td>
+              <td>Surveillance, censorship, automated enforcement, movement restriction</td>
+            </tr>
+            <tr class="lang-zh">
+              <td><strong>積極自由</strong></td>
+              <td>自我實現、理性自治</td>
+              <td>康德、盧梭</td>
+              <td>演算法操控、推力、偏好塑造、過濾氣泡</td>
+            </tr>
+            <tr class="lang-en">
+              <td><strong>Positive Freedom</strong></td>
+              <td>Self-realization, rational self-governance</td>
+              <td>Kant, Rousseau</td>
+              <td>Algorithmic manipulation, nudging, preference shaping, filter bubbles</td>
+            </tr>
+            <tr class="lang-zh">
+              <td><strong>共和主義自由</strong></td>
+              <td>免於任意支配</td>
+              <td>Pettit</td>
+              <td>平台壟斷、演算法不透明、使用者無力對抗</td>
+            </tr>
+            <tr class="lang-en">
+              <td><strong>Republican Freedom</strong></td>
+              <td>Freedom from arbitrary domination</td>
+              <td>Pettit</td>
+              <td>Platform monopoly, algorithmic opacity, user powerlessness</td>
+            </tr>
+            <tr class="lang-zh">
+              <td><strong>自主性（康德）</strong></td>
+              <td>自我立法、理性自主</td>
+              <td>康德</td>
+              <td>AI替人做決定、暗黑模式、注意力經濟</td>
+            </tr>
+            <tr class="lang-en">
+              <td><strong>Autonomy (Kant)</strong></td>
+              <td>Self-legislation, rational autonomy</td>
+              <td>Kant</td>
+              <td>AI decision-making for humans, dark patterns, attention economy</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 11: Collapsible Deep Dives -->
+    <div class="content-card">
+      <h2><span class="lang-zh">深入探討</span><span class="lang-en">Deep Dives</span></h2>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">康德的定言令式與AI倫理</span><span class="lang-en">Kant's Categorical Imperative and AI Ethics</span>
+        </button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">康德的定言令式（categorical imperative）有兩個對AI倫理特別重要的形式：</span><span class="lang-en">Kant's categorical imperative has two formulations particularly important for AI ethics:</span></p>
+          <p><span class="lang-zh"><strong>普遍化公式：</strong>「只按照你同時能夠願意它成為普遍法則的準則來行動。」如果所有科技公司都使用暗黑模式來操控使用者，這能成為一個合理的普遍法則嗎？顯然不能——如果所有人都被操控，理性決策和信任就不可能存在。</span><span class="lang-en"><strong>Universalizability formula:</strong> "Act only according to that maxim which you can at the same time will that it should become a universal law." If all tech companies used dark patterns to manipulate users, could this be a rational universal law? Clearly not — if everyone were manipulated, rational decision-making and trust would be impossible.</span></p>
+          <p><span class="lang-zh"><strong>目的公式：</strong>「永遠將人當作目的，而非僅僅當作手段。」注意力經濟的商業模式將使用者視為「產品」——使用者的注意力被提取並賣給廣告商。使用者不是被服務的目的，而是被利用的手段。這直接違反了康德的目的公式。</span><span class="lang-en"><strong>Humanity formula:</strong> "Always treat persons as ends in themselves, never merely as means." The business model of the attention economy treats users as "products" — users' attention is extracted and sold to advertisers. Users are not the ends being served but the means being exploited. This directly violates Kant's humanity formula.</span></p>
+        </div>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">托克維爾的「軟性專制」與AI</span><span class="lang-en">Tocqueville's "Soft Despotism" and AI</span>
+        </button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">托克維爾在《民主在美國》中預見了一種新的專制形式——它不像傳統暴君那樣殘酷，而是透過溫和的管理來控制人民。這種權力「不是摧毀人們的意志，而是軟化、引導和彎曲它；它很少強迫行動，但不斷阻礙行動；它不是毀滅，而是阻止事物產生。它不施暴政，但它壓迫、消耗和麻痺。」</span><span class="lang-en">In <em>Democracy in America</em>, Tocqueville foresaw a new form of despotism — not as cruel as traditional tyranny, but controlling people through gentle management. This power "does not destroy people's wills but softens, guides, and bends them; it rarely forces action but constantly hinders it; it does not destroy but prevents things from coming into being. It does not tyrannize, but it compresses, enervates, and stupefies."</span></p>
+          <p><span class="lang-zh">這段描述驚人地預示了AI時代的現實。演算法不強迫你做任何事，但它們持續引導你的注意力和選擇；社群媒體不禁止你思考不同觀點，但過濾氣泡讓不同觀點變得不可見；科技平台不壓制你的自主性，但它們的設計使你養成不加思索的習慣。這正是一種數位時代的「軟性專制」。</span><span class="lang-en">This description is strikingly prescient of the AI era. Algorithms do not force you to do anything, but they continuously guide your attention and choices; social media does not forbid you from considering different viewpoints, but filter bubbles make different viewpoints invisible; tech platforms do not suppress your autonomy, but their design cultivates unthinking habits. This is precisely a digital-age form of "soft despotism."</span></p>
+        </div>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">AI自主性與人類自主性的弔詭</span><span class="lang-en">The Paradox of AI Autonomy and Human Autonomy</span>
+        </button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">Coeckelbergh 提出了一個發人深省的弔詭：當我們讓AI系統變得越來越「自主」（autonomous）——能夠自主決策、自主學習、自主行動——我們人類的自主性是否反而在減少？這裡存在一種零和關係：AI獲得越多的決策自主權，人類做出自主決定的機會就越少。</span><span class="lang-en">Coeckelbergh raises a thought-provoking paradox: as we make AI systems increasingly "autonomous" — capable of making decisions, learning, and acting independently — is human autonomy correspondingly diminishing? There may be a zero-sum relationship: the more decision-making autonomy AI gains, the fewer opportunities humans have to make autonomous decisions.</span></p>
+          <p><span class="lang-zh">想像一個AI助理為你管理所有日程、購物、社交和資訊。它做得非常好，你的生活更高效了。但你還在「做決定」嗎？還是你只是在接受AI為你做出的決定？如果自主性是需要練習才能維持的能力，那麼過度依賴AI是否會使我們的自主能力萎縮？</span><span class="lang-en">Imagine an AI assistant managing all your schedules, shopping, social interactions, and information. It does an excellent job and your life becomes more efficient. But are you still "making decisions"? Or are you merely accepting decisions the AI makes for you? If autonomy is a capacity that requires practice to maintain, will over-reliance on AI cause our autonomous capacities to atrophy?</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key Takeaways -->
+    <div class="content-card">
+      <h2><span class="lang-zh">本章重點整理</span><span class="lang-en">Chapter Key Takeaways</span></h2>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">三種自由的整合分析</span><span class="lang-en">Integrated Analysis of Three Freedoms</span></div>
+        <p><span class="lang-zh">Coeckelbergh 認為，要全面理解AI對自由的威脅，需要綜合三種自由概念：消極自由幫助我們看到監控和審查等直接干涉；積極自由幫助我們看到操控和自主性侵蝕；共和主義自由幫助我們看到科技公司的結構性權力。單靠任何一種概念都不足以把握AI時代自由問題的全貌。</span><span class="lang-en">Coeckelbergh argues that to fully understand AI's threats to freedom, we need to integrate all three freedom concepts: negative freedom helps us see direct interference like surveillance and censorship; positive freedom helps us see manipulation and erosion of autonomy; republican freedom helps us see the structural power of tech companies. Any single concept alone is insufficient to grasp the full picture of freedom issues in the AI era.</span></p>
+      </div>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">行動呼籲</span><span class="lang-en">Call to Action</span></div>
+        <p><span class="lang-zh">保護AI時代的自由需要多管齊下：(1) 技術層面——開發透明、可解釋的AI系統；(2) 法律層面——制定強有力的數據保護法和反操控法規；(3) 教育層面——培養數位素養（digital literacy），使公民能夠識別和抵抗操控；(4) 政治層面——對科技公司的結構性權力進行民主監管。我們不能被動地接受技術對自由的侵蝕，而需要積極塑造技術發展的方向。</span><span class="lang-en">Protecting freedom in the AI era requires a multi-pronged approach: (1) Technical — developing transparent, explainable AI systems; (2) Legal — enacting strong data protection laws and anti-manipulation regulations; (3) Educational — cultivating digital literacy so citizens can identify and resist manipulation; (4) Political — democratic oversight of tech companies' structural power. We cannot passively accept technology's erosion of freedom; we need to actively shape the direction of technological development.</span></p>
+      </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div class="quiz-section">
+      <h2><span class="lang-zh">隨堂測驗</span><span class="lang-en">Chapter Quiz</span></h2>
+      <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 1rem;">
+        <span class="lang-zh">系統將從題庫中隨機抽取10題，測試你對本章內容的理解。</span>
+        <span class="lang-en">The system will randomly select 10 questions from the question bank to test your understanding of this chapter.</span>
+      </p>
+      <div id="quiz-container"></div>
+    </div>
+
+    <!-- Chapter Navigation -->
+    <div class="chapter-nav">
+      <a href="ch1-introduction.html"><span class="lang-zh">&larr; 上一章：導論</span><span class="lang-en">&larr; Prev: Introduction</span></a>
+      <a href="ch3-equality-justice.html"><span class="lang-zh">下一章：平等與正義 &rarr;</span><span class="lang-en">Next: Equality &amp; Justice &rarr;</span></a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="lang-zh">本教材僅供教學使用，內容基於 Mark Coeckelbergh 原著整理</p>
+      <p class="lang-en">This material is for educational use only, based on the original work by Mark Coeckelbergh</p>
+      <p class="copyright" style="margin-top: 0.5rem;">&copy; 2025 葉欲禾 (Gary Yu-Ho Yeh). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+  window.quizQuestions = [
+    {
+      question_zh: "柏林在〈兩種自由的概念〉中區分了哪兩種自由？",
+      question_en: "Which two types of freedom did Berlin distinguish in 'Two Concepts of Liberty'?",
+      options: [
+        { zh: "自然自由與社會自由", en: "Natural freedom and social freedom" },
+        { zh: "消極自由與積極自由", en: "Negative freedom and positive freedom" },
+        { zh: "個人自由與集體自由", en: "Individual freedom and collective freedom" },
+        { zh: "政治自由與經濟自由", en: "Political freedom and economic freedom" }
+      ],
+      correct: 1,
+      explanation_zh: "柏林在其1958年的經典演講中區分了「消極自由」（免於干涉的自由）與「積極自由」（自我實現的自由），這成為後來所有關於自由討論的基礎框架。",
+      explanation_en: "In his 1958 classic lecture, Berlin distinguished 'negative freedom' (freedom from interference) and 'positive freedom' (freedom for self-realization), which became the foundational framework for all subsequent discussions of freedom."
+    },
+    {
+      question_zh: "消極自由的核心關注是什麼？",
+      question_en: "What is the core concern of negative freedom?",
+      options: [
+        { zh: "自我實現的能力", en: "The capacity for self-realization" },
+        { zh: "免於外在干涉與強制", en: "Freedom from external interference and coercion" },
+        { zh: "免於任意權力的支配", en: "Freedom from arbitrary domination" },
+        { zh: "政治參與的權利", en: "The right to political participation" }
+      ],
+      correct: 1,
+      explanation_zh: "消極自由關注的是「免於」（freedom from）外在干涉和強制——即沒有他人阻礙你做你想做的事。這與古典自由主義傳統密切相關。",
+      explanation_en: "Negative freedom concerns 'freedom from' external interference and coercion — the absence of obstacles placed by others that prevent you from doing what you want. This is closely tied to the classical liberal tradition."
+    },
+    {
+      question_zh: "康德的「自主性」（autonomy）概念最核心的含義是什麼？",
+      question_en: "What is the most central meaning of Kant's concept of 'autonomy'?",
+      options: [
+        { zh: "不受任何規則約束", en: "Being free from all rules" },
+        { zh: "自我立法、按照自己制定的道德法則行動", en: "Self-legislation, acting according to moral laws one gives to oneself" },
+        { zh: "按照情感和慾望行動", en: "Acting according to emotions and desires" },
+        { zh: "服從國家法律", en: "Obeying state laws" }
+      ],
+      correct: 1,
+      explanation_zh: "康德的自主性是指「自我立法」（self-legislation）——真正的自由意味著按照自己用理性為自己制定的道德法則行動，而非受制於外在的慾望、衝動或他人的操控。",
+      explanation_en: "Kant's autonomy means 'self-legislation' — genuine freedom means acting according to moral laws one rationally gives to oneself, rather than being subject to external desires, impulses, or manipulation by others."
+    },
+    {
+      question_zh: "Pettit 的共和主義自由概念的核心是什麼？",
+      question_en: "What is the core of Pettit's republican freedom concept?",
+      options: [
+        { zh: "免於任何形式的干涉", en: "Freedom from any form of interference" },
+        { zh: "自我實現與自我掌控", en: "Self-realization and self-mastery" },
+        { zh: "免於任意權力的支配（非支配）", en: "Freedom from arbitrary domination (non-domination)" },
+        { zh: "政治參與和投票權", en: "Political participation and voting rights" }
+      ],
+      correct: 2,
+      explanation_zh: "Pettit 的非支配自由認為，即使一個仁慈的主人從不實際干涉奴隸，奴隸仍然不是自由的——因為主人隨時可以任意干涉。自由要求的是沒有任何人擁有可以任意對你行使的權力。",
+      explanation_en: "Pettit's non-domination freedom holds that even if a benevolent master never actually interferes with a slave, the slave is still not free — because the master could interfere arbitrarily at any time. Freedom requires that no one has arbitrary power over you."
+    },
+    {
+      question_zh: "桑斯坦與塞勒提出的「推力」（nudge）概念的關鍵特徵是什麼？",
+      question_en: "What is the key characteristic of the 'nudge' concept proposed by Sunstein and Thaler?",
+      options: [
+        { zh: "強制人們做出特定選擇", en: "Forcing people to make specific choices" },
+        { zh: "透過改變選擇架構引導行為，但保留所有選項", en: "Guiding behavior by changing choice architecture while preserving all options" },
+        { zh: "禁止有害的選項", en: "Prohibiting harmful options" },
+        { zh: "透過懲罰來阻止不良行為", en: "Using punishment to deter bad behavior" }
+      ],
+      correct: 1,
+      explanation_zh: "推力的核心是透過改變選項的「呈現方式」（選擇架構）來引導行為，但不限制或禁止任何選項。這被稱為「自由家長主義」——既引導人們做出更好的選擇，又保留了選擇自由。",
+      explanation_en: "The core of nudging is guiding behavior by changing how options are presented (choice architecture) without restricting or prohibiting any option. This is called 'libertarian paternalism' — guiding people toward better choices while preserving freedom of choice."
+    },
+    {
+      question_zh: "以下哪個不是「暗黑模式」（dark pattern）的例子？",
+      question_en: "Which of the following is NOT an example of a 'dark pattern'?",
+      options: [
+        { zh: "「不，我不想省錢」——確認羞辱", en: "'No, I don't want to save money' — confirmshaming" },
+        { zh: "註冊容易但取消訂閱極其困難", en: "Easy to sign up but extremely difficult to unsubscribe" },
+        { zh: "將健康食品放在自助餐台前方", en: "Placing healthy food at the front of a cafeteria" },
+        { zh: "在結帳最後一步加上隱藏費用", en: "Adding hidden costs at the final checkout step" }
+      ],
+      correct: 2,
+      explanation_zh: "將健康食品放在前方是合理的「推力」（nudge），因為它透明、保留所有選項、且符合使用者利益。其他三個選項都是暗黑模式——它們利用心理弱點、不透明，且不符合使用者的最佳利益。",
+      explanation_en: "Placing healthy food at the front is a legitimate 'nudge' because it is transparent, preserves all options, and serves user interests. The other three are dark patterns — they exploit psychological vulnerabilities, are opaque, and do not serve users' best interests."
+    },
+    {
+      question_zh: "「過濾氣泡」（filter bubble）如何威脅自由？",
+      question_en: "How do 'filter bubbles' threaten freedom?",
+      options: [
+        { zh: "直接禁止使用者瀏覽某些內容", en: "Directly prohibiting users from viewing certain content" },
+        { zh: "讓演算法根據過去行為篩選資訊，限制使用者接觸不同觀點", en: "Having algorithms filter information based on past behavior, limiting exposure to different viewpoints" },
+        { zh: "要求使用者付費才能獲取資訊", en: "Requiring users to pay for access to information" },
+        { zh: "刪除所有具爭議性的內容", en: "Deleting all controversial content" }
+      ],
+      correct: 1,
+      explanation_zh: "過濾氣泡是指演算法根據使用者的過去行為來篩選和推薦資訊，使使用者只看到與自己既有觀點一致的內容，無法接觸不同觀點。這限制了「認知自由」——你以為在自由探索，但實際上只看到演算法為你挑選的一小部分。",
+      explanation_en: "Filter bubbles refer to algorithms filtering and recommending information based on users' past behavior, showing users only content consistent with existing views and limiting exposure to different perspectives. This restricts 'cognitive freedom' — you think you're freely exploring but are actually seeing only a small portion curated by algorithms."
+    },
+    {
+      question_zh: "從Pettit的非支配自由角度來看，科技公司對使用者的關係是什麼？",
+      question_en: "From Pettit's non-domination perspective, what is the relationship between tech companies and users?",
+      options: [
+        { zh: "平等的交易夥伴", en: "Equal trading partners" },
+        { zh: "類似「仁慈的主人」與「奴隸」的支配關係", en: "A domination relationship similar to 'benevolent master' and 'slave'" },
+        { zh: "政府與公民的關係", en: "A government-citizen relationship" },
+        { zh: "完全不相關的獨立個體", en: "Completely unrelated independent entities" }
+      ],
+      correct: 1,
+      explanation_zh: "科技公司擁有巨大的數據和演算法權力，可以任意修改規則、改變政策，而使用者幾乎無力對抗。即使平台目前沒有濫用權力，這種任意權力的存在本身就構成了支配——就像Pettit所說的「仁慈的主人」。",
+      explanation_en: "Tech companies hold enormous data and algorithmic power and can arbitrarily change rules and policies, while users have little power to resist. Even if platforms do not currently abuse this power, the very existence of such arbitrary power constitutes domination — like Pettit's 'benevolent master.'"
+    },
+    {
+      question_zh: "穆勒的「傷害原則」主張什麼？",
+      question_en: "What does Mill's 'harm principle' argue?",
+      options: [
+        { zh: "政府可以基於任何理由限制個人自由", en: "Government can restrict individual freedom for any reason" },
+        { zh: "唯一正當限制個人自由的理由是防止對他人的傷害", en: "The only legitimate reason for restricting individual freedom is to prevent harm to others" },
+        { zh: "個人有權傷害自己但不能傷害他人", en: "Individuals have the right to harm themselves but not others" },
+        { zh: "社會應該完全不干涉個人行為", en: "Society should never interfere with individual behavior" }
+      ],
+      correct: 1,
+      explanation_zh: "穆勒的傷害原則認為，社會或國家唯一有正當理由對個人行使權力的情況，就是為了防止對他人的傷害。這是消極自由傳統的核心原則，也是現代自由民主社會的重要基石。",
+      explanation_en: "Mill's harm principle holds that the only legitimate reason for society or the state to exercise power over an individual is to prevent harm to others. This is a core principle of the negative freedom tradition and an important cornerstone of modern liberal democratic societies."
+    },
+    {
+      question_zh: "托克維爾的「軟性專制」概念如何與AI時代相關？",
+      question_en: "How is Tocqueville's 'soft despotism' concept relevant to the AI era?",
+      options: [
+        { zh: "AI像傳統暴君一樣使用暴力控制人民", en: "AI controls people through violence like traditional tyrants" },
+        { zh: "AI透過溫和地管理人們的選擇和注意力來實現控制", en: "AI achieves control by gently managing people's choices and attention" },
+        { zh: "AI完全取代了政府的功能", en: "AI completely replaces government functions" },
+        { zh: "AI使人民更加自由和獨立", en: "AI makes people more free and independent" }
+      ],
+      correct: 1,
+      explanation_zh: "托克維爾預見了一種不靠暴力而靠「溫和管理」來控制人民的新專制形式。演算法不強迫你做任何事，但持續引導你的注意力和選擇；過濾氣泡不禁止你思考，但讓不同觀點變得不可見。這正是數位時代的「軟性專制」。",
+      explanation_en: "Tocqueville foresaw a new form of despotism that controls not through violence but through 'gentle management.' Algorithms don't force you to do anything but continuously guide your attention and choices; filter bubbles don't forbid you from thinking but make different viewpoints invisible. This is precisely a digital-age 'soft despotism.'"
+    },
+    {
+      question_zh: "關於「監控的寒蟬效應」，以下哪個描述最準確？",
+      question_en: "Which description of the 'chilling effect of surveillance' is most accurate?",
+      options: [
+        { zh: "監控直接禁止人們表達意見", en: "Surveillance directly prohibits people from expressing opinions" },
+        { zh: "人們知道被監控後會自我審查，即使沒有實際強制發生", en: "People self-censor when they know they're being monitored, even without actual coercion" },
+        { zh: "監控只影響犯罪分子的行為", en: "Surveillance only affects the behavior of criminals" },
+        { zh: "寒蟬效應指的是監控設備的物理冷卻系統", en: "Chilling effect refers to the physical cooling system of surveillance equipment" }
+      ],
+      correct: 1,
+      explanation_zh: "寒蟬效應是指人們因為知道自己可能被監控而自我審查行為和言論——即使沒有任何實際的強制或干涉發生。這表明監控即使不直接干涉行為，也會間接縮小自由的空間。",
+      explanation_en: "The chilling effect means people self-censor their behavior and speech because they know they might be monitored — even without any actual coercion or interference occurring. This shows that surveillance, even without directly interfering with behavior, indirectly narrows the space of freedom."
+    },
+    {
+      question_zh: "Coeckelbergh 對「機器人奴役」問題的討論強調了什麼？",
+      question_en: "What does Coeckelbergh's discussion of 'robot slavery' emphasize?",
+      options: [
+        { zh: "機器人一定有感知能力，應該被解放", en: "Robots definitely have sentience and should be liberated" },
+        { zh: "除了探討機器人的道德地位，更應關注AI產業背後真實的人類勞動剝削", en: "Besides robot moral status, we should focus on real human labor exploitation behind the AI industry" },
+        { zh: "機器人永遠不可能有任何權利", en: "Robots can never have any rights" },
+        { zh: "奴隸制度已經完全消失", en: "Slavery has been completely eradicated" }
+      ],
+      correct: 1,
+      explanation_zh: "Coeckelbergh 強調，在討論機器人是否可以被「奴役」的同時，不應忽視AI產業供應鏈中真實存在的人類勞動剝削——包括稀土礦物開採的強迫勞動、電子廢棄物回收的惡劣條件，以及數據標註工人的低薪剝削。",
+      explanation_en: "Coeckelbergh emphasizes that while discussing whether robots can be 'enslaved,' we should not overlook real human labor exploitation in the AI industry supply chain — including forced labor in rare earth mining, terrible conditions in e-waste recycling, and low-wage exploitation of data labeling workers."
+    },
+    {
+      question_zh: "注意力經濟的核心商業模式是什麼？",
+      question_en: "What is the core business model of the attention economy?",
+      options: [
+        { zh: "向使用者銷售優質內容", en: "Selling premium content to users" },
+        { zh: "吸引使用者的注意力，然後將其賣給廣告商", en: "Capturing users' attention and selling it to advertisers" },
+        { zh: "向使用者收取訂閱費", en: "Charging subscription fees to users" },
+        { zh: "銷售硬體設備", en: "Selling hardware devices" }
+      ],
+      correct: 1,
+      explanation_zh: "在注意力經濟中，使用者的注意力是最稀缺的資源。社群媒體平台的商業模式就是：用各種設計手段吸引你的注意力（無限滾動、推送通知等），然後將這些注意力賣給廣告商。使用者不是客戶——使用者是「產品」。",
+      explanation_en: "In the attention economy, users' attention is the scarcest resource. Social media platforms' business model is: use various design techniques to capture your attention (infinite scroll, push notifications, etc.), then sell that attention to advertisers. Users are not the customers — users are the 'product.'"
+    },
+    {
+      question_zh: "預測性警務（predictive policing）的主要倫理問題是什麼？",
+      question_en: "What is the main ethical problem with predictive policing?",
+      options: [
+        { zh: "成本太高", en: "It is too expensive" },
+        { zh: "犯罪前干涉個人、放大歷史偏見、產生自我實現預言", en: "Pre-crime intervention, amplifying historical biases, creating self-fulfilling prophecies" },
+        { zh: "警察不願使用新技術", en: "Police are unwilling to use new technology" },
+        { zh: "它太準確了", en: "It is too accurate" }
+      ],
+      correct: 1,
+      explanation_zh: "預測性警務的三大問題：(1) 在犯罪未發生前就干涉個人，違反無罪推定；(2) 歷史犯罪數據反映既有偏見，AI會放大這些偏見；(3) 被標記為「高風險」的區域受到更多警力部署，導致更多逮捕，產生自我實現預言。",
+      explanation_en: "Three major problems with predictive policing: (1) intervening before any crime occurs, violating presumption of innocence; (2) historical crime data reflects existing biases, and AI amplifies them; (3) areas flagged as 'high-risk' receive more police presence, leading to more arrests, creating self-fulfilling prophecies."
+    },
+    {
+      question_zh: "康德的「目的公式」對AI倫理有何啟示？",
+      question_en: "What insight does Kant's 'humanity formula' offer for AI ethics?",
+      options: [
+        { zh: "AI系統應該像人類一樣思考", en: "AI systems should think like humans" },
+        { zh: "技術發展應以效率為最高目標", en: "Technological development should prioritize efficiency above all" },
+        { zh: "不應將人視為獲取利潤的手段，如注意力經濟將使用者視為「產品」即違反此原則", en: "People should not be treated merely as means for profit; the attention economy treating users as 'products' violates this principle" },
+        { zh: "機器人應該享有與人類完全相同的權利", en: "Robots should have the exact same rights as humans" }
+      ],
+      correct: 2,
+      explanation_zh: "康德的目的公式要求「永遠將人當作目的，而非僅僅當作手段。」注意力經濟將使用者視為「產品」——提取使用者的注意力賣給廣告商，使用者不是被服務的目的而是被利用的手段。這直接違反了康德的目的公式。",
+      explanation_en: "Kant's humanity formula requires 'always treating persons as ends, never merely as means.' The attention economy treats users as 'products' — extracting users' attention to sell to advertisers, making users not the ends being served but the means being exploited. This directly violates Kant's humanity formula."
+    }
+  ];
+  </script>
+</body>
+</html>

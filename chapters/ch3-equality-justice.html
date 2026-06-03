@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第三章：平等與正義 | Chapter 3: Equality and Justice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="site-title">
+        <span class="lang-zh">AI世代 — 互動式教材</span>
+        <span class="lang-en">Philosophy of AI — Interactive Textbook</span>
+      </a>
+      <button class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <!-- ===== CHAPTER HERO ===== -->
+  <section class="chapter-hero">
+    <div class="container">
+      <div class="chapter-number"><span class="lang-zh">第三章</span><span class="lang-en">Chapter 3</span></div>
+      <h1>
+        <span class="lang-zh">平等與正義：由人工智慧所造成的偏見與歧視</span>
+        <span class="lang-en">Equality and Justice: Bias and Discrimination by AI</span>
+      </h1>
+      <p class="subtitle">
+        <span class="lang-zh">演算法偏見與分配正義的挑戰</span>
+        <span class="lang-en">Algorithmic bias and challenges of distributive justice</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+
+    <!-- Learning Objectives -->
+    <div class="objectives">
+      <h3><span class="lang-zh">學習目標</span><span class="lang-en">Learning Objectives</span></h3>
+      <ul>
+        <li class="lang-zh">理解演算法偏見的不同類型及其成因</li>
+        <li class="lang-en">Understand the different types of algorithmic bias and their causes</li>
+        <li class="lang-zh">分析 AI 系統在司法、醫療、金融等領域的歧視性影響</li>
+        <li class="lang-en">Analyze discriminatory impacts of AI systems in criminal justice, healthcare, and finance</li>
+        <li class="lang-zh">掌握羅爾斯、森、乃思邦等正義理論及其對 AI 治理的啟示</li>
+        <li class="lang-en">Master justice theories of Rawls, Sen, Nussbaum and their implications for AI governance</li>
+        <li class="lang-zh">認識交叉性觀點如何揭露 AI 偏見中的多重壓迫</li>
+        <li class="lang-en">Recognize how intersectionality reveals multiple oppressions in AI bias</li>
+        <li class="lang-zh">批判性地檢視 AI 如何加深既有的結構性不平等</li>
+        <li class="lang-en">Critically examine how AI deepens existing structural inequalities</li>
+        <li class="lang-zh">探討資料正義與全球不平等議題</li>
+        <li class="lang-en">Explore data justice and global inequality issues</li>
+      </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 1: Introduction -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.1 導論：AI 時代的不平等</span>
+        <span class="lang-en">3.1 Introduction: Inequality in the Age of AI</span>
+      </h2>
+      <p>
+        <span class="lang-zh">人工智慧經常被描繪為客觀且中立的技術。然而，現實中的 AI 系統充滿了偏見與歧視。這些系統並非在真空中運作——它們是由帶有偏見的人所設計，以反映歷史不平等的資料進行訓練，並部署在充滿結構性不正義的社會中。正如 Coeckelbergh 所指出的，AI 不僅反映了既有的不平等，更可能加劇這些不平等。當演算法決定誰能獲得工作面試、誰會被銀行拒絕貸款、誰在刑事司法系統中被標記為「高風險」時，技術就不再是中立的工具，而是正義與不正義的承載者。</span>
+        <span class="lang-en">Artificial intelligence is often portrayed as an objective and neutral technology. However, real-world AI systems are rife with bias and discrimination. These systems do not operate in a vacuum — they are designed by people with biases, trained on data reflecting historical inequalities, and deployed in societies marked by structural injustice. As Coeckelbergh points out, AI does not merely reflect existing inequalities — it can amplify them. When algorithms determine who gets a job interview, who is denied a bank loan, and who is flagged as "high risk" in the criminal justice system, technology ceases to be a neutral tool and becomes a carrier of justice and injustice.</span>
+      </p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">核心問題</span><span class="lang-en">Core Question</span></div>
+        <p>
+          <span class="lang-zh">AI 系統如何在看似客觀的運作中，重製並加深社會中既存的不平等與歧視？我們能否設計出真正公平的 AI？</span>
+          <span class="lang-en">How do AI systems reproduce and deepen existing social inequalities and discrimination under the guise of objectivity? Can we design truly fair AI?</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 2: Algorithmic Bias -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.2 演算法偏見：案例與分析</span>
+        <span class="lang-en">3.2 Algorithmic Bias: Cases and Analysis</span>
+      </h2>
+      <p>
+        <span class="lang-zh">演算法偏見（algorithmic bias）是指 AI 系統在其輸出中系統性地產生不公平的結果，對特定群體造成歧視。這種偏見可能出現在 AI 開發的每一個階段：從資料收集、模型訓練到系統部署。以下是幾個引發廣泛關注的重要案例。</span>
+        <span class="lang-en">Algorithmic bias refers to systematic unfair outcomes produced by AI systems that discriminate against specific groups. Such bias can emerge at every stage of AI development: from data collection, model training, to system deployment. The following are notable cases that have drawn widespread attention.</span>
+      </p>
+
+      <!-- Case 1: Facial Recognition -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例一：臉部辨識的種族偏見</span><span class="lang-en">Case 1: Racial Bias in Facial Recognition</span></div>
+        <p>
+          <span class="lang-zh">MIT 研究員 Joy Buolamwini 與 Timnit Gebru 的「性別陰影」（Gender Shades）研究發現，商業臉部辨識系統在辨識深膚色女性時的錯誤率高達 34.7%，而對淺膚色男性的錯誤率僅為 0.8%。這意味著在機場安檢、執法監控等應用場景中，深膚色族群更容易被錯誤識別或標記。此研究暴露了 AI 系統中深層的種族與性別偏見——系統在辨識白人男性方面表現優異，但對於其他族群和性別交叉的群體卻嚴重失準。</span>
+          <span class="lang-en">MIT researcher Joy Buolamwini and Timnit Gebru's "Gender Shades" study found that commercial facial recognition systems had error rates of up to 34.7% for dark-skinned women, compared to only 0.8% for light-skinned men. This means that in applications such as airport security and law enforcement surveillance, dark-skinned individuals are more likely to be misidentified or flagged. The study exposed deep racial and gender biases in AI systems — performing excellently in recognizing white males but failing significantly for groups at the intersection of other races and genders.</span>
+        </p>
+      </div>
+
+      <!-- Case 2: Hiring Algorithms -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例二：Amazon 的性別歧視招聘工具</span><span class="lang-en">Case 2: Amazon's Gender-Discriminatory Hiring Tool</span></div>
+        <p>
+          <span class="lang-zh">2018 年，Amazon 被揭露其 AI 招聘工具系統性地歧視女性求職者。該系統以過去十年的履歷資料進行訓練，而科技業長期以男性主導，因此系統「學會」了偏好男性候選人。系統會對包含「女性」一詞的履歷降低評分，甚至對女子大學畢業生給予負面評價。Amazon 最終放棄了該工具，但此案例清楚說明了歷史偏見如何透過訓練資料被「烘烤」進入 AI 系統中。</span>
+          <span class="lang-en">In 2018, Amazon was revealed to have an AI hiring tool that systematically discriminated against female job applicants. The system was trained on resumes from the past decade, and since the tech industry had long been male-dominated, the system "learned" to prefer male candidates. It penalized resumes containing the word "women's" and even downgraded graduates of women's colleges. Amazon eventually abandoned the tool, but this case clearly illustrates how historical biases can be "baked into" AI systems through training data.</span>
+        </p>
+      </div>
+
+      <!-- Case 3: COMPAS -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例三：COMPAS 再犯風險預測系統</span><span class="lang-en">Case 3: COMPAS Recidivism Prediction System</span></div>
+        <p>
+          <span class="lang-zh">美國多個州使用的 COMPAS（Correctional Offender Management Profiling for Alternative Sanctions）系統用於預測被告的再犯風險。ProPublica 2016 年的調查發現，該系統對黑人被告產生系統性偏見：黑人被告被錯誤標記為「高風險」的比率是白人被告的近兩倍（44.9% vs 23.5%），而白人被告被錯誤標記為「低風險」卻後來再犯的比率也高於黑人。這個案例特別令人擔憂，因為這些風險評分直接影響了法官的量刑與假釋決定，相當於以演算法的名義延續了刑事司法系統中長久以來的種族歧視。</span>
+          <span class="lang-en">The COMPAS (Correctional Offender Management Profiling for Alternative Sanctions) system, used in multiple U.S. states, predicts defendants' recidivism risk. ProPublica's 2016 investigation found that the system was systematically biased against Black defendants: Black defendants were falsely flagged as "high risk" at nearly twice the rate of white defendants (44.9% vs 23.5%), while white defendants were falsely labeled "low risk" yet went on to reoffend at higher rates. This case is particularly concerning because these risk scores directly influence judges' sentencing and parole decisions, effectively perpetuating the longstanding racial discrimination in the criminal justice system under the guise of algorithmic objectivity.</span>
+        </p>
+      </div>
+
+      <!-- Case 4: Credit Scoring -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例四：信用評分與自動化貸款決策</span><span class="lang-en">Case 4: Credit Scoring and Automated Lending Decisions</span></div>
+        <p>
+          <span class="lang-zh">自動化信用評分系統在決定誰能獲得貸款、以什麼利率獲得貸款方面扮演關鍵角色。研究顯示，這些系統經常對少數族裔和低收入社區產生歧視性結果。演算法可能使用郵遞區號、消費模式等看似中性的代理變數（proxy variables），但這些變數實際上與種族和社會經濟地位高度相關，形成所謂的「數位紅線」（digital redlining），延續了歷史上將少數族裔社區排除在金融服務之外的做法。</span>
+          <span class="lang-en">Automated credit scoring systems play a crucial role in determining who gets loans and at what interest rates. Research shows these systems frequently produce discriminatory outcomes for ethnic minorities and low-income communities. Algorithms may use seemingly neutral proxy variables such as zip codes and spending patterns, but these variables are in fact highly correlated with race and socioeconomic status, creating what is known as "digital redlining" — perpetuating the historical practice of excluding minority communities from financial services.</span>
+        </p>
+      </div>
+
+      <!-- Case 5: Healthcare -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例五：醫療 AI 中的種族偏見</span><span class="lang-en">Case 5: Racial Bias in Healthcare AI</span></div>
+        <p>
+          <span class="lang-zh">2019 年發表於《科學》期刊的研究揭露了一個廣泛使用於美國醫療系統的演算法存在嚴重的種族偏見。該演算法使用醫療費用作為健康需求的代理指標，但由於黑人患者歷史上獲得的醫療資源較少，花費自然較低，系統因此低估了他們的健康需求。研究發現，在調整偏見後，原本被認定為不需要額外護理的黑人患者中，有近一半實際上符合條件。此案例影響了約兩億名美國患者的醫療決策。</span>
+          <span class="lang-en">A 2019 study published in Science exposed severe racial bias in an algorithm widely used in the U.S. healthcare system. The algorithm used healthcare costs as a proxy for health needs, but since Black patients historically received fewer healthcare resources and thus incurred lower costs, the system underestimated their health needs. The study found that after adjusting for bias, nearly half of the Black patients previously deemed as not needing additional care actually qualified. This case affected healthcare decisions for approximately 200 million American patients.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 3: Types of Bias -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.3 偏見的類型學</span>
+        <span class="lang-en">3.3 A Taxonomy of Bias</span>
+      </h2>
+      <p>
+        <span class="lang-zh">AI 偏見並非單一現象。研究者已識別出多種不同類型的偏見，它們可能在 AI 系統生命週期的不同階段產生。理解這些類型有助於我們更有效地預防和矯正偏見。</span>
+        <span class="lang-en">AI bias is not a monolithic phenomenon. Researchers have identified multiple types of bias that can emerge at different stages of the AI system lifecycle. Understanding these types helps us more effectively prevent and correct bias.</span>
+      </p>
+
+      <!-- SVG Diagram: Types of Algorithmic Bias Taxonomy -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Types of Algorithmic Bias">
+          <!-- Title -->
+          <text x="400" y="35" text-anchor="middle" font-size="18" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">演算法偏見類型學</tspan>
+            <tspan class="lang-en" style="display:none">Taxonomy of Algorithmic Bias</tspan>
+          </text>
+
+          <!-- Central node -->
+          <rect x="300" y="55" width="200" height="50" rx="25" fill="#1a365d" class="clickable"
+                onmouseover="showTooltip(event, '演算法偏見可在 AI 系統的每個階段出現', 'Algorithmic bias can emerge at every stage of AI systems')"
+                onmouseout="hideTooltip()"/>
+          <text x="400" y="85" text-anchor="middle" fill="white" font-size="14" font-weight="600">
+            <tspan class="lang-zh">演算法偏見</tspan>
+            <tspan class="lang-en" style="display:none">Algorithmic Bias</tspan>
+          </text>
+
+          <!-- Lines from center -->
+          <line x1="320" y1="105" x2="130" y2="170" stroke="#2b6cb0" stroke-width="2"/>
+          <line x1="370" y1="105" x2="310" y2="170" stroke="#2b6cb0" stroke-width="2"/>
+          <line x1="400" y1="105" x2="490" y2="170" stroke="#2b6cb0" stroke-width="2"/>
+          <line x1="440" y1="105" x2="580" y2="170" stroke="#2b6cb0" stroke-width="2"/>
+          <line x1="480" y1="105" x2="690" y2="170" stroke="#2b6cb0" stroke-width="2"/>
+
+          <!-- Type 1: Historical Bias -->
+          <rect x="40" y="170" width="180" height="45" rx="10" fill="#ed8936" class="clickable"
+                onmouseover="showTooltip(event, '歷史偏見：訓練資料反映了過去的歧視與不平等', 'Historical bias: training data reflects past discrimination and inequality')"
+                onmouseout="hideTooltip()"/>
+          <text x="130" y="197" text-anchor="middle" fill="white" font-size="13" font-weight="600">
+            <tspan class="lang-zh">歷史偏見</tspan>
+            <tspan class="lang-en" style="display:none">Historical Bias</tspan>
+          </text>
+          <rect x="25" y="230" width="210" height="70" rx="8" fill="#fefce8" stroke="#ed8936" stroke-width="1.5"/>
+          <text x="130" y="252" text-anchor="middle" font-size="11" fill="#744210">
+            <tspan class="lang-zh">訓練資料反映了歷史歧視</tspan>
+            <tspan class="lang-en" style="display:none">Training data reflects historical</tspan>
+          </text>
+          <text x="130" y="272" text-anchor="middle" font-size="11" fill="#744210">
+            <tspan class="lang-zh">如：Amazon 招聘歧視女性</tspan>
+            <tspan class="lang-en" style="display:none">discrimination (e.g., Amazon hiring)</tspan>
+          </text>
+          <text x="130" y="292" text-anchor="middle" font-size="10" fill="#975a16">
+            <tspan class="lang-zh">根源：社會結構性不平等</tspan>
+            <tspan class="lang-en" style="display:none">Root: structural social inequality</tspan>
+          </text>
+
+          <!-- Type 2: Representation Bias -->
+          <rect x="230" y="170" width="180" height="45" rx="10" fill="#48bb78" class="clickable"
+                onmouseover="showTooltip(event, '代表性偏見：資料集中某些群體代表不足', 'Representation bias: underrepresentation of certain groups in datasets')"
+                onmouseout="hideTooltip()"/>
+          <text x="320" y="197" text-anchor="middle" fill="white" font-size="13" font-weight="600">
+            <tspan class="lang-zh">代表性偏見</tspan>
+            <tspan class="lang-en" style="display:none">Representation Bias</tspan>
+          </text>
+          <rect x="215" y="230" width="210" height="70" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="1.5"/>
+          <text x="320" y="252" text-anchor="middle" font-size="11" fill="#276749">
+            <tspan class="lang-zh">特定群體在資料集中不足</tspan>
+            <tspan class="lang-en" style="display:none">Certain groups underrepresented</tspan>
+          </text>
+          <text x="320" y="272" text-anchor="middle" font-size="11" fill="#276749">
+            <tspan class="lang-zh">如：臉部辨識缺乏深膚色樣本</tspan>
+            <tspan class="lang-en" style="display:none">in data (e.g., facial recognition)</tspan>
+          </text>
+          <text x="320" y="292" text-anchor="middle" font-size="10" fill="#276749">
+            <tspan class="lang-zh">根源：資料收集偏差</tspan>
+            <tspan class="lang-en" style="display:none">Root: data collection bias</tspan>
+          </text>
+
+          <!-- Type 3: Measurement Bias -->
+          <rect x="415" y="170" width="180" height="45" rx="10" fill="#2b6cb0" class="clickable"
+                onmouseover="showTooltip(event, '測量偏見：使用的代理變數與受保護屬性相關', 'Measurement bias: proxy variables correlate with protected attributes')"
+                onmouseout="hideTooltip()"/>
+          <text x="505" y="197" text-anchor="middle" fill="white" font-size="13" font-weight="600">
+            <tspan class="lang-zh">測量偏見</tspan>
+            <tspan class="lang-en" style="display:none">Measurement Bias</tspan>
+          </text>
+          <rect x="400" y="230" width="210" height="70" rx="8" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5"/>
+          <text x="505" y="252" text-anchor="middle" font-size="11" fill="#1a365d">
+            <tspan class="lang-zh">代理變數與受保護屬性相關</tspan>
+            <tspan class="lang-en" style="display:none">Proxy variables correlate with</tspan>
+          </text>
+          <text x="505" y="272" text-anchor="middle" font-size="11" fill="#1a365d">
+            <tspan class="lang-zh">如：郵遞區號→種族</tspan>
+            <tspan class="lang-en" style="display:none">protected attributes (e.g., zip→race)</tspan>
+          </text>
+          <text x="505" y="292" text-anchor="middle" font-size="10" fill="#2b6cb0">
+            <tspan class="lang-zh">根源：指標選擇不當</tspan>
+            <tspan class="lang-en" style="display:none">Root: inappropriate metric choice</tspan>
+          </text>
+
+          <!-- Type 4: Aggregation Bias -->
+          <rect x="510" y="330" width="180" height="45" rx="10" fill="#9f7aea" class="clickable"
+                onmouseover="showTooltip(event, '聚合偏見：一體適用的模型無法服務多元群體', 'Aggregation bias: one-size-fits-all models fail diverse populations')"
+                onmouseout="hideTooltip()"/>
+          <text x="600" y="357" text-anchor="middle" fill="white" font-size="13" font-weight="600">
+            <tspan class="lang-zh">聚合偏見</tspan>
+            <tspan class="lang-en" style="display:none">Aggregation Bias</tspan>
+          </text>
+          <line x1="600" y1="300" x2="600" y2="330" stroke="#9f7aea" stroke-width="2"/>
+          <rect x="495" y="390" width="210" height="70" rx="8" fill="#faf5ff" stroke="#9f7aea" stroke-width="1.5"/>
+          <text x="600" y="412" text-anchor="middle" font-size="11" fill="#553c9a">
+            <tspan class="lang-zh">一體適用模型忽視群體差異</tspan>
+            <tspan class="lang-en" style="display:none">One-size-fits-all models ignore</tspan>
+          </text>
+          <text x="600" y="432" text-anchor="middle" font-size="11" fill="#553c9a">
+            <tspan class="lang-zh">如：醫療 AI 忽略種族差異</tspan>
+            <tspan class="lang-en" style="display:none">group differences (e.g., health AI)</tspan>
+          </text>
+          <text x="600" y="452" text-anchor="middle" font-size="10" fill="#6b46c1">
+            <tspan class="lang-zh">根源：忽視群體多樣性</tspan>
+            <tspan class="lang-en" style="display:none">Root: ignoring diversity</tspan>
+          </text>
+
+          <!-- Type 5: Evaluation Bias -->
+          <rect x="100" y="330" width="180" height="45" rx="10" fill="#e53e3e" class="clickable"
+                onmouseover="showTooltip(event, '評估偏見：評估基準不能代表實際部署環境', 'Evaluation bias: benchmarks not representative of deployment contexts')"
+                onmouseout="hideTooltip()"/>
+          <text x="190" y="357" text-anchor="middle" fill="white" font-size="13" font-weight="600">
+            <tspan class="lang-zh">評估偏見</tspan>
+            <tspan class="lang-en" style="display:none">Evaluation Bias</tspan>
+          </text>
+          <line x1="190" y1="300" x2="190" y2="330" stroke="#e53e3e" stroke-width="2"/>
+          <rect x="85" y="390" width="210" height="70" rx="8" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5"/>
+          <text x="190" y="412" text-anchor="middle" font-size="11" fill="#c53030">
+            <tspan class="lang-zh">測試基準不具代表性</tspan>
+            <tspan class="lang-en" style="display:none">Benchmarks not representative</tspan>
+          </text>
+          <text x="190" y="432" text-anchor="middle" font-size="11" fill="#c53030">
+            <tspan class="lang-zh">如：僅用特定人口驗證模型</tspan>
+            <tspan class="lang-en" style="display:none">of deployment (e.g., testing on</tspan>
+          </text>
+          <text x="190" y="452" text-anchor="middle" font-size="10" fill="#e53e3e">
+            <tspan class="lang-zh">根源：測試環境脫離現實</tspan>
+            <tspan class="lang-en" style="display:none">limited population only)</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 3.1：演算法偏見類型學（滑鼠懸停可查看詳細說明）</span>
+          <span class="lang-en">Figure 3.1: Taxonomy of Algorithmic Bias (hover for details)</span>
+        </div>
+      </div>
+
+      <!-- Detailed explanations -->
+      <h3><span class="lang-zh">偏見類型詳解</span><span class="lang-en">Bias Types in Detail</span></h3>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="tab-hist">
+            <span class="lang-zh">歷史偏見</span><span class="lang-en">Historical</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-repr">
+            <span class="lang-zh">代表性偏見</span><span class="lang-en">Representation</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-meas">
+            <span class="lang-zh">測量偏見</span><span class="lang-en">Measurement</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-aggr">
+            <span class="lang-zh">聚合偏見</span><span class="lang-en">Aggregation</span>
+          </button>
+          <button class="tab-btn" data-tab="tab-eval">
+            <span class="lang-zh">評估偏見</span><span class="lang-en">Evaluation</span>
+          </button>
+        </div>
+        <div class="tab-panel active" id="tab-hist">
+          <p>
+            <span class="lang-zh"><strong>歷史偏見</strong>（Historical Bias）發生在訓練資料真實反映了世界中已存在的不平等時。即使資料「準確」記錄了現實，這個現實本身就是不公正的。例如，如果過去十年中 CEO 職位有 95% 由男性擔任，那麼用這些資料訓練出的模型自然會「學到」CEO 應該是男性的偏見。這不是資料的技術錯誤，而是社會不平等被「數據化」的結果。關鍵的哲學問題在於：AI 系統應該「複製」現實還是追求「應然」的公正？</span>
+            <span class="lang-en"><strong>Historical bias</strong> occurs when training data accurately reflects existing real-world inequalities. Even if the data "correctly" records reality, that reality itself is unjust. For example, if 95% of CEO positions were held by men over the past decade, a model trained on this data will naturally "learn" the bias that CEOs should be male. This is not a technical error in the data but a result of social inequality being "datafied." The key philosophical question: should AI systems "replicate" reality or pursue what "ought" to be just?</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-repr">
+          <p>
+            <span class="lang-zh"><strong>代表性偏見</strong>（Representation Bias）發生在資料集未能充分代表目標群體的多樣性時。例如，許多電腦視覺資料集以淺膚色人群為主，導致系統在辨識深膚色面孔時表現較差。ImageNet 等大型資料集中的圖像大多來自北美和歐洲，缺乏全球南方的代表性。這個偏見的根源在於：誰有權力決定什麼被記錄、什麼被忽視？資料收集的過程本身就反映了權力結構。</span>
+            <span class="lang-en"><strong>Representation bias</strong> occurs when datasets fail to adequately represent the diversity of the target population. For example, many computer vision datasets are dominated by light-skinned individuals, leading to poorer system performance on darker-skinned faces. Large datasets like ImageNet contain images predominantly from North America and Europe, lacking representation from the Global South. The root of this bias lies in: who has the power to decide what gets recorded and what gets ignored? The process of data collection itself reflects power structures.</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-meas">
+          <p>
+            <span class="lang-zh"><strong>測量偏見</strong>（Measurement Bias）發生在系統使用的代理變數（proxy variables）與受保護的屬性（如種族、性別）相關時。信用評分系統可能使用郵遞區號作為預測變數，但由於居住隔離的歷史，郵遞區號往往與種族高度相關。表面上演算法不使用種族作為變數，但實際效果等同於種族歧視。這就是所謂的「間接歧視」或「結構性歧視」。</span>
+            <span class="lang-en"><strong>Measurement bias</strong> occurs when proxy variables used by the system correlate with protected attributes such as race or gender. Credit scoring systems may use zip codes as predictors, but due to the history of residential segregation, zip codes often correlate strongly with race. On the surface, the algorithm does not use race as a variable, but the practical effect amounts to racial discrimination. This is what is known as "indirect discrimination" or "structural discrimination."</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-aggr">
+          <p>
+            <span class="lang-zh"><strong>聚合偏見</strong>（Aggregation Bias）發生在系統使用一體適用的模型來處理具有不同特徵的群體時。例如，臨床診斷模型可能基於整體人口的平均數據進行訓練，但特定疾病在不同種族群體中的表現可能不同。糖尿病管理的 HbA1c 水平在不同族群中有不同的意義，但使用單一閾值會導致對某些群體的誤診。聚合偏見提醒我們：「平等對待」不等同於「公平」。</span>
+            <span class="lang-en"><strong>Aggregation bias</strong> occurs when systems use one-size-fits-all models for groups with distinct characteristics. For example, clinical diagnostic models may be trained on average population data, but specific diseases may manifest differently across racial groups. HbA1c levels for diabetes management have different clinical implications across ethnic groups, but using a single threshold leads to misdiagnosis for certain groups. Aggregation bias reminds us: "equal treatment" is not the same as "fairness."</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-eval">
+          <p>
+            <span class="lang-zh"><strong>評估偏見</strong>（Evaluation Bias）發生在用於衡量模型表現的基準測試（benchmark）本身不具代表性時。如果一個語音辨識系統的測試集以標準美式英語為主，那麼該系統在非裔美國人的英語方言或帶有外國口音的英語上表現不佳的問題可能被掩蓋。開發者看到的高準確率掩蓋了系統對特定群體的不公平表現。</span>
+            <span class="lang-en"><strong>Evaluation bias</strong> occurs when benchmarks used to measure model performance are themselves unrepresentative. If a speech recognition system is tested primarily on standard American English, its poor performance on African American Vernacular English or accented English may be masked. The high accuracy rates seen by developers conceal the system's unfair performance for specific groups.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">關鍵警示</span><span class="lang-en">Critical Warning</span></div>
+        <p>
+          <span class="lang-zh">這些偏見類型經常是交織的、相互強化的。一個系統可能同時受到歷史偏見（資料反映過去歧視）、代表性偏見（少數群體資料不足）和測量偏見（使用與種族相關的代理變數）的影響。這種偏見的「疊加效應」使得問題更加棘手。</span>
+          <span class="lang-en">These bias types are often intertwined and mutually reinforcing. A system may simultaneously suffer from historical bias (data reflecting past discrimination), representation bias (insufficient data on minority groups), and measurement bias (using race-correlated proxy variables). This "stacking effect" of biases makes the problem even more intractable.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 4: Bias Cycle Diagram -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.4 偏見的惡性循環</span>
+        <span class="lang-en">3.4 The Vicious Cycle of Bias</span>
+      </h2>
+      <p>
+        <span class="lang-zh">演算法偏見最令人擔憂的面向之一，是它具有自我強化的特性。偏見資料產生偏見模型，偏見模型做出偏見決策，這些決策又製造出新的偏見資料——形成一個惡性循環。以下圖示說明了這個反饋迴路。</span>
+        <span class="lang-en">One of the most concerning aspects of algorithmic bias is its self-reinforcing nature. Biased data produces biased models, biased models make biased decisions, and those decisions generate new biased data — forming a vicious cycle. The following diagram illustrates this feedback loop.</span>
+      </p>
+
+      <!-- SVG Diagram: Bias Cycle -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bias Feedback Cycle">
+          <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" fill="#2b6cb0">
+              <polygon points="0 0, 10 3.5, 0 7"/>
+            </marker>
+          </defs>
+
+          <!-- Title -->
+          <text x="350" y="35" text-anchor="middle" font-size="18" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">偏見的惡性循環</tspan>
+            <tspan class="lang-en" style="display:none">The Vicious Cycle of Bias</tspan>
+          </text>
+
+          <!-- Node 1: Biased Data -->
+          <rect x="240" y="60" width="220" height="60" rx="30" fill="#ed8936" class="clickable"
+                onmouseover="showTooltip(event, '偏見資料：反映歷史歧視的訓練資料集', 'Biased Data: training datasets reflecting historical discrimination')"
+                onmouseout="hideTooltip()"/>
+          <text x="350" y="95" text-anchor="middle" fill="white" font-size="15" font-weight="700">
+            <tspan class="lang-zh">偏見資料</tspan>
+            <tspan class="lang-en" style="display:none">Biased Data</tspan>
+          </text>
+
+          <!-- Arrow 1→2 -->
+          <path d="M 460 90 Q 560 90 580 180" fill="none" stroke="#2b6cb0" stroke-width="3" marker-end="url(#arrowhead)"/>
+          <text x="550" y="135" text-anchor="middle" font-size="11" fill="#2b6cb0" font-weight="600">
+            <tspan class="lang-zh">訓練</tspan>
+            <tspan class="lang-en" style="display:none">Train</tspan>
+          </text>
+
+          <!-- Node 2: Biased Model -->
+          <rect x="470" y="180" width="220" height="60" rx="30" fill="#e53e3e" class="clickable"
+                onmouseover="showTooltip(event, '偏見模型：學習並內化了資料中的歧視模式', 'Biased Model: learns and internalizes discriminatory patterns from data')"
+                onmouseout="hideTooltip()"/>
+          <text x="580" y="215" text-anchor="middle" fill="white" font-size="15" font-weight="700">
+            <tspan class="lang-zh">偏見模型</tspan>
+            <tspan class="lang-en" style="display:none">Biased Model</tspan>
+          </text>
+
+          <!-- Arrow 2→3 -->
+          <path d="M 580 240 Q 580 320 490 350" fill="none" stroke="#2b6cb0" stroke-width="3" marker-end="url(#arrowhead)"/>
+          <text x="565" y="300" text-anchor="middle" font-size="11" fill="#2b6cb0" font-weight="600">
+            <tspan class="lang-zh">預測</tspan>
+            <tspan class="lang-en" style="display:none">Predict</tspan>
+          </text>
+
+          <!-- Node 3: Biased Decisions -->
+          <rect x="260" y="330" width="220" height="60" rx="30" fill="#9f7aea" class="clickable"
+                onmouseover="showTooltip(event, '偏見決策：系統性地對弱勢群體產生不利結果', 'Biased Decisions: systematically producing adverse outcomes for marginalized groups')"
+                onmouseout="hideTooltip()"/>
+          <text x="370" y="365" text-anchor="middle" fill="white" font-size="15" font-weight="700">
+            <tspan class="lang-zh">偏見決策</tspan>
+            <tspan class="lang-en" style="display:none">Biased Decisions</tspan>
+          </text>
+
+          <!-- Arrow 3→4 -->
+          <path d="M 260 360 Q 160 360 130 300" fill="none" stroke="#2b6cb0" stroke-width="3" marker-end="url(#arrowhead)"/>
+          <text x="165" y="345" text-anchor="middle" font-size="11" fill="#2b6cb0" font-weight="600">
+            <tspan class="lang-zh">影響</tspan>
+            <tspan class="lang-en" style="display:none">Impact</tspan>
+          </text>
+
+          <!-- Node 4: Reinforced Inequality -->
+          <rect x="20" y="230" width="220" height="60" rx="30" fill="#2b6cb0" class="clickable"
+                onmouseover="showTooltip(event, '強化的不平等：弱勢群體的處境進一步惡化', 'Reinforced Inequality: conditions for marginalized groups further deteriorate')"
+                onmouseout="hideTooltip()"/>
+          <text x="130" y="265" text-anchor="middle" fill="white" font-size="15" font-weight="700">
+            <tspan class="lang-zh">強化的不平等</tspan>
+            <tspan class="lang-en" style="display:none">Reinforced Inequality</tspan>
+          </text>
+
+          <!-- Arrow 4→1 -->
+          <path d="M 130 230 Q 130 140 240 100" fill="none" stroke="#2b6cb0" stroke-width="3" marker-end="url(#arrowhead)"/>
+          <text x="155" y="160" text-anchor="middle" font-size="11" fill="#2b6cb0" font-weight="600">
+            <tspan class="lang-zh">產生新資料</tspan>
+            <tspan class="lang-en" style="display:none">Generate Data</tspan>
+          </text>
+
+          <!-- Center label -->
+          <text x="350" y="250" text-anchor="middle" font-size="28" fill="#e53e3e" opacity="0.3" font-weight="800">
+            <tspan class="lang-zh">惡性循環</tspan>
+            <tspan class="lang-en" style="display:none">VICIOUS CYCLE</tspan>
+          </text>
+
+          <!-- Example annotation -->
+          <rect x="100" y="420" width="500" height="65" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+          <text x="350" y="442" text-anchor="middle" font-size="12" fill="#1a365d" font-weight="600">
+            <tspan class="lang-zh">例：COMPAS 系統將黑人被告標記為高風險 → 遭到更嚴格的監管</tspan>
+            <tspan class="lang-en" style="display:none">Example: COMPAS flags Black defendants as high risk → stricter supervision</tspan>
+          </text>
+          <text x="350" y="462" text-anchor="middle" font-size="12" fill="#718096">
+            <tspan class="lang-zh">→ 更容易被發現違規 → 更多的犯罪紀錄 → 進一步證實「高風險」偏見</tspan>
+            <tspan class="lang-en" style="display:none">→ more likely to have violations detected → more records → further confirms "high risk" bias</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 3.2：偏見的惡性循環——演算法偏見如何自我強化（滑鼠懸停可查看說明）</span>
+          <span class="lang-en">Figure 3.2: The Vicious Cycle of Bias — how algorithmic bias is self-reinforcing (hover for details)</span>
+        </div>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">反饋迴路</span><span class="lang-en">Feedback Loop</span></div>
+        <p>
+          <span class="lang-zh">反饋迴路（feedback loop）是偏見自我強化的核心機制。以執法領域為例：如果預測系統將某個社區標記為「高犯罪率區域」，警方就會在該區域增加巡邏，更多巡邏導致更多逮捕，更多逮捕又「證實」了系統的預測，形成「預言自我實現」的效應。打斷這個循環需要從系統設計、資料治理、法規管制等多個層面同時介入。</span>
+          <span class="lang-en">The feedback loop is the core mechanism of self-reinforcing bias. Take law enforcement as an example: if a predictive system flags a neighborhood as a "high-crime area," police increase patrols there, more patrols lead to more arrests, and more arrests "confirm" the system's predictions, creating a "self-fulfilling prophecy." Breaking this cycle requires intervention at multiple levels simultaneously: system design, data governance, and regulatory oversight.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 5: Justice Theories -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.5 正義理論與 AI</span>
+        <span class="lang-en">3.5 Theories of Justice and AI</span>
+      </h2>
+      <p>
+        <span class="lang-zh">面對 AI 帶來的不平等問題，政治哲學提供了豐富的理論資源。不同的正義理論為我們思考「公平的 AI」提供了不同的視角和標準。以下介紹幾個對 AI 治理最具影響力的正義理論。</span>
+        <span class="lang-en">Facing inequality issues brought by AI, political philosophy offers rich theoretical resources. Different theories of justice provide us with different perspectives and criteria for thinking about "fair AI." Below are several theories of justice most influential for AI governance.</span>
+      </p>
+
+      <!-- Thinker: Rawls -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">約翰・羅爾斯 (John Rawls, 1921-2002)</span><span class="lang-en">John Rawls (1921-2002)</span></div>
+        <p>
+          <span class="lang-zh">美國哲學家，著有《正義論》（A Theory of Justice, 1971），是二十世紀最具影響力的政治哲學家之一。羅爾斯提出了「作為公平的正義」（justice as fairness）理論，試圖回答一個根本問題：什麼樣的社會制度安排是公正的？</span>
+          <span class="lang-en">American philosopher, author of A Theory of Justice (1971), and one of the most influential political philosophers of the twentieth century. Rawls proposed the theory of "justice as fairness," attempting to answer a fundamental question: what kind of social institutional arrangements are just?</span>
+        </p>
+      </div>
+
+      <h3><span class="lang-zh">羅爾斯的正義理論</span><span class="lang-en">Rawls' Theory of Justice</span></h3>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">原初立場與無知之幕</span><span class="lang-en">Original Position and Veil of Ignorance</span></div>
+        <p>
+          <span class="lang-zh">羅爾斯邀請我們想像一個「原初立場」（original position）：人們在一塊「無知之幕」（veil of ignorance）後面商定社會的基本規則。在這個幕後，沒有人知道自己在未來社會中的位置——你的種族、性別、階級、才能、宗教信仰都是未知的。在這種條件下，理性的人會選擇什麼樣的原則？羅爾斯認為，人們會選擇保護最弱勢者的原則，因為你自己可能就是那個最弱勢的人。</span>
+          <span class="lang-en">Rawls asks us to imagine an "original position": people deliberating on the basic rules of society behind a "veil of ignorance." Behind this veil, no one knows their position in the future society — your race, gender, class, talents, and religious beliefs are all unknown. Under these conditions, what principles would rational people choose? Rawls argues people would choose principles that protect the most vulnerable, because you yourself might end up being that most vulnerable person.</span>
+        </p>
+      </div>
+
+      <!-- SVG Diagram: Veil of Ignorance -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 750 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Veil of Ignorance">
+          <!-- Title -->
+          <text x="375" y="35" text-anchor="middle" font-size="18" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">羅爾斯的無知之幕</tspan>
+            <tspan class="lang-en" style="display:none">Rawls' Veil of Ignorance</tspan>
+          </text>
+
+          <!-- Left side: Behind the Veil -->
+          <rect x="20" y="55" width="320" height="360" rx="15" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="2"/>
+          <text x="180" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">無知之幕後面</tspan>
+            <tspan class="lang-en" style="display:none">Behind the Veil</tspan>
+          </text>
+          <text x="180" y="100" text-anchor="middle" font-size="11" fill="#2b6cb0">
+            <tspan class="lang-zh">（你不知道自己是誰）</tspan>
+            <tspan class="lang-en" style="display:none">(You don't know who you are)</tspan>
+          </text>
+
+          <!-- Unknown attributes -->
+          <rect x="45" y="115" width="270" height="35" rx="17" fill="#bee3f8" class="clickable"
+                onmouseover="showTooltip(event, '你不知道自己的種族或民族身份', 'You don\'t know your race or ethnicity')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="137" text-anchor="middle" font-size="13" fill="#1a365d">
+            <tspan class="lang-zh">? 種族／民族</tspan>
+            <tspan class="lang-en" style="display:none">? Race / Ethnicity</tspan>
+          </text>
+
+          <rect x="45" y="160" width="270" height="35" rx="17" fill="#bee3f8" class="clickable"
+                onmouseover="showTooltip(event, '你不知道自己的性別認同', 'You don\'t know your gender identity')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="182" text-anchor="middle" font-size="13" fill="#1a365d">
+            <tspan class="lang-zh">? 性別</tspan>
+            <tspan class="lang-en" style="display:none">? Gender</tspan>
+          </text>
+
+          <rect x="45" y="205" width="270" height="35" rx="17" fill="#bee3f8" class="clickable"
+                onmouseover="showTooltip(event, '你不知道自己的社會經濟地位', 'You don\'t know your socioeconomic status')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="227" text-anchor="middle" font-size="13" fill="#1a365d">
+            <tspan class="lang-zh">? 社會階級</tspan>
+            <tspan class="lang-en" style="display:none">? Social Class</tspan>
+          </text>
+
+          <rect x="45" y="250" width="270" height="35" rx="17" fill="#bee3f8" class="clickable"
+                onmouseover="showTooltip(event, '你不知道自己有什麼天賦和才能', 'You don\'t know your natural talents and abilities')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="272" text-anchor="middle" font-size="13" fill="#1a365d">
+            <tspan class="lang-zh">? 天賦與才能</tspan>
+            <tspan class="lang-en" style="display:none">? Natural Talents</tspan>
+          </text>
+
+          <rect x="45" y="295" width="270" height="35" rx="17" fill="#bee3f8" class="clickable"
+                onmouseover="showTooltip(event, '你不知道自己的宗教或價值觀', 'You don\'t know your religion or values')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="317" text-anchor="middle" font-size="13" fill="#1a365d">
+            <tspan class="lang-zh">? 宗教信仰</tspan>
+            <tspan class="lang-en" style="display:none">? Religion / Values</tspan>
+          </text>
+
+          <!-- AI addition -->
+          <rect x="45" y="345" width="270" height="35" rx="17" fill="#fbd38d" class="clickable"
+                onmouseover="showTooltip(event, 'AI 時代新增：你不知道 AI 系統會如何影響你', 'AI-era addition: you don\'t know how AI will affect you')"
+                onmouseout="hideTooltip()"/>
+          <text x="180" y="367" text-anchor="middle" font-size="13" fill="#744210" font-weight="600">
+            <tspan class="lang-zh">? AI 對你的影響</tspan>
+            <tspan class="lang-en" style="display:none">? How AI Affects You</tspan>
+          </text>
+
+          <!-- The Veil -->
+          <rect x="350" y="55" width="15" height="360" rx="3" fill="#1a365d" opacity="0.7"/>
+          <text x="357" y="235" text-anchor="middle" font-size="10" fill="white" writing-mode="tb" letter-spacing="4">
+            <tspan class="lang-zh">無知之幕</tspan>
+            <tspan class="lang-en" style="display:none">VEIL</tspan>
+          </text>
+
+          <!-- Right side: Chosen Principles -->
+          <rect x="375" y="55" width="355" height="360" rx="15" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+          <text x="552" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#276749">
+            <tspan class="lang-zh">選出的正義原則</tspan>
+            <tspan class="lang-en" style="display:none">Chosen Principles of Justice</tspan>
+          </text>
+
+          <!-- Principle 1 -->
+          <rect x="395" y="100" width="315" height="75" rx="10" fill="white" stroke="#48bb78" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '每個人都應享有平等的基本自由權，不能以多數人的利益為由犧牲少數人的基本權利', 'Everyone should enjoy equal basic liberties; the basic rights of minorities cannot be sacrificed for the majority\'s benefit')"
+                onmouseout="hideTooltip()"/>
+          <text x="552" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#276749">
+            <tspan class="lang-zh">第一原則：平等自由原則</tspan>
+            <tspan class="lang-en" style="display:none">Principle 1: Equal Liberty</tspan>
+          </text>
+          <text x="552" y="142" text-anchor="middle" font-size="11" fill="#2d3748">
+            <tspan class="lang-zh">每個人享有平等的基本自由權</tspan>
+            <tspan class="lang-en" style="display:none">Equal basic liberties for all</tspan>
+          </text>
+          <text x="552" y="162" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">（言論、集會、信仰、人身自由等）</tspan>
+            <tspan class="lang-en" style="display:none">(speech, assembly, conscience, person)</tspan>
+          </text>
+
+          <!-- Principle 2a -->
+          <rect x="395" y="190" width="315" height="75" rx="10" fill="white" stroke="#48bb78" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '社會與經濟的不平等只有在對最弱勢者最有利的情況下才能被接受', 'Social and economic inequalities are only acceptable if they benefit the least advantaged members of society')"
+                onmouseout="hideTooltip()"/>
+          <text x="552" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#276749">
+            <tspan class="lang-zh">第二原則 a：差異原則</tspan>
+            <tspan class="lang-en" style="display:none">Principle 2a: Difference Principle</tspan>
+          </text>
+          <text x="552" y="232" text-anchor="middle" font-size="11" fill="#2d3748">
+            <tspan class="lang-zh">不平等須有利於最弱勢者</tspan>
+            <tspan class="lang-en" style="display:none">Inequality must benefit the least</tspan>
+          </text>
+          <text x="552" y="252" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">（AI 利益應優先流向弱勢群體）</tspan>
+            <tspan class="lang-en" style="display:none">advantaged (AI benefits to vulnerable first)</tspan>
+          </text>
+
+          <!-- Principle 2b -->
+          <rect x="395" y="280" width="315" height="75" rx="10" fill="white" stroke="#48bb78" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '職位和機會必須在公平的機會平等條件下對所有人開放', 'Positions and opportunities must be open to all under conditions of fair equality of opportunity')"
+                onmouseout="hideTooltip()"/>
+          <text x="552" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#276749">
+            <tspan class="lang-zh">第二原則 b：公平機會原則</tspan>
+            <tspan class="lang-en" style="display:none">Principle 2b: Fair Opportunity</tspan>
+          </text>
+          <text x="552" y="322" text-anchor="middle" font-size="11" fill="#2d3748">
+            <tspan class="lang-zh">職位和機會對所有人公平開放</tspan>
+            <tspan class="lang-en" style="display:none">Positions open to all under fair</tspan>
+          </text>
+          <text x="552" y="342" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">（AI 招聘不應排除特定群體）</tspan>
+            <tspan class="lang-en" style="display:none">equality (AI hiring must not exclude groups)</tspan>
+          </text>
+
+          <!-- Bottom annotation -->
+          <rect x="100" y="425" width="550" height="30" rx="8" fill="#fefce8" stroke="#ed8936" stroke-width="1"/>
+          <text x="375" y="445" text-anchor="middle" font-size="12" fill="#975a16" font-weight="600">
+            <tspan class="lang-zh">AI 的「無知之幕」測試：若你不知道 AI 會如何影響你，你會選擇什麼原則？</tspan>
+            <tspan class="lang-en" style="display:none">AI "Veil of Ignorance" test: not knowing how AI would affect you, what principles would you choose?</tspan>
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          <span class="lang-zh">圖 3.3：羅爾斯的無知之幕與正義原則（滑鼠懸停可查看詳細說明）</span>
+          <span class="lang-en">Figure 3.3: Rawls' Veil of Ignorance and Principles of Justice (hover for details)</span>
+        </div>
+      </div>
+
+      <!-- Collapsible: Rawls and AI -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：羅爾斯理論對 AI 治理的啟示</span>
+          <span class="lang-en">Deep Dive: Implications of Rawls' Theory for AI Governance</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh">將羅爾斯的理論應用於 AI 治理，我們可以提出以下問題：如果我們不知道自己會是 AI 系統的受益者還是受害者，我們會如何設計這些系統？</span>
+            <span class="lang-en">Applying Rawls' theory to AI governance, we can ask: if we didn't know whether we would be beneficiaries or victims of AI systems, how would we design them?</span>
+          </p>
+          <p>
+            <span class="lang-zh"><strong>差異原則</strong>意味著 AI 帶來的好處應該優先流向社會中最弱勢的群體。如果 AI 在醫療領域提高了效率，這些效率提升應該首先惠及缺乏醫療資源的社區，而非僅僅為已經享有優質醫療的富裕群體錦上添花。<strong>公平機會原則</strong>則要求 AI 招聘系統不應根據與能力無關的因素（如性別、種族、社經背景）篩選求職者。Coeckelbergh 指出，羅爾斯的框架提供了一個強有力的思考工具：它讓我們在不知道自身處境的情況下思考什麼是公平的，從而避免了偏袒自身利益的誘惑。</span>
+            <span class="lang-en">The <strong>difference principle</strong> implies that AI benefits should flow primarily to the most disadvantaged groups in society. If AI improves healthcare efficiency, those improvements should first benefit communities lacking medical resources, not merely enhance care for wealthy groups who already enjoy quality healthcare. The <strong>fair opportunity principle</strong> requires that AI hiring systems should not filter applicants based on factors unrelated to ability (such as gender, race, socioeconomic background). Coeckelbergh notes that Rawls' framework provides a powerful thinking tool: it allows us to consider what is fair without knowing our own circumstances, thereby avoiding the temptation to favor our own interests.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Thinker: Sen -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">阿馬蒂亞・森 (Amartya Sen, 1933-)</span><span class="lang-en">Amartya Sen (1933-)</span></div>
+        <p>
+          <span class="lang-zh">印度經濟學家暨哲學家，1998 年諾貝爾經濟學獎得主。森發展了「能力取向」（capabilities approach），主張正義不應僅關注資源的分配，更應關注人們實際「能做什麼」和「能成為什麼」。森批評羅爾斯過於關注「基本物品」（primary goods），而忽略了不同人將這些物品轉化為實際福祉的能力差異。</span>
+          <span class="lang-en">Indian economist and philosopher, 1998 Nobel laureate in Economics. Sen developed the "capabilities approach," arguing that justice should not focus merely on resource distribution but rather on what people are actually "able to do" and "able to be." Sen criticized Rawls for focusing too narrowly on "primary goods" while neglecting the different abilities people have to convert these goods into actual well-being.</span>
+        </p>
+      </div>
+
+      <!-- Thinker: Nussbaum -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">瑪莎・乃思邦 (Martha Nussbaum, 1947-)</span><span class="lang-en">Martha Nussbaum (1947-)</span></div>
+        <p>
+          <span class="lang-zh">美國哲學家，進一步發展了能力取向理論。乃思邦提出了十項「核心人類能力」（central human capabilities），包括生命、健康、身體完整性、感覺想像思考、情感、實踐理性、社會歸屬、關懷其他物種、遊戲以及對自身環境的控制。她主張政治體制有義務確保每個人都達到這些能力的「門檻水準」，否則就是對人類尊嚴的侵犯。</span>
+          <span class="lang-en">American philosopher who further developed the capabilities approach. Nussbaum proposed ten "central human capabilities," including life, bodily health, bodily integrity, senses/imagination/thought, emotions, practical reason, affiliation, other species, play, and control over one's environment. She argues that political institutions have an obligation to ensure everyone reaches a "threshold level" of these capabilities — failing to do so constitutes a violation of human dignity.</span>
+        </p>
+      </div>
+
+      <!-- Comparison: Rawls vs Sen/Nussbaum -->
+      <h3><span class="lang-zh">正義理論比較：羅爾斯 vs 能力取向</span><span class="lang-en">Comparing Justice Theories: Rawls vs. Capabilities Approach</span></h3>
+      <div class="comparison-grid">
+        <div class="comparison-card">
+          <h4><span class="lang-zh">羅爾斯：正義即公平</span><span class="lang-en">Rawls: Justice as Fairness</span></h4>
+          <p><span class="lang-zh"><strong>核心問題：</strong>什麼是公平的社會制度？</span><span class="lang-en"><strong>Core question:</strong> What are fair social institutions?</span></p>
+          <p><span class="lang-zh"><strong>方法：</strong>無知之幕思想實驗</span><span class="lang-en"><strong>Method:</strong> Veil of ignorance thought experiment</span></p>
+          <p><span class="lang-zh"><strong>衡量標準：</strong>基本物品的分配（自由、機會、收入、自尊的社會基礎）</span><span class="lang-en"><strong>Metric:</strong> Distribution of primary goods (liberties, opportunities, income, social bases of self-respect)</span></p>
+          <p><span class="lang-zh"><strong>對 AI 的啟示：</strong>AI 系統應在「無知之幕」測試下設計，確保不平等有利於最弱勢者</span><span class="lang-en"><strong>AI implications:</strong> AI systems should be designed under a "veil of ignorance" test, ensuring inequalities benefit the least advantaged</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">森 & 乃思邦：能力取向</span><span class="lang-en">Sen & Nussbaum: Capabilities Approach</span></h4>
+          <p><span class="lang-zh"><strong>核心問題：</strong>人們實際能做和能成為什麼？</span><span class="lang-en"><strong>Core question:</strong> What are people actually able to do and be?</span></p>
+          <p><span class="lang-zh"><strong>方法：</strong>關注實質自由與能力</span><span class="lang-en"><strong>Method:</strong> Focus on substantive freedoms and capabilities</span></p>
+          <p><span class="lang-zh"><strong>衡量標準：</strong>人們實際擁有的功能（functionings）和能力（capabilities）</span><span class="lang-en"><strong>Metric:</strong> People's actual functionings and capabilities</span></p>
+          <p><span class="lang-zh"><strong>對 AI 的啟示：</strong>AI 應擴展人們的實質能力，不應削弱任何核心能力（如健康、教育、政治參與）</span><span class="lang-en"><strong>AI implications:</strong> AI should expand people's substantive capabilities, not diminish any core capability (health, education, political participation)</span></p>
+        </div>
+      </div>
+
+      <!-- Collapsible: Capabilities and AI -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：能力取向如何評估 AI 系統？</span>
+          <span class="lang-en">Deep Dive: How Does the Capabilities Approach Evaluate AI Systems?</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh">從能力取向的觀點來看，評價一個 AI 系統不應僅看它是否「技術上公平」（例如對所有群體有相同的準確率），而應看它是否實質上增進了人們的能力。例如：</span>
+            <span class="lang-en">From the capabilities approach perspective, evaluating an AI system should not merely examine whether it is "technically fair" (e.g., having equal accuracy across all groups), but whether it substantively enhances people's capabilities. For example:</span>
+          </p>
+          <p>
+            <span class="lang-zh">一個醫療 AI 系統可能對所有群體都有 90% 的準確率（形式上平等），但如果它只在大型醫院中使用，無法觸及偏遠地區的貧困人口，那麼它並未增進最需要的人群的健康能力。能力取向會要求我們問：這個 AI 是否讓原本無法獲得醫療服務的人獲得了服務？它是否增強了弱勢群體做出知情醫療決定的能力？它是否尊重了患者的尊嚴和自主性？</span>
+            <span class="lang-en">A healthcare AI system may have 90% accuracy across all groups (formally equal), but if it is only used in large hospitals and cannot reach the rural poor, it has not enhanced the health capabilities of those who need it most. The capabilities approach would require us to ask: Does this AI enable people who previously lacked healthcare access to receive care? Does it enhance disadvantaged groups' ability to make informed medical decisions? Does it respect patient dignity and autonomy?</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 6: Recognition Justice, Data Justice, Intersectionality -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.6 承認正義、資料正義與交叉性</span>
+        <span class="lang-en">3.6 Recognition Justice, Data Justice, and Intersectionality</span>
+      </h2>
+
+      <!-- Thinker: Fraser -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">南希・乏蕾瑟 (Nancy Fraser, 1947-)</span><span class="lang-en">Nancy Fraser (1947-)</span></div>
+        <p>
+          <span class="lang-zh">美國政治哲學家，主張正義不能僅關注資源的再分配（redistribution），還必須關注文化與社會的「承認」（recognition）。Fraser 認為不正義有兩個維度：經濟上的不平等分配和文化上的不被承認。在 AI 的語境中，這意味著 AI 偏見不僅是資源分配的問題（誰得到貸款、誰獲得假釋），更是承認的問題——系統是否將某些群體當作完整的、有尊嚴的人來對待？</span>
+          <span class="lang-en">American political philosopher who argues that justice cannot focus solely on the redistribution of resources, but must also attend to cultural and social "recognition." Fraser contends that injustice has two dimensions: economic maldistribution and cultural misrecognition. In the AI context, this means AI bias is not merely a matter of resource allocation (who gets loans, who gets parole), but also a matter of recognition — does the system treat certain groups as complete, dignified persons?</span>
+        </p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">承認正義與 AI</span><span class="lang-en">Recognition Justice and AI</span></div>
+        <p>
+          <span class="lang-zh">當臉部辨識系統無法正確辨識深膚色面孔時，這不僅是技術上的準確率問題，更是一種承認上的不正義：系統從設計之初就「看不見」某些群體。當語音助理無法理解某些口音或方言時，那些使用者就被系統「否認」了他們的語言和文化身份。Axel Honneth 進一步強調，被否認承認會損害個人的自尊和自我認同，是一種深層的傷害。</span>
+          <span class="lang-en">When facial recognition systems cannot correctly identify dark-skinned faces, this is not merely a technical accuracy issue but a form of recognition injustice: the system was designed from the outset to be "blind" to certain groups. When voice assistants cannot understand certain accents or dialects, those users are denied recognition of their linguistic and cultural identities. Axel Honneth further emphasizes that denial of recognition damages individual self-esteem and self-identity, constituting a profound form of harm.</span>
+        </p>
+      </div>
+
+      <h3><span class="lang-zh">資料正義</span><span class="lang-en">Data Justice</span></h3>
+      <p>
+        <span class="lang-zh">「資料正義」（data justice）是一個新興概念，它將正義的關切擴展到資料的收集、使用和治理方式。資料正義關注的問題包括：誰的資料被收集？以什麼方式收集？誰從資料中獲益？誰承擔了資料收集和使用的風險？資料主體是否有知情同意權和退出權？</span>
+        <span class="lang-en">"Data justice" is an emerging concept that extends justice concerns to how data is collected, used, and governed. Data justice addresses questions such as: Whose data is collected? In what manner? Who benefits from the data? Who bears the risks of data collection and use? Do data subjects have rights to informed consent and to opt out?</span>
+      </p>
+      <p>
+        <span class="lang-zh">Coeckelbergh 指出，資料的收集和使用並非中立的技術活動，而是深刻的政治行為。當政府收集福利申請者的詳細資料，但不以同樣的方式監控富人的稅務行為時，資料收集本身就體現了權力的不平等。資料正義要求我們在 AI 系統設計中思考公平性的問題——不僅是演算法層面的公平，更是整個資料生態系統的公平。</span>
+        <span class="lang-en">Coeckelbergh points out that data collection and use is not a neutral technical activity but a profoundly political act. When governments collect detailed data on welfare applicants but do not similarly surveil the tax behavior of the wealthy, data collection itself embodies power inequalities. Data justice demands that we consider fairness in AI system design — not merely fairness at the algorithmic level, but fairness across the entire data ecosystem.</span>
+      </p>
+
+      <!-- Thinker: Crenshaw -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">金伯莉・乖倫蕭 (Kimberle Crenshaw, 1959-)</span><span class="lang-en">Kimberle Crenshaw (1959-)</span></div>
+        <p>
+          <span class="lang-zh">美國法學教授，「交叉性」（intersectionality）概念的創始人。Crenshaw 於 1989 年提出此概念，指出不同形式的壓迫（種族、性別、階級等）並非獨立運作，而是相互交織、相互強化的。一名黑人女性所經歷的歧視，不是「種族歧視」加上「性別歧視」的簡單總和，而是一種獨特的、交叉的壓迫經驗。</span>
+          <span class="lang-en">American legal scholar and the originator of the concept of "intersectionality." Crenshaw coined the term in 1989, pointing out that different forms of oppression (race, gender, class, etc.) do not operate independently but are interwoven and mutually reinforcing. The discrimination experienced by a Black woman is not simply "racial discrimination" plus "gender discrimination," but a unique, intersecting experience of oppression.</span>
+        </p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">交叉性與 AI 偏見</span><span class="lang-en">Intersectionality and AI Bias</span></div>
+        <p>
+          <span class="lang-zh">交叉性對 AI 偏見研究具有深遠意義。Buolamwini 的研究正是交叉性分析的典範：她不僅按照種族或性別單獨檢視臉部辨識系統的準確率，而是同時考慮種族與性別的交叉。結果發現，最大的錯誤率出現在「深膚色女性」這個交叉群體中——單獨看「女性」或「深膚色」的數據都無法揭露這個問題的嚴重程度。交叉性提醒我們：AI 公平性不能僅針對單一受保護類別進行測試，而必須考慮多個身份維度的交叉效應。</span>
+          <span class="lang-en">Intersectionality has profound implications for AI bias research. Buolamwini's study is a paradigmatic intersectional analysis: she examined facial recognition system accuracy not merely by race or gender alone, but by considering the intersection of race and gender. The result showed the highest error rates for "dark-skinned women" — an intersecting group — and looking at "women" or "dark-skinned individuals" separately would not reveal the full severity of the problem. Intersectionality reminds us: AI fairness cannot be tested for single protected categories alone, but must account for the intersecting effects of multiple identity dimensions.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 7: Structural Inequality & AI -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.7 結構性不平等與 AI</span>
+        <span class="lang-en">3.7 Structural Inequality and AI</span>
+      </h2>
+      <p>
+        <span class="lang-zh">AI 偏見問題不能僅從技術角度來理解。它根植於更深層的結構性不平等——包括數位落差、福利國家的監控化、全球不平等，以及 AI 供應鏈中的勞動剝削。</span>
+        <span class="lang-en">The problem of AI bias cannot be understood from a purely technical perspective. It is rooted in deeper structural inequalities — including the digital divide, the surveillance state, global inequality, and labor exploitation in AI supply chains.</span>
+      </p>
+
+      <!-- Thinker: Eubanks -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">維吉尼亞・尤班克斯 (Virginia Eubanks, 1972-)</span><span class="lang-en">Virginia Eubanks (1972-)</span></div>
+        <p>
+          <span class="lang-zh">美國政治科學家，著有《自動化不平等》（Automating Inequality, 2018）。Eubanks 深入調查了美國社會福利系統中的自動化決策，揭露了所謂的「數位救濟院」（digital poorhouse）現象。她發現，自動化系統不成比例地瞄準和懲罰窮人——從自動化福利資格審核到兒童保護服務的預測系統，這些技術工具以「效率」和「客觀性」的名義，實際上加深了對弱勢群體的監控和排斥。</span>
+          <span class="lang-en">American political scientist, author of Automating Inequality (2018). Eubanks conducted in-depth investigations into automated decision-making in the U.S. social welfare system, revealing the "digital poorhouse" phenomenon. She found that automated systems disproportionately target and punish the poor — from automated welfare eligibility reviews to predictive systems in child protective services. These technological tools, under the banner of "efficiency" and "objectivity," actually deepen surveillance and exclusion of vulnerable groups.</span>
+        </p>
+      </div>
+
+      <!-- Thinker: Buolamwini -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">乔伊・布歐拉姆維尼 (Joy Buolamwini, 1989-)</span><span class="lang-en">Joy Buolamwini (1989-)</span></div>
+        <p>
+          <span class="lang-zh">美國電腦科學家暨數位行動主義者，MIT 媒體實驗室研究員，Algorithmic Justice League 創辦人。她在親身經歷臉部辨識系統無法辨識自己的深色面孔後，展開了開創性的 Gender Shades 研究，揭露了商業 AI 系統中的種族與性別偏見。她的工作推動了多個城市和州禁止或限制執法部門使用臉部辨識技術。</span>
+          <span class="lang-en">American computer scientist and digital activist, MIT Media Lab researcher, and founder of the Algorithmic Justice League. After personally experiencing a facial recognition system's failure to detect her dark-skinned face, she launched the groundbreaking Gender Shades study, exposing racial and gender biases in commercial AI systems. Her work has led multiple cities and states to ban or restrict law enforcement use of facial recognition technology.</span>
+        </p>
+      </div>
+
+      <h3><span class="lang-zh">數位落差</span><span class="lang-en">The Digital Divide</span></h3>
+      <p>
+        <span class="lang-zh">數位落差（digital divide）不僅是技術接入的問題，更是一個正義問題。在 AI 時代，無法接入數位基礎設施意味著被排除在越來越多的公共服務、經濟機會和民主參與之外。Coeckelbergh 指出，這種數位排斥是雙重不正義：弱勢群體不僅缺乏 AI 帶來的好處，還可能成為 AI 系統（他們無法理解或影響的系統）做出的決策的對象。</span>
+        <span class="lang-en">The digital divide is not merely a technical access issue but a matter of justice. In the AI age, lacking access to digital infrastructure means being excluded from an increasing number of public services, economic opportunities, and democratic participation. Coeckelbergh notes that this digital exclusion is a double injustice: disadvantaged groups not only lack AI benefits but may also become subjects of decisions made by AI systems they cannot understand or influence.</span>
+      </p>
+
+      <h3><span class="lang-zh">福利國家監控與數位救濟院</span><span class="lang-en">Welfare State Surveillance and the Digital Poorhouse</span></h3>
+      <p>
+        <span class="lang-zh">Eubanks 的「數位救濟院」概念揭示了一個深刻的悖論：本應保護弱勢群體的社會福利系統，在自動化後反而成為監控和懲罰他們的工具。例如，印第安納州的自動化福利資格審核系統在上線後的頭三年，拒絕了超過一百萬件福利申請——其中許多是因為系統故障或文書錯誤，而非申請人確實不符資格。一個錯過電話面試的母親、一封未按時送達的信件，都可能導致家庭失去食品援助。這些系統對錯誤的容忍度趨近於零，但它們的對象恰恰是生活中最容易出現「混亂」的群體。</span>
+        <span class="lang-en">Eubanks' concept of the "digital poorhouse" reveals a profound paradox: social welfare systems that should protect vulnerable groups, once automated, become tools for surveilling and punishing them. For example, Indiana's automated welfare eligibility system rejected over one million benefit applications in its first three years — many due to system glitches or clerical errors, not actual ineligibility. A mother who missed a phone interview, or a letter that failed to arrive on time, could cause a family to lose food assistance. These systems have near-zero tolerance for errors, yet their subjects are precisely the people whose lives are most prone to "disruptions."</span>
+      </p>
+
+      <h3><span class="lang-zh">全球不平等與 AI 供應鏈</span><span class="lang-en">Global Inequality and the AI Supply Chain</span></h3>
+      <p>
+        <span class="lang-zh">AI 的全球不平等體現在多個層面。首先，AI 開發高度集中在少數國家和企業（主要是美國和中國的科技巨頭），全球南方的國家大多是 AI 技術的「消費者」而非「創造者」。其次，AI 的供應鏈中存在嚴重的勞動剝削：資料標註員（data labelers）通常是全球南方的低薪工人，他們在惡劣條件下為 AI 模型清理和標記資料。內容審核員（content moderators）被迫每天觀看數小時的暴力和色情內容，工資微薄，心理創傷嚴重。Thomas Piketty 關於經濟不平等的分析在此也具有啟示：AI 可能正在創造一種新形式的「資本」——數據資本，而這種資本的集中程度可能超越傳統的經濟資本。</span>
+        <span class="lang-en">Global inequality in AI manifests on multiple levels. First, AI development is highly concentrated in a few countries and corporations (primarily U.S. and Chinese tech giants), with Global South countries largely being AI "consumers" rather than "creators." Second, the AI supply chain involves severe labor exploitation: data labelers are typically low-paid workers in the Global South who clean and annotate data for AI models under poor conditions. Content moderators are forced to view hours of violent and pornographic material daily, with minimal pay and severe psychological trauma. Thomas Piketty's analysis of economic inequality is also instructive here: AI may be creating a new form of "capital" — data capital — and the concentration of this capital may exceed that of traditional economic capital.</span>
+      </p>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">AI 供應鏈中的隱形勞工</span><span class="lang-en">Invisible Workers in the AI Supply Chain</span></div>
+        <p>
+          <span class="lang-zh">我們在使用「智慧」AI 系統時，往往看不到背後的人力成本。從肯亞的資料標註員到菲律賓的內容審核員，全球南方的數百萬工人構成了 AI 產業不可或缺但幾乎不可見的底層。他們的工作條件、薪資和福利都遠低於 AI 公司所在國家的標準。這是一種新型的數位殖民主義（digital colonialism）嗎？</span>
+          <span class="lang-en">When using "intelligent" AI systems, we often do not see the human costs behind them. From data annotators in Kenya to content moderators in the Philippines, millions of workers in the Global South constitute the indispensable but nearly invisible foundation of the AI industry. Their working conditions, wages, and benefits fall far below the standards of the countries where AI companies are headquartered. Is this a new form of digital colonialism?</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 8: Distributive Justice and AI -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.8 分配正義：AI 利益與負擔的公平分配</span>
+        <span class="lang-en">3.8 Distributive Justice: Fair Distribution of AI Benefits and Burdens</span>
+      </h2>
+      <p>
+        <span class="lang-zh">分配正義（distributive justice）關注的核心問題是：社會的利益與負擔應該如何公平地分配？在 AI 的語境中，這意味著我們必須思考：AI 的效益（如效率提升、成本降低、新的機會）是否公平地分配給社會各群體？AI 帶來的負擔（如失業、隱私喪失、被監控的風險）是否不成比例地落在特定群體身上？</span>
+        <span class="lang-en">Distributive justice addresses the core question: how should society's benefits and burdens be fairly distributed? In the AI context, this means we must consider: Are AI benefits (such as efficiency gains, cost reductions, new opportunities) fairly distributed across social groups? Do AI burdens (such as unemployment, privacy loss, surveillance risks) fall disproportionately on specific groups?</span>
+      </p>
+
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th><span class="lang-zh">面向</span><span class="lang-en">Dimension</span></th>
+            <th><span class="lang-zh">AI 的利益</span><span class="lang-en">AI Benefits</span></th>
+            <th><span class="lang-zh">AI 的負擔</span><span class="lang-en">AI Burdens</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="lang-zh">
+            <td>經濟</td>
+            <td>提高生產力、創造新工作、降低成本</td>
+            <td>大規模失業、薪資壓縮、財富集中</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Economic</td>
+            <td>Increased productivity, new jobs, reduced costs</td>
+            <td>Mass unemployment, wage suppression, wealth concentration</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>社會</td>
+            <td>改善醫療、教育、公共服務</td>
+            <td>歧視、監控、社會控制</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Social</td>
+            <td>Improved healthcare, education, public services</td>
+            <td>Discrimination, surveillance, social control</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>政治</td>
+            <td>提高治理效率、增進參與</td>
+            <td>權力集中、民主侵蝕、操控</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Political</td>
+            <td>Improved governance, enhanced participation</td>
+            <td>Power concentration, democratic erosion, manipulation</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>全球</td>
+            <td>知識共享、發展機會</td>
+            <td>數位殖民、資料剝削、依附關係</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Global</td>
+            <td>Knowledge sharing, development opportunities</td>
+            <td>Digital colonialism, data extraction, dependency</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">正義的多重面向</span><span class="lang-en">Multiple Dimensions of Justice</span></div>
+        <p>
+          <span class="lang-zh">Coeckelbergh 強調，AI 正義問題不能僅從單一理論角度來思考。我們需要同時考慮分配正義（利益和負擔的分配）、承認正義（是否被當作有尊嚴的主體）和程序正義（決策過程是否公正透明）。此外，正義也必須跨越國界思考——全球正義要求我們關注 AI 發展中的南北不平等和跨國剝削。</span>
+          <span class="lang-en">Coeckelbergh emphasizes that AI justice issues cannot be considered from a single theoretical perspective. We need to simultaneously consider distributive justice (allocation of benefits and burdens), recognition justice (whether people are treated as dignified subjects), and procedural justice (whether decision-making processes are fair and transparent). Moreover, justice must be thought about across borders — global justice demands attention to North-South inequality and transnational exploitation in AI development.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 9: Everyday Examples -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.9 日常生活中的 AI 偏見</span>
+        <span class="lang-en">3.9 AI Bias in Everyday Life</span>
+      </h2>
+      <p>
+        <span class="lang-zh">AI 偏見不僅存在於高調的案例中，更滲透在我們的日常生活中。以下是幾個每個人都可能遇到的場景。</span>
+        <span class="lang-en">AI bias exists not only in high-profile cases but permeates our daily lives. Below are several scenarios that anyone might encounter.</span>
+      </p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">場景一：求職申請</span><span class="lang-en">Scenario 1: Job Applications</span></div>
+        <p>
+          <span class="lang-zh">當你在線上投遞履歷時，AI 篩選系統可能在你完全不知情的情況下決定你的命運。系統可能因為你畢業學校的「聲望評分」、你的名字暗示的族裔背景、或你履歷中的空白期（可能因為育兒假）而將你篩除。你甚至無法知道為什麼自己沒有被邀請面試——這些演算法的運作往往是不透明的「黑箱」。</span>
+          <span class="lang-en">When you submit resumes online, AI screening systems may decide your fate without your knowledge. The system might filter you out based on your alma mater's "prestige score," the ethnic background implied by your name, or resume gaps (perhaps due to parental leave). You may never know why you weren't invited for an interview — these algorithms often operate as opaque "black boxes."</span>
+        </p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">場景二：申請貸款</span><span class="lang-en">Scenario 2: Applying for a Loan</span></div>
+        <p>
+          <span class="lang-zh">當你向銀行申請房屋貸款時，自動化信用評分系統可能根據你的郵遞區號、消費模式和社交網路來判斷你的信用風險。如果你住在一個歷史上被「紅線」標記的社區，即使你個人信用良好，系統也可能對你收取更高的利率。這種「數位紅線」以看似中立的數據分析之名，延續了數十年的居住隔離和金融歧視。</span>
+          <span class="lang-en">When you apply for a mortgage, automated credit scoring systems may assess your credit risk based on your zip code, spending patterns, and social network. If you live in a historically "redlined" neighborhood, even with good personal credit, the system might charge you higher interest rates. This "digital redlining" perpetuates decades of residential segregation and financial discrimination under the guise of neutral data analysis.</span>
+        </p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">場景三：機場安檢</span><span class="lang-en">Scenario 3: Airport Security</span></div>
+        <p>
+          <span class="lang-zh">在機場通過臉部辨識閘門時，某些旅客可能因為膚色或臉部特徵而更容易被系統標記為「未匹配」或「需要額外檢查」。如果系統在訓練時主要使用了淺膚色的面孔，它對深膚色旅客的辨識準確率就會較低，導致這些旅客頻繁被攔截進行人工檢查——這不僅是不便，更是一種制度性的羞辱。</span>
+          <span class="lang-en">When passing through facial recognition gates at airports, certain travelers may be more likely to be flagged as "unmatched" or "requiring additional screening" due to their skin color or facial features. If the system was trained primarily on lighter-skinned faces, its recognition accuracy will be lower for darker-skinned travelers, leading to frequent stops for manual checks — not merely an inconvenience but a form of institutional humiliation.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 10: Key Thinkers Timeline -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.10 關鍵思想家與概念發展</span>
+        <span class="lang-en">3.10 Key Thinkers and Conceptual Development</span>
+      </h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">1971 — 約翰・羅爾斯《正義論》</span><span class="lang-en">1971 — John Rawls, A Theory of Justice</span></div>
+          <p>
+            <span class="lang-zh">提出「作為公平的正義」理論，包括原初立場、無知之幕、差異原則等核心概念，成為當代政治哲學的基石。</span>
+            <span class="lang-en">Proposed the theory of "justice as fairness," including the original position, veil of ignorance, and difference principle, becoming a cornerstone of contemporary political philosophy.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">1989 — 金伯莉・Crenshaw 提出「交叉性」</span><span class="lang-en">1989 — Kimberle Crenshaw coins "Intersectionality"</span></div>
+          <p>
+            <span class="lang-zh">在法學論文中首次提出交叉性概念，揭示種族與性別歧視的交叉效應，深刻影響了後來的 AI 偏見研究。</span>
+            <span class="lang-en">First introduced the concept of intersectionality in a legal paper, revealing the intersection of race and gender discrimination, profoundly influencing later AI bias research.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">1992 — 阿馬蒂亞・森《不平等的再審視》</span><span class="lang-en">1992 — Amartya Sen, Inequality Reexamined</span></div>
+          <p>
+            <span class="lang-zh">系統闡述能力取向（capabilities approach），主張正義評估應聚焦於人們實際能做什麼，而非僅看資源分配。</span>
+            <span class="lang-en">Systematically articulated the capabilities approach, arguing justice assessment should focus on what people can actually do, not merely on resource distribution.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">2000 — 瑪莎・乃思邦《女性與人類發展》</span><span class="lang-en">2000 — Martha Nussbaum, Women and Human Development</span></div>
+          <p>
+            <span class="lang-zh">提出十項核心人類能力清單，主張政治制度有義務確保每個人達到這些能力的門檻水準。</span>
+            <span class="lang-en">Proposed the list of ten central human capabilities, arguing political institutions have an obligation to ensure everyone reaches threshold levels of these capabilities.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">2013 — Thomas Piketty《二十一世紀資本論》</span><span class="lang-en">2013 — Thomas Piketty, Capital in the Twenty-First Century</span></div>
+          <p>
+            <span class="lang-zh">以大量歷史數據揭示經濟不平等的加劇趨勢，其「r > g」理論（資本回報率超過經濟增長率）對理解 AI 時代的財富集中具有啟發性。</span>
+            <span class="lang-en">Revealed the intensifying trend of economic inequality with extensive historical data; his "r > g" theory (capital returns exceeding economic growth) is instructive for understanding wealth concentration in the AI era.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">2016 — ProPublica 調查 COMPAS 系統偏見</span><span class="lang-en">2016 — ProPublica Investigates COMPAS Bias</span></div>
+          <p>
+            <span class="lang-zh">ProPublica 的調查報導揭露了 COMPAS 再犯預測系統對黑人被告的系統性偏見，引發了關於演算法公平性的廣泛辯論。</span>
+            <span class="lang-en">ProPublica's investigative report exposed systematic bias against Black defendants in the COMPAS recidivism prediction system, sparking widespread debate about algorithmic fairness.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">2018 — Buolamwini & Gebru「Gender Shades」研究</span><span class="lang-en">2018 — Buolamwini & Gebru, "Gender Shades" Study</span></div>
+          <p>
+            <span class="lang-zh">揭露商業臉部辨識系統的種族與性別偏見，推動了 AI 公平性研究和政策變革。</span>
+            <span class="lang-en">Exposed racial and gender biases in commercial facial recognition systems, driving AI fairness research and policy change.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">2018 — Virginia Eubanks《自動化不平等》</span><span class="lang-en">2018 — Virginia Eubanks, Automating Inequality</span></div>
+          <p>
+            <span class="lang-zh">揭露美國社會福利系統中自動化決策如何系統性地監控和懲罰窮人，提出「數位救濟院」的概念。</span>
+            <span class="lang-en">Revealed how automated decisions in the U.S. social welfare system systematically surveil and punish the poor, introducing the concept of the "digital poorhouse."</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 11: Summary and Reflection -->
+    <!-- ============================================================ -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">3.11 總結與反思</span>
+        <span class="lang-en">3.11 Summary and Reflection</span>
+      </h2>
+      <p>
+        <span class="lang-zh">本章探討了 AI 與平等正義之間的複雜關係。我們看到，AI 偏見並非簡單的技術故障，而是深植於社會結構性不平等的系統性問題。從臉部辨識的種族偏見到刑事司法系統中的歧視性風險預測，從招聘演算法的性別歧視到信用評分的「數位紅線」——這些案例共同揭示了一個核心問題：在一個不平等的社會中，「中立」的技術不可能是真正中立的。</span>
+        <span class="lang-en">This chapter explored the complex relationship between AI and equality and justice. We have seen that AI bias is not a simple technical glitch but a systemic issue deeply rooted in structural social inequality. From racial bias in facial recognition to discriminatory risk predictions in criminal justice, from gender discrimination in hiring algorithms to "digital redlining" in credit scoring — these cases collectively reveal a core problem: in an unequal society, "neutral" technology cannot be truly neutral.</span>
+      </p>
+      <p>
+        <span class="lang-zh">正義理論為我們提供了多元的分析框架：羅爾斯的無知之幕提醒我們在設計 AI 系統時應站在最弱勢者的角度思考；森和乃思邦的能力取向要求我們關注 AI 對人們實質能力的影響；Fraser 的承認正義強調 AI 系統不應否認任何群體的尊嚴；Crenshaw 的交叉性提醒我們多重身份的交叉效應。而 Eubanks 的「數位救濟院」概念則警示我們：如果不加以節制，AI 可能成為新的壓迫工具。</span>
+        <span class="lang-en">Justice theories provide us with diverse analytical frameworks: Rawls' veil of ignorance reminds us to think from the perspective of the most vulnerable when designing AI systems; Sen and Nussbaum's capabilities approach demands attention to AI's impact on people's substantive capabilities; Fraser's recognition justice emphasizes that AI systems should not deny the dignity of any group; Crenshaw's intersectionality reminds us of the intersecting effects of multiple identities. And Eubanks' "digital poorhouse" concept warns us: without proper constraints, AI may become a new tool of oppression.</span>
+      </p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">反思問題</span><span class="lang-en">Questions for Reflection</span></div>
+        <p>
+          <span class="lang-zh">1. 如果你站在無知之幕後面，不知道自己的種族、性別、社會階級，你會希望 AI 系統遵循什麼原則？<br>2. 「技術中立性」的說法為什麼可能是危險的？<br>3. 除了修正偏見的資料和演算法，我們還需要什麼樣的制度變革來確保 AI 的公平性？<br>4. 全球南方的勞工在 AI 供應鏈中的處境，如何挑戰我們對「AI 進步」的敘事？</span>
+          <span class="lang-en">1. Standing behind the veil of ignorance, not knowing your race, gender, or social class, what principles would you want AI systems to follow?<br>2. Why might the claim of "technological neutrality" be dangerous?<br>3. Beyond correcting biased data and algorithms, what institutional changes are needed to ensure AI fairness?<br>4. How does the situation of Global South workers in the AI supply chain challenge our narrative of "AI progress"?</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- QUIZ SECTION -->
+    <!-- ============================================================ -->
+    <div class="quiz-section">
+      <h2>
+        <span class="lang-zh">隨堂測驗</span>
+        <span class="lang-en">Chapter Quiz</span>
+      </h2>
+      <p>
+        <span class="lang-zh">測試你對本章概念的理解（隨機抽取 10 題）</span>
+        <span class="lang-en">Test your understanding of the concepts in this chapter (10 random questions)</span>
+      </p>
+      <div id="quiz-container"></div>
+    </div>
+
+    <!-- Chapter Navigation -->
+    <div class="chapter-nav">
+      <a href="ch2-freedom.html">
+        <span class="lang-zh">&larr; 上一章：自由</span>
+        <span class="lang-en">&larr; Previous: Freedom</span>
+      </a>
+      <a href="ch4-democracy.html">
+        <span class="lang-zh">下一章：民主 &rarr;</span>
+        <span class="lang-en">Next: Democracy &rarr;</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="lang-zh">本教材僅供教學使用，內容基於 Mark Coeckelbergh 原著整理</p>
+      <p class="lang-en">This material is for educational use only, based on the original work by Mark Coeckelbergh</p>
+      <p class="copyright" style="margin-top: 0.5rem;">&copy; 2025 葉欲禾 (Gary Yu-Ho Yeh). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+window.quizQuestions = [
+  {
+    question_zh: "Joy Buolamwini 與 Timnit Gebru 的「Gender Shades」研究主要揭露了什麼問題？",
+    question_en: "What problem did Joy Buolamwini and Timnit Gebru's 'Gender Shades' study primarily expose?",
+    options: [
+      { zh: "語音辨識系統對女性聲音的偏見", en: "Voice recognition system bias against female voices" },
+      { zh: "臉部辨識系統對深膚色女性的高錯誤率", en: "High error rates of facial recognition systems for dark-skinned women" },
+      { zh: "搜尋引擎結果的性別偏見", en: "Gender bias in search engine results" },
+      { zh: "社交媒體演算法的種族偏見", en: "Racial bias in social media algorithms" }
+    ],
+    correct: 1,
+    explanation_zh: "Gender Shades 研究發現商業臉部辨識系統對深膚色女性的錯誤率高達 34.7%，而對淺膚色男性僅為 0.8%，揭露了 AI 系統中嚴重的種族與性別交叉偏見。",
+    explanation_en: "The Gender Shades study found that commercial facial recognition systems had error rates of up to 34.7% for dark-skinned women, compared to only 0.8% for light-skinned men, exposing severe intersectional racial and gender bias in AI systems."
+  },
+  {
+    question_zh: "羅爾斯（John Rawls）的「無知之幕」（veil of ignorance）是什麼概念？",
+    question_en: "What is John Rawls' concept of the 'veil of ignorance'?",
+    options: [
+      { zh: "人們應該忽視社會不平等的存在", en: "People should ignore the existence of social inequality" },
+      { zh: "在不知道自己社會地位的情況下思考什麼是公正的社會規則", en: "Thinking about just social rules without knowing one's social position" },
+      { zh: "政府應該對公民隱瞞資訊", en: "Government should conceal information from citizens" },
+      { zh: "AI 系統應該匿名化所有資料", en: "AI systems should anonymize all data" }
+    ],
+    correct: 1,
+    explanation_zh: "無知之幕是羅爾斯的思想實驗：在不知道自己的種族、性別、階級等社會位置的情況下，理性的人會選擇什麼樣的社會規則？羅爾斯認為人們會選擇保護最弱勢者的原則。",
+    explanation_en: "The veil of ignorance is Rawls' thought experiment: not knowing one's race, gender, class, or other social position, what social rules would rational people choose? Rawls argued people would choose principles that protect the most vulnerable."
+  },
+  {
+    question_zh: "羅爾斯的「差異原則」（difference principle）主張什麼？",
+    question_en: "What does Rawls' 'difference principle' advocate?",
+    options: [
+      { zh: "所有人應該獲得完全相同的資源", en: "Everyone should receive exactly equal resources" },
+      { zh: "社會不平等只有在對最弱勢者最有利時才可接受", en: "Social inequality is only acceptable when it benefits the least advantaged" },
+      { zh: "不同群體應該被差別對待", en: "Different groups should be treated differently" },
+      { zh: "經濟差異是自然的且不需要被矯正", en: "Economic differences are natural and need not be corrected" }
+    ],
+    correct: 1,
+    explanation_zh: "差異原則是羅爾斯正義論的核心：社會和經濟的不平等只有在對最弱勢群體最有利的條件下才是正當的。應用於 AI，意味著 AI 帶來的利益應優先流向弱勢群體。",
+    explanation_en: "The difference principle is core to Rawls' theory of justice: social and economic inequalities are only justified if they benefit the least advantaged members. Applied to AI, this means AI benefits should flow primarily to disadvantaged groups."
+  },
+  {
+    question_zh: "以下哪一項最好地描述了「代表性偏見」（representation bias）？",
+    question_en: "Which best describes 'representation bias'?",
+    options: [
+      { zh: "演算法使用了不正確的數學模型", en: "Algorithms use incorrect mathematical models" },
+      { zh: "訓練資料中特定群體的樣本不足", en: "Insufficient samples of certain groups in training data" },
+      { zh: "系統的使用者介面對某些群體不友善", en: "The system's user interface is unfriendly to some groups" },
+      { zh: "媒體對 AI 的報導不均衡", en: "Media coverage of AI is unbalanced" }
+    ],
+    correct: 1,
+    explanation_zh: "代表性偏見指的是訓練資料集未能充分代表目標群體的多樣性，例如臉部辨識資料集中深膚色面孔的樣本不足，導致系統在辨識這些面孔時表現較差。",
+    explanation_en: "Representation bias refers to training datasets failing to adequately represent the diversity of the target population, such as insufficient dark-skinned face samples in facial recognition datasets, leading to poorer system performance on those faces."
+  },
+  {
+    question_zh: "COMPAS 系統的 ProPublica 調查發現了什麼？",
+    question_en: "What did the ProPublica investigation of the COMPAS system find?",
+    options: [
+      { zh: "該系統完全準確地預測了再犯風險", en: "The system accurately predicted recidivism risk" },
+      { zh: "黑人被告被錯誤標記為高風險的比率是白人的近兩倍", en: "Black defendants were falsely flagged as high risk at nearly twice the rate of whites" },
+      { zh: "該系統只在少數案例中產生偏見", en: "The system only produced bias in a few cases" },
+      { zh: "白人被告比黑人被告更常被標記為高風險", en: "White defendants were flagged as high risk more often than Black defendants" }
+    ],
+    correct: 1,
+    explanation_zh: "ProPublica 2016 年的調查發現，COMPAS 系統對黑人被告被錯誤標記為「高風險」的比率是白人被告的近兩倍（44.9% vs 23.5%），揭示了刑事司法 AI 中的系統性種族偏見。",
+    explanation_en: "ProPublica's 2016 investigation found that COMPAS falsely flagged Black defendants as 'high risk' at nearly twice the rate of white defendants (44.9% vs 23.5%), revealing systematic racial bias in criminal justice AI."
+  },
+  {
+    question_zh: "森（Amartya Sen）的「能力取向」（capabilities approach）與羅爾斯理論的主要區別是什麼？",
+    question_en: "What is the main difference between Sen's 'capabilities approach' and Rawls' theory?",
+    options: [
+      { zh: "森完全否定了羅爾斯的理論", en: "Sen completely rejected Rawls' theory" },
+      { zh: "森認為應關注人們實際能做什麼，而非僅看資源分配", en: "Sen argues we should focus on what people can actually do, not just resource distribution" },
+      { zh: "森主張經濟增長比平等更重要", en: "Sen argues economic growth is more important than equality" },
+      { zh: "森反對使用思想實驗來分析正義問題", en: "Sen opposes using thought experiments to analyze justice" }
+    ],
+    correct: 1,
+    explanation_zh: "森批評羅爾斯過於關注「基本物品」的分配，而忽略了不同人將資源轉化為實際能力的差異。能力取向強調正義應該關注人們實際「能做什麼」和「能成為什麼」。",
+    explanation_en: "Sen criticized Rawls for focusing too narrowly on the distribution of 'primary goods' while neglecting differences in people's ability to convert resources into actual capabilities. The capabilities approach emphasizes that justice should focus on what people actually 'can do' and 'can be.'"
+  },
+  {
+    question_zh: "Virginia Eubanks 的「數位救濟院」（digital poorhouse）概念指的是什麼？",
+    question_en: "What does Virginia Eubanks' 'digital poorhouse' concept refer to?",
+    options: [
+      { zh: "為窮人提供免費數位服務的機構", en: "Institutions providing free digital services for the poor" },
+      { zh: "自動化系統不成比例地監控和懲罰窮人", en: "Automated systems disproportionately surveilling and punishing the poor" },
+      { zh: "科技公司為低收入社區建設的數位基礎設施", en: "Digital infrastructure built by tech companies for low-income communities" },
+      { zh: "線上慈善捐助平台", en: "Online charitable donation platforms" }
+    ],
+    correct: 1,
+    explanation_zh: "Eubanks 的「數位救濟院」描述了美國社會福利系統中自動化決策如何以「效率」和「客觀性」的名義，系統性地監控、懲罰和排斥窮人，使本應保護弱勢群體的制度反而成為壓迫他們的工具。",
+    explanation_en: "Eubanks' 'digital poorhouse' describes how automated decisions in the U.S. social welfare system systematically surveil, punish, and exclude the poor under the banner of 'efficiency' and 'objectivity,' turning institutions meant to protect the vulnerable into tools of oppression."
+  },
+  {
+    question_zh: "「交叉性」（intersectionality）的概念由誰提出？其核心觀點是什麼？",
+    question_en: "Who introduced the concept of 'intersectionality,' and what is its core idea?",
+    options: [
+      { zh: "Rawls 提出，主張所有歧視形式本質相同", en: "Rawls, arguing all forms of discrimination are essentially the same" },
+      { zh: "Crenshaw 提出，指出不同壓迫形式相互交織強化", en: "Crenshaw, pointing out that different forms of oppression interweave and reinforce each other" },
+      { zh: "Nussbaum 提出，強調人類能力的多樣性", en: "Nussbaum, emphasizing the diversity of human capabilities" },
+      { zh: "Fraser 提出，主張經濟與文化不正義是分開的", en: "Fraser, arguing economic and cultural injustice are separate" }
+    ],
+    correct: 1,
+    explanation_zh: "交叉性概念由 Kimberle Crenshaw 於 1989 年提出，指出種族、性別、階級等不同形式的壓迫並非獨立運作，而是相互交織、相互強化。一名黑人女性的經歷不是種族歧視加性別歧視的簡單總和。",
+    explanation_en: "The concept of intersectionality was introduced by Kimberle Crenshaw in 1989, pointing out that different forms of oppression (race, gender, class) do not operate independently but are interwoven and mutually reinforcing. A Black woman's experience is not simply racial discrimination plus gender discrimination."
+  },
+  {
+    question_zh: "「測量偏見」（measurement bias）最常見的機制是什麼？",
+    question_en: "What is the most common mechanism of 'measurement bias'?",
+    options: [
+      { zh: "感測器的物理精確度不足", en: "Insufficient physical accuracy of sensors" },
+      { zh: "使用與受保護屬性相關的代理變數", en: "Using proxy variables correlated with protected attributes" },
+      { zh: "資料標註員的主觀判斷", en: "Subjective judgments of data annotators" },
+      { zh: "模型訓練過程中的隨機誤差", en: "Random errors during model training" }
+    ],
+    correct: 1,
+    explanation_zh: "測量偏見最常見的機制是使用代理變數（proxy variables），這些變數表面看似中性，但實際上與種族、性別等受保護屬性高度相關。例如，信用評分中使用郵遞區號作為預測變數，但郵遞區號與種族高度相關。",
+    explanation_en: "The most common mechanism of measurement bias is using proxy variables that appear neutral on the surface but are highly correlated with protected attributes like race or gender. For example, credit scoring using zip codes as predictors, where zip codes are highly correlated with race."
+  },
+  {
+    question_zh: "Nancy Fraser 認為正義包含哪兩個不可或缺的維度？",
+    question_en: "What two indispensable dimensions of justice does Nancy Fraser identify?",
+    options: [
+      { zh: "自由與平等", en: "Freedom and equality" },
+      { zh: "再分配與承認", en: "Redistribution and recognition" },
+      { zh: "效率與公平", en: "Efficiency and fairness" },
+      { zh: "個人權利與集體利益", en: "Individual rights and collective interests" }
+    ],
+    correct: 1,
+    explanation_zh: "Fraser 主張正義有兩個維度：經濟上的再分配（redistribution）——關注資源和機會的公平分配；以及文化上的承認（recognition）——關注是否被當作有尊嚴的平等主體來對待。AI 偏見同時涉及這兩個維度。",
+    explanation_en: "Fraser argues justice has two dimensions: economic redistribution — focusing on fair distribution of resources and opportunities; and cultural recognition — focusing on being treated as a dignified equal subject. AI bias involves both dimensions."
+  },
+  {
+    question_zh: "Amazon 的 AI 招聘工具為什麼會歧視女性？",
+    question_en: "Why did Amazon's AI hiring tool discriminate against women?",
+    options: [
+      { zh: "程式設計師故意在程式碼中加入性別偏見", en: "Programmers deliberately coded in gender bias" },
+      { zh: "系統以男性主導的歷史資料進行訓練，學會了偏好男性", en: "The system was trained on male-dominated historical data and learned to prefer men" },
+      { zh: "系統只能處理男性的履歷格式", en: "The system could only process male resume formats" },
+      { zh: "女性求職者的線上連線速度較慢", en: "Female applicants had slower internet connections" }
+    ],
+    correct: 1,
+    explanation_zh: "Amazon 的 AI 招聘工具以過去十年的履歷資料訓練，由於科技業長期以男性主導，系統「學會」了偏好男性候選人。這是歷史偏見（historical bias）的典型案例——訓練資料反映了過去的歧視。",
+    explanation_en: "Amazon's AI hiring tool was trained on resumes from the past decade. Since the tech industry had long been male-dominated, the system 'learned' to prefer male candidates. This is a classic case of historical bias — training data reflecting past discrimination."
+  },
+  {
+    question_zh: "以下哪一項最準確地描述了 AI 偏見中的「反饋迴路」？",
+    question_en: "Which best describes the 'feedback loop' in AI bias?",
+    options: [
+      { zh: "使用者對 AI 系統提供正面和負面反饋的過程", en: "The process of users providing positive and negative feedback to AI systems" },
+      { zh: "偏見資料產生偏見模型，偏見決策又產生新的偏見資料，形成自我強化的循環", en: "Biased data produces biased models, biased decisions generate new biased data, forming a self-reinforcing cycle" },
+      { zh: "AI 系統自動更新模型的技術機制", en: "The technical mechanism by which AI systems automatically update models" },
+      { zh: "開發者在測試階段修正偏見的過程", en: "The process of developers correcting bias during testing" }
+    ],
+    correct: 1,
+    explanation_zh: "反饋迴路是 AI 偏見自我強化的核心機制：偏見資料→偏見模型→偏見決策→強化不平等→產生新的偏見資料，形成惡性循環。例如，預測式警務中，對某社區的高犯罪預測導致更多巡邏、更多逮捕，「驗證」了原始預測。",
+    explanation_en: "The feedback loop is the core mechanism of self-reinforcing AI bias: biased data → biased model → biased decisions → reinforced inequality → new biased data, forming a vicious cycle. For example, in predictive policing, high-crime predictions for a neighborhood lead to more patrols, more arrests, 'validating' the original prediction."
+  },
+  {
+    question_zh: "乃思邦（Martha Nussbaum）提出的「核心人類能力」清單的意義是什麼？",
+    question_en: "What is the significance of Martha Nussbaum's list of 'central human capabilities'?",
+    options: [
+      { zh: "列出人類可以被 AI 替代的所有技能", en: "Listing all human skills that can be replaced by AI" },
+      { zh: "定義政治制度有義務確保每個人達到門檻水準的能力", en: "Defining capabilities that political institutions must ensure everyone reaches a threshold level of" },
+      { zh: "排列人類能力的重要性等級", en: "Ranking human capabilities by importance" },
+      { zh: "描述人類優於 AI 的獨特能力", en: "Describing unique human capabilities superior to AI" }
+    ],
+    correct: 1,
+    explanation_zh: "乃思邦的核心人類能力清單（包括生命、健康、身體完整性、感覺想像思考等十項）定義了政治制度有義務確保每個人達到的最低門檻。未達此門檻即構成對人類尊嚴的侵犯。應用於 AI，意味著 AI 系統不應削弱任何人的核心能力。",
+    explanation_en: "Nussbaum's list of central human capabilities (including life, health, bodily integrity, senses/imagination/thought, etc.) defines minimum thresholds that political institutions must ensure for everyone. Falling below these thresholds constitutes a violation of human dignity. Applied to AI, this means AI systems should not diminish anyone's core capabilities."
+  },
+  {
+    question_zh: "「資料正義」（data justice）主要關注的問題是什麼？",
+    question_en: "What does 'data justice' primarily concern?",
+    options: [
+      { zh: "如何確保資料庫的技術安全性", en: "How to ensure technical security of databases" },
+      { zh: "資料的收集、使用和治理過程中的公平性問題", en: "Fairness in how data is collected, used, and governed" },
+      { zh: "如何提高資料處理的速度", en: "How to improve data processing speed" },
+      { zh: "資料科學家的就業權益", en: "Employment rights of data scientists" }
+    ],
+    correct: 1,
+    explanation_zh: "資料正義關注資料收集、使用和治理中的公平性，包括：誰的資料被收集、以什麼方式收集、誰從中受益、誰承擔風險等問題。它將正義的視野從演算法層面擴展到整個資料生態系統。",
+    explanation_en: "Data justice concerns fairness in data collection, use, and governance, including: whose data is collected, how it is collected, who benefits, and who bears the risks. It extends the justice perspective from the algorithmic level to the entire data ecosystem."
+  },
+  {
+    question_zh: "關於 AI 與全球不平等，以下哪一項描述是正確的？",
+    question_en: "Which of the following is correct regarding AI and global inequality?",
+    options: [
+      { zh: "AI 技術已經在全球範圍內均等地分佈", en: "AI technology is already equally distributed globally" },
+      { zh: "全球南方國家主導了 AI 的研發和創新", en: "Global South countries dominate AI R&D and innovation" },
+      { zh: "AI 供應鏈中的資料標註和內容審核工作大量外包給低薪的全球南方勞工", en: "Data labeling and content moderation in the AI supply chain are largely outsourced to low-paid Global South workers" },
+      { zh: "AI 的發展已消除了南北之間的經濟差距", en: "AI development has eliminated the economic gap between North and South" }
+    ],
+    correct: 2,
+    explanation_zh: "AI 的全球不平等體現在多個層面：AI 開發集中在美國和中國等少數國家，而資料標註和內容審核等低薪、高壓的工作則大量外包給全球南方的勞工。這種模式被一些學者稱為「數位殖民主義」。",
+    explanation_en: "Global inequality in AI manifests on multiple levels: AI development is concentrated in a few countries like the U.S. and China, while low-paid, high-stress work like data labeling and content moderation is largely outsourced to Global South workers. Some scholars call this pattern 'digital colonialism.'"
+  }
+];
+  </script>
+</body>
+</html>

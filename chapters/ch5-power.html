@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第五章：權力 | Chapter 5: Power</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="site-title">
+        <span class="lang-zh">AI世代 — 互動式教材</span>
+        <span class="lang-en">Philosophy of AI — Interactive Textbook</span>
+      </a>
+      <button class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <section class="chapter-hero">
+    <div class="container">
+      <div class="chapter-number">
+        <span class="lang-zh">第五章</span>
+        <span class="lang-en">Chapter 5</span>
+      </div>
+      <h1>
+        <span class="lang-zh">權力：經由數據的監控與（自我）規訓</span>
+        <span class="lang-en">Power: Surveillance and (Self-)disciplining by Data</span>
+      </h1>
+      <p class="subtitle">
+        <span class="lang-zh">從傅柯到監控資本主義</span>
+        <span class="lang-en">From Foucault to Surveillance Capitalism</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Learning Objectives -->
+    <div class="objectives">
+      <h3>
+        <span class="lang-zh">學習目標</span>
+        <span class="lang-en">Learning Objectives</span>
+      </h3>
+      <ul>
+        <li class="lang-zh">理解經典權力理論：霍布斯的主權權力、馬克思的階級權力、韋伯的合法權威</li>
+        <li class="lang-en">Understand classical power theories: Hobbes's sovereign power, Marx's class power, Weber's legitimate authority</li>
+        <li class="lang-zh">掌握傅柯的權力分析框架：規訓權力、全景監獄、生命權力、治理術</li>
+        <li class="lang-en">Master Foucault's power analysis: disciplinary power, panopticon, biopower, governmentality</li>
+        <li class="lang-zh">分析AI與數據如何構成新的權力形式：監控資本主義、演算法治理、數據權力</li>
+        <li class="lang-en">Analyze how AI and data constitute new forms of power: surveillance capitalism, algorithmic governance, data power</li>
+        <li class="lang-zh">反思「自我規訓」與「量化自我」如何使人自願接受監控</li>
+        <li class="lang-en">Reflect on how "self-disciplining" and "quantified self" lead to voluntary submission to surveillance</li>
+        <li class="lang-zh">探討盧克斯的權力三維度以及權力與知識的不可分割性</li>
+        <li class="lang-en">Explore Lukes's three dimensions of power and the inseparability of power and knowledge</li>
+        <li class="lang-zh">評估平台權力與科技公司作為準主權實體的政治意涵</li>
+        <li class="lang-en">Evaluate platform power and tech companies as quasi-sovereign entities</li>
+      </ul>
+    </div>
+
+    <!-- Section 1: Introduction -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">導言：為何「權力」是AI政治哲學的核心問題？</span>
+        <span class="lang-en">Introduction: Why Is "Power" Central to the Political Philosophy of AI?</span>
+      </h2>
+      <p>
+        <span class="lang-zh">在討論了自由、平等與民主之後，本章轉向一個更根本的政治哲學概念：<strong>權力</strong>（power）。前幾章已經暗示了權力問題的存在——演算法操控涉及權力、偏見歧視涉及權力、同溫層和假新聞也涉及權力。但什麼是「權力」？誰擁有權力？權力如何運作？AI和數據技術如何改變了權力的形式與分佈？</span>
+        <span class="lang-en">After discussing freedom, equality, and democracy, this chapter turns to a more fundamental concept in political philosophy: <strong>power</strong>. Previous chapters have already hinted at power issues -- algorithmic manipulation involves power, bias and discrimination involve power, and echo chambers and fake news also involve power. But what is "power"? Who has it? How does it operate? And how do AI and data technologies change the form and distribution of power?</span>
+      </p>
+      <p>
+        <span class="lang-zh">Coeckelbergh指出，AI時代的權力不再僅僅是傳統政治理論所描述的國家對人民的強制控制。透過數據收集、演算法分析和行為預測，一種新的、更隱蔽的權力形式正在浮現。這種權力不需要暴力威脅，甚至不需要人們意識到它的存在——它透過「監控」（surveillance）和「自我規訓」（self-disciplining）來運作。</span>
+        <span class="lang-en">Coeckelbergh points out that power in the AI era is no longer just the coercive state control described by traditional political theory. Through data collection, algorithmic analysis, and behavioral prediction, a new, more covert form of power is emerging. This power requires no threat of violence, and does not even require people to be aware of its existence -- it operates through "surveillance" and "self-disciplining."</span>
+      </p>
+
+      <div class="concept-box">
+        <div class="concept-title">
+          <span class="lang-zh">核心問題</span>
+          <span class="lang-en">Core Question</span>
+        </div>
+        <p>
+          <span class="lang-zh">在AI時代，權力已不僅僅是「誰命令誰」的問題，而是「誰的數據被誰收集、分析、利用，以及這如何塑造我們的行為、思想與慾望？」</span>
+          <span class="lang-en">In the AI age, power is no longer just about "who commands whom," but "whose data is collected, analyzed, and exploited by whom, and how does this shape our behavior, thoughts, and desires?"</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 2: Classical Power Theories -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">一、經典權力理論</span>
+        <span class="lang-en">I. Classical Power Theories</span>
+      </h2>
+      <p>
+        <span class="lang-zh">要理解AI時代的權力，我們必須先回顧政治哲學中對權力的經典分析。不同的思想家對權力有截然不同的理解，每一種理論都揭示了權力運作的某個面向。</span>
+        <span class="lang-en">To understand power in the AI age, we must first review classical analyses of power in political philosophy. Different thinkers have fundamentally different understandings of power, and each theory reveals a certain dimension of how power operates.</span>
+      </p>
+
+      <h3>
+        <span class="lang-zh">1. 霍布斯的主權權力</span>
+        <span class="lang-en">1. Hobbes's Sovereign Power</span>
+      </h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">湯瑪斯．霍布斯 (Thomas Hobbes, 1588-1679)</span>
+          <span class="lang-en">Thomas Hobbes (1588-1679)</span>
+        </div>
+        <p>
+          <span class="lang-zh">霍布斯在《利維坦》(Leviathan, 1651) 中提出了<strong>主權權力</strong>（sovereign power）的概念。他認為在「自然狀態」中，人們的生活是「孤獨、貧困、卑劣、野蠻而短暫的」。為了逃離這種戰爭狀態，人們通過社會契約將權力讓渡給一個至高無上的主權者（sovereign），由其維持社會秩序。這是一種<strong>由上而下、集中化、強制性</strong>的權力觀。</span>
+          <span class="lang-en">In <em>Leviathan</em> (1651), Hobbes proposed the concept of <strong>sovereign power</strong>. He argued that in the "state of nature," life was "solitary, poor, nasty, brutish, and short." To escape this state of war, people surrendered their power through a social contract to a supreme sovereign who would maintain social order. This is a <strong>top-down, centralized, coercive</strong> view of power.</span>
+        </p>
+      </div>
+
+      <h3>
+        <span class="lang-zh">2. 馬克思的階級權力</span>
+        <span class="lang-en">2. Marx's Class Power</span>
+      </h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">卡爾．馬克思 (Karl Marx, 1818-1883)</span>
+          <span class="lang-en">Karl Marx (1818-1883)</span>
+        </div>
+        <p>
+          <span class="lang-zh">馬克思將權力理解為<strong>階級鬥爭</strong>（class struggle）的產物。在資本主義社會中，擁有「生產資料」（means of production）的<strong>資產階級</strong>（bourgeoisie）對<strong>無產階級</strong>（proletariat）實施經濟剝削。權力根植於經濟結構：誰控制了生產，誰就掌握了權力。上層建築（法律、政治、文化）服務於統治階級的利益。</span>
+          <span class="lang-en">Marx understood power as a product of <strong>class struggle</strong>. In capitalist society, the <strong>bourgeoisie</strong>, who own the "means of production," exercise economic exploitation over the <strong>proletariat</strong>. Power is rooted in economic structure: whoever controls production controls power. The superstructure (law, politics, culture) serves the interests of the ruling class.</span>
+        </p>
+      </div>
+
+      <h3>
+        <span class="lang-zh">3. 韋伯的合法權威</span>
+        <span class="lang-en">3. Weber's Legitimate Authority</span>
+      </h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">馬克斯．韋伯 (Max Weber, 1864-1920)</span>
+          <span class="lang-en">Max Weber (1864-1920)</span>
+        </div>
+        <p>
+          <span class="lang-zh">韋伯區分了三種<strong>合法權威</strong>（legitimate authority）類型：<strong>傳統型權威</strong>（如世襲君主）、<strong>魅力型權威</strong>（如革命領袖）、以及<strong>法理型權威</strong>（如民主選舉的官員）。他認為權力是「在社會關係中，一個行為者能不顧抵抗而貫徹自己意志的可能性」。韋伯的分析提醒我們關注權力的<strong>正當性</strong>（legitimacy）問題。</span>
+          <span class="lang-en">Weber distinguished three types of <strong>legitimate authority</strong>: <strong>traditional authority</strong> (e.g., hereditary monarchs), <strong>charismatic authority</strong> (e.g., revolutionary leaders), and <strong>legal-rational authority</strong> (e.g., democratically elected officials). He defined power as "the probability that one actor within a social relationship will carry out his own will despite resistance." Weber's analysis draws our attention to the question of <strong>legitimacy</strong>.</span>
+        </p>
+      </div>
+
+      <h3>
+        <span class="lang-zh">4. 盧克斯的權力三維度</span>
+        <span class="lang-en">4. Lukes's Three Dimensions of Power</span>
+      </h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">史蒂芬．盧克斯 (Steven Lukes, 1941-)</span>
+          <span class="lang-en">Steven Lukes (1941-)</span>
+        </div>
+        <p>
+          <span class="lang-zh">盧克斯提出了著名的<strong>權力三維度</strong>理論，大幅拓展了我們對權力的理解：</span>
+          <span class="lang-en">Lukes proposed the famous <strong>three dimensions of power</strong>, significantly expanding our understanding:</span>
+        </p>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="lukes-dim1">
+            <span class="lang-zh">第一維度</span>
+            <span class="lang-en">1st Dimension</span>
+          </button>
+          <button class="tab-btn" data-tab="lukes-dim2">
+            <span class="lang-zh">第二維度</span>
+            <span class="lang-en">2nd Dimension</span>
+          </button>
+          <button class="tab-btn" data-tab="lukes-dim3">
+            <span class="lang-zh">第三維度</span>
+            <span class="lang-en">3rd Dimension</span>
+          </button>
+        </div>
+        <div class="tab-panel active" id="lukes-dim1">
+          <p>
+            <span class="lang-zh"><strong>決策權力</strong>（decision-making power）：最直觀的權力形式。A能讓B做B原本不想做的事。例如：政府通過法律強制人民遵守。這是可觀察的、公開的權力行使。</span>
+            <span class="lang-en"><strong>Decision-making power</strong>: The most intuitive form of power. A can make B do what B would not otherwise do. For example, government passes laws that citizens must obey. This is observable, overt exercise of power.</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="lukes-dim2">
+          <p>
+            <span class="lang-zh"><strong>非決策權力</strong>（non-decision-making power）：透過「議程設定」來排除某些議題進入決策過程。權力不僅在於「做了什麼決定」，更在於「哪些議題被排除在討論之外」。例如：科技公司決定哪些內容被推薦、哪些被壓制。</span>
+            <span class="lang-en"><strong>Non-decision-making power</strong>: Power exercised through "agenda setting" by excluding certain issues from the decision-making process. Power lies not only in "what decisions are made" but in "which issues are excluded from discussion." For example, tech companies decide what content is promoted and what is suppressed.</span>
+          </p>
+        </div>
+        <div class="tab-panel" id="lukes-dim3">
+          <p>
+            <span class="lang-zh"><strong>塑造慾望的權力</strong>（shaping desires）：最深層也最隱蔽的權力形式。權力能夠塑造人們的偏好、信念和慾望，使人們「自願」接受不利於自己的安排。人們甚至不知道自己的利益被侵害。這與傅柯的分析和AI推薦系統高度相關。</span>
+            <span class="lang-en"><strong>Power to shape desires</strong>: The deepest and most covert form of power. Power can shape people's preferences, beliefs, and desires, making them "voluntarily" accept arrangements against their interests. People may not even realize their interests are being harmed. This is highly relevant to Foucault's analysis and AI recommendation systems.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="warning-box">
+        <div class="warning-title">
+          <span class="lang-zh">為何盧克斯的第三維度對AI特別重要？</span>
+          <span class="lang-en">Why Is Lukes's Third Dimension Especially Relevant to AI?</span>
+        </div>
+        <p>
+          <span class="lang-zh">演算法推薦系統正是一種「塑造慾望」的權力機制。當Netflix決定你「想看什麼」、當Spotify塑造你的音樂品味、當社群媒體決定你關心什麼議題——你的偏好本身正在被權力塑造。你以為自己在「自由選擇」，但你的慾望已經被預先設定。</span>
+          <span class="lang-en">Algorithmic recommendation systems are precisely a mechanism of "desire-shaping" power. When Netflix decides what you "want to watch," when Spotify shapes your musical taste, when social media determines what issues you care about -- your preferences themselves are being shaped by power. You think you are "freely choosing," but your desires have been pre-configured.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 3: Foucault's Power Theory -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">二、傅柯的權力理論（本章核心）</span>
+        <span class="lang-en">II. Foucault's Power Theory (Central to This Chapter)</span>
+      </h2>
+      <p>
+        <span class="lang-zh">米歇爾．傅柯（Michel Foucault, 1926-1984）是本章最重要的理論家。Coeckelbergh大量運用傅柯的概念來分析AI時代的權力問題。傅柯徹底改變了我們理解權力的方式——權力不是某人「擁有」的東西，而是貫穿整個社會的關係網絡。</span>
+        <span class="lang-en">Michel Foucault (1926-1984) is the most important theorist in this chapter. Coeckelbergh draws extensively on Foucault's concepts to analyze power in the AI age. Foucault radically changed how we understand power -- power is not something someone "possesses," but a network of relations that permeates all of society.</span>
+      </p>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">米歇爾．傅柯 (Michel Foucault, 1926-1984)</span>
+          <span class="lang-en">Michel Foucault (1926-1984)</span>
+        </div>
+        <p>
+          <span class="lang-zh">法國哲學家，其權力理論深刻影響了當代政治哲學、社會學與文化研究。代表作包括《規訓與懲罰》（Discipline and Punish, 1975）、《性史》（The History of Sexuality, 1976-1984）等。他提出了規訓權力、全景監獄、生命權力、治理術、權力/知識等重要概念，為理解現代社會中權力的隱微運作提供了關鍵分析工具。</span>
+          <span class="lang-en">French philosopher whose power theory profoundly influenced contemporary political philosophy, sociology, and cultural studies. Key works include <em>Discipline and Punish</em> (1975) and <em>The History of Sexuality</em> (1976-1984). He developed concepts such as disciplinary power, the panopticon, biopower, governmentality, and power/knowledge, providing critical analytical tools for understanding the subtle operations of power in modern society.</span>
+        </p>
+      </div>
+
+      <!-- Disciplinary Power -->
+      <h3>
+        <span class="lang-zh">1. 規訓權力 (Disciplinary Power)</span>
+        <span class="lang-en">1. Disciplinary Power</span>
+      </h3>
+      <p>
+        <span class="lang-zh">傅柯指出，從18世紀開始，權力的運作方式發生了根本轉變。傳統的「主權權力」（sovereign power）是壯觀的、暴力的——公開處決、肉體刑罰。但現代權力以一種更精細、更有效的方式運作：它不是懲罰身體，而是<strong>規訓靈魂</strong>。</span>
+        <span class="lang-en">Foucault observed that from the 18th century onward, the mode of power's operation underwent a fundamental transformation. Traditional "sovereign power" was spectacular and violent -- public executions, corporal punishment. But modern power operates in a more subtle, more effective way: it does not punish the body but <strong>disciplines the soul</strong>.</span>
+      </p>
+
+      <div class="concept-box">
+        <div class="concept-title">
+          <span class="lang-zh">規訓權力的特徵</span>
+          <span class="lang-en">Characteristics of Disciplinary Power</span>
+        </div>
+        <p>
+          <span class="lang-zh">規訓權力通過<strong>機構</strong>（監獄、學校、醫院、軍隊、工廠）運作，利用<strong>監視</strong>（surveillance）、<strong>規範化</strong>（normalization）和<strong>考試</strong>（examination）三種技術，將個體塑造為「馴服的身體」（docile bodies）。它不需要暴力，而是通過持續的觀察和矯正來使人「自動」遵守規範。</span>
+          <span class="lang-en">Disciplinary power operates through <strong>institutions</strong> (prisons, schools, hospitals, armies, factories), using three techniques: <strong>surveillance</strong>, <strong>normalization</strong>, and <strong>examination</strong> to shape individuals into "docile bodies." It requires no violence but makes people "automatically" comply with norms through continuous observation and correction.</span>
+        </p>
+      </div>
+
+      <!-- Panopticon -->
+      <h3>
+        <span class="lang-zh">2. 全景監獄 (The Panopticon)</span>
+        <span class="lang-en">2. The Panopticon</span>
+      </h3>
+      <p>
+        <span class="lang-zh">傅柯從英國哲學家邊沁（Jeremy Bentham, 1748-1832）的<strong>全景監獄</strong>（Panopticon）設計中，找到了規訓權力的理想模型。這是一種環形監獄建築，中央有一座瞭望塔，囚犯的牢房沿圓周排列。守衛可以隨時觀察任何一個囚犯，但囚犯無法看到守衛是否真的在注視自己。</span>
+        <span class="lang-en">Foucault found the ideal model of disciplinary power in the <strong>Panopticon</strong> design by English philosopher Jeremy Bentham (1748-1832). This is a circular prison with a central watchtower, with inmates' cells arranged around the circumference. Guards can observe any inmate at any time, but inmates cannot see whether the guard is actually watching them.</span>
+      </p>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">傑瑞米．邊沁 (Jeremy Bentham, 1748-1832)</span>
+          <span class="lang-en">Jeremy Bentham (1748-1832)</span>
+        </div>
+        <p>
+          <span class="lang-zh">英國功利主義哲學家，1791年提出全景監獄設計方案。原意是以最少的監視人員達成最大的監控效果，降低監獄管理成本。傅柯將這一建築設計提升為現代權力運作的核心隱喻——「被觀看的意識」本身就是權力的載體。</span>
+          <span class="lang-en">English utilitarian philosopher who proposed the Panopticon design in 1791. The original intention was to achieve maximum surveillance with minimal guards, reducing prison management costs. Foucault elevated this architectural design into a core metaphor for modern power -- the very "consciousness of being watched" becomes a vehicle of power.</span>
+        </p>
+      </div>
+
+      <!-- SVG 1: Panopticon Structure -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg" style="max-width:550px;">
+          <!-- Background -->
+          <defs>
+            <radialGradient id="lightGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" style="stop-color:#fbd38d;stop-opacity:0.3"/>
+              <stop offset="100%" style="stop-color:#fbd38d;stop-opacity:0"/>
+            </radialGradient>
+            <marker id="arrowTip" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <polygon points="0 0, 8 3, 0 6" fill="#ed8936"/>
+            </marker>
+          </defs>
+
+          <!-- Surveillance light rays from center -->
+          <circle cx="300" cy="240" r="190" fill="url(#lightGrad)"/>
+
+          <!-- Outer ring of cells -->
+          <circle cx="300" cy="240" r="200" fill="none" stroke="#2b6cb0" stroke-width="2.5" stroke-dasharray="8,4"/>
+          <circle cx="300" cy="240" r="180" fill="none" stroke="#a0aec0" stroke-width="1" stroke-dasharray="4,4"/>
+
+          <!-- Individual cells around the ring -->
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：囚犯始終可被觀察，但無法確知是否正被注視。這種不確定性迫使囚犯自我規訓。', 'Inmate cell: Inmates can always be observed but cannot know if they are actually being watched. This uncertainty forces self-disciplining.')" onmouseout="hideTooltip()">
+            <rect x="265" y="30" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="300" y="49" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：每間牢房都有面向中央塔的窗戶，使囚犯暴露在監視之下。', 'Inmate cell: Each cell has a window facing the central tower, exposing the inmate to surveillance.')" onmouseout="hideTooltip()">
+            <rect x="390" y="60" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="425" y="79" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：側光照射使囚犯的輪廓清晰可見，形成「可見性陷阱」。', 'Inmate cell: Backlighting makes the inmate clearly visible, creating a &quot;trap of visibility.&quot;')" onmouseout="hideTooltip()">
+            <rect x="470" y="140" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="505" y="159" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：權力的自動運作——即使沒有守衛，囚犯也表現得好像正被觀察。', 'Inmate cell: Automatic operation of power — even without a guard, inmates behave as if being watched.')" onmouseout="hideTooltip()">
+            <rect x="490" y="225" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="525" y="244" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：全景監獄的效率在於少數人即可監控多數人。', 'Inmate cell: The panopticon&#39;s efficiency lies in the few being able to monitor the many.')" onmouseout="hideTooltip()">
+            <rect x="470" y="315" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="505" y="334" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：規訓的目標不是懲罰，而是「矯正」和「規範化」。', 'Inmate cell: The goal of discipline is not punishment but &quot;correction&quot; and &quot;normalization.&quot;')" onmouseout="hideTooltip()">
+            <rect x="390" y="395" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="425" y="414" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：每個囚犯都是獨立的、可見的個體——「個體化」是規訓權力的關鍵。', 'Inmate cell: Each inmate is an isolated, visible individual — &quot;individualization&quot; is key to disciplinary power.')" onmouseout="hideTooltip()">
+            <rect x="265" y="430" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="300" y="449" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：全景監獄不只是監獄——學校、醫院、工廠都採用類似原理。', 'Inmate cell: The panopticon is not just a prison — schools, hospitals, and factories all use similar principles.')" onmouseout="hideTooltip()">
+            <rect x="140" y="395" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="175" y="414" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：可見性本身就是權力的工具——「看」與「被看」的不對稱。', 'Inmate cell: Visibility itself is a tool of power — the asymmetry of &quot;seeing&quot; and &quot;being seen.&quot;')" onmouseout="hideTooltip()">
+            <rect x="60" y="315" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="95" y="334" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：數位時代的我們，也正處於一個巨大的「數位全景監獄」之中。', 'Inmate cell: In the digital age, we too are inside a vast &quot;digital panopticon.&quot;')" onmouseout="hideTooltip()">
+            <rect x="40" y="225" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="75" y="244" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：傅柯認為全景監獄是現代社會的「政治解剖學」。', 'Inmate cell: Foucault saw the panopticon as the &quot;political anatomy&quot; of modern society.')" onmouseout="hideTooltip()">
+            <rect x="60" y="140" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="95" y="159" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+          <g class="clickable" onmouseover="showTooltip(event, '囚犯牢房：在數位版全景監獄中，我們是「自願」走入牢房的。', 'Inmate cell: In the digital panopticon, we &quot;voluntarily&quot; walk into our cells.')" onmouseout="hideTooltip()">
+            <rect x="140" y="60" width="70" height="28" rx="4" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+            <text x="175" y="79" text-anchor="middle" font-size="11" fill="#1a365d" font-weight="600">Cell</text>
+          </g>
+
+          <!-- Central watchtower -->
+          <g class="clickable" onmouseover="showTooltip(event, '中央瞭望塔：守衛可看到所有囚犯，但囚犯看不到守衛。權力的不對稱性是全景監獄的核心機制。在數位時代，這座塔就是科技公司的數據中心。', 'Central watchtower: Guards can see all inmates, but inmates cannot see the guards. The asymmetry of power is the panopticon&#39;s core mechanism. In the digital age, this tower is the tech company&#39;s data center.')" onmouseout="hideTooltip()">
+            <circle cx="300" cy="240" r="52" fill="#1a365d" stroke="#ed8936" stroke-width="3"/>
+            <circle cx="300" cy="240" r="35" fill="#2b6cb0"/>
+            <text x="300" y="235" text-anchor="middle" font-size="12" fill="white" font-weight="700">
+              <tspan x="300" dy="0">Guard</tspan>
+              <tspan x="300" dy="15">Tower</tspan>
+            </text>
+          </g>
+
+          <!-- Surveillance arrows -->
+          <line x1="300" y1="188" x2="300" y2="68" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="345" y1="205" x2="420" y2="88" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="350" y1="230" x2="470" y2="154" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="350" y1="250" x2="490" y2="239" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="345" y1="275" x2="470" y2="329" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="335" y1="285" x2="390" y2="409" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="300" y1="292" x2="300" y2="430" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="265" y1="285" x2="210" y2="409" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="255" y1="275" x2="130" y2="329" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="250" y1="250" x2="110" y2="239" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="250" y1="230" x2="130" y2="154" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+          <line x1="255" y1="205" x2="180" y2="88" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arrowTip)"/>
+
+          <!-- Labels -->
+          <text x="300" y="505" text-anchor="middle" font-size="13" fill="#1a365d" font-weight="700">
+            <tspan class="lang-zh">全景監獄 (Panopticon)</tspan>
+            <tspan class="lang-en">The Panopticon</tspan>
+          </text>
+          <text x="300" y="490" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">囚犯內化監視的目光，自我規訓</tspan>
+            <tspan class="lang-en">Inmates internalize the gaze and self-discipline</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption">
+          <span class="lang-zh">邊沁的全景監獄設計：中央瞭望塔可監視所有囚犯，但囚犯無法確知是否被觀察。將滑鼠移至各元素可查看說明。</span>
+          <span class="lang-en">Bentham's Panopticon design: the central tower can observe all inmates, but inmates cannot know if they are being watched. Hover over elements for details.</span>
+        </p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title">
+          <span class="lang-zh">全景監獄的關鍵原理</span>
+          <span class="lang-en">Key Principles of the Panopticon</span>
+        </div>
+        <p>
+          <span class="lang-zh"><strong>可見性的不對稱</strong>：權力者看得見被監視者，但被監視者看不見權力者。<br><strong>自我規訓</strong>：因為囚犯不知道自己何時被觀察，他們必須假設自己隨時都在被觀察，因此自動規範自己的行為。<br><strong>權力的自動化</strong>：不需要實際的監視者，監視的「可能性」本身就足以產生效果。</span>
+          <span class="lang-en"><strong>Asymmetry of visibility</strong>: The powerful can see the surveilled, but the surveilled cannot see the powerful.<br><strong>Self-disciplining</strong>: Since inmates do not know when they are being observed, they must assume they are always being watched, automatically regulating their behavior.<br><strong>Automation of power</strong>: No actual observer is needed; the mere "possibility" of surveillance suffices to produce the effect.</span>
+        </p>
+      </div>
+
+      <!-- Self-Disciplining -->
+      <h3>
+        <span class="lang-zh">3. 自我規訓 (Self-Disciplining)</span>
+        <span class="lang-en">3. Self-Disciplining</span>
+      </h3>
+      <p>
+        <span class="lang-zh">傅柯的核心洞見在於：最有效的權力不是由外部施加的，而是被<strong>內化</strong>（internalized）的。當個體開始「自我監視」和「自我規範」時，外部的監視就變得不必要了。這就是<strong>自我規訓</strong>——主體自己成為自己的監視者和懲罰者。</span>
+        <span class="lang-en">Foucault's key insight is that the most effective power is not imposed from outside but <strong>internalized</strong>. When individuals begin to "self-monitor" and "self-regulate," external surveillance becomes unnecessary. This is <strong>self-disciplining</strong> -- the subject becomes their own monitor and punisher.</span>
+      </p>
+
+      <div class="example-box">
+        <div class="example-title">
+          <span class="lang-zh">日常生活中的自我規訓</span>
+          <span class="lang-en">Self-Disciplining in Daily Life</span>
+        </div>
+        <p>
+          <span class="lang-zh">想想你在社群媒體上的行為：即使沒有人明確告訴你什麼可以發、什麼不可以發，你是否會自動「審查」自己的貼文？擔心老闆、同事或潛在雇主看到某些內容？這就是數位時代的自我規訓——你已經內化了「被觀看」的意識。</span>
+          <span class="lang-en">Think about your behavior on social media: even though no one explicitly tells you what to post, do you automatically "censor" yourself? Worry about your boss, colleagues, or potential employers seeing certain content? This is self-disciplining in the digital age -- you have internalized the consciousness of "being watched."</span>
+        </p>
+      </div>
+
+      <!-- Biopower -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：生命權力 (Biopower)</span>
+          <span class="lang-en">Deep Dive: Biopower</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh"><strong>生命權力</strong>（biopower）是傅柯在《性史》第一卷中提出的概念。與針對個體身體的規訓權力不同，生命權力針對的是<strong>人口</strong>（population）整體。它通過人口統計、公共衛生政策、出生率/死亡率管理、流行病控制等手段來管理「生命本身」。</span>
+            <span class="lang-en"><strong>Biopower</strong> is a concept Foucault introduced in the first volume of <em>The History of Sexuality</em>. Unlike disciplinary power, which targets individual bodies, biopower targets the <strong>population</strong> as a whole. It manages "life itself" through demographics, public health policy, birth/death rate management, epidemic control, and similar means.</span>
+          </p>
+          <p>
+            <span class="lang-zh">傅柯區分了兩種權力機制：<br>1. <strong>人體解剖政治學</strong>（anatomo-politics of the body）：規訓個別身體——學校、軍隊、工廠中的身體控制<br>2. <strong>人口生命政治學</strong>（biopolitics of the population）：管理人口——統計、保險、公共衛生<br><br>在AI時代，大數據分析正是一種新形式的生命權力：透過海量數據對整個人口進行分析、分類、預測和管理。</span>
+            <span class="lang-en">Foucault distinguished two mechanisms of power:<br>1. <strong>Anatomo-politics of the body</strong>: Disciplining individual bodies -- body control in schools, armies, factories<br>2. <strong>Biopolitics of the population</strong>: Managing populations -- statistics, insurance, public health<br><br>In the AI era, big data analytics is a new form of biopower: analyzing, classifying, predicting, and managing entire populations through massive data.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Governmentality -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：治理術 (Governmentality)</span>
+          <span class="lang-en">Deep Dive: Governmentality</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh"><strong>治理術</strong>（governmentality）是傅柯晚期的重要概念，指的是「引導行為的行為」（the conduct of conduct）。治理不僅是國家對人民的統治，更是一種塑造人們如何思考、行動和自我管理的藝術。</span>
+            <span class="lang-en"><strong>Governmentality</strong> is an important late concept of Foucault's, referring to "the conduct of conduct." Governance is not merely the state's rule over citizens, but an art of shaping how people think, act, and manage themselves.</span>
+          </p>
+          <p>
+            <span class="lang-zh">治理術強調權力不是壓迫性的，而是<strong>生產性的</strong>（productive）。它「生產」出特定類型的主體：守法的公民、勤勉的工人、健康的消費者。在新自由主義治理術下，個體被鼓勵成為「自我企業家」——自我管理、自我優化、自我負責。</span>
+            <span class="lang-en">Governmentality emphasizes that power is not repressive but <strong>productive</strong>. It "produces" particular types of subjects: law-abiding citizens, diligent workers, healthy consumers. Under neoliberal governmentality, individuals are encouraged to become "entrepreneurs of themselves" -- self-managing, self-optimizing, self-responsible.</span>
+          </p>
+          <p>
+            <span class="lang-zh">AI推薦系統和「推力」（nudge）正是治理術在數位時代的延伸：不是強制你做什麼，而是巧妙地「引導」你的行為走向特定方向。</span>
+            <span class="lang-en">AI recommendation systems and "nudges" are extensions of governmentality in the digital age: not forcing you to do anything, but subtly "guiding" your behavior in particular directions.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Power/Knowledge -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：權力/知識 (Power/Knowledge)</span>
+          <span class="lang-en">Deep Dive: Power/Knowledge</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh">傅柯主張<strong>權力與知識不可分割</strong>（power/knowledge）。知識不是中立的、客觀的——知識的生產本身就是權力的運作。反過來，權力也需要知識來維持和擴展自己。誰定義「正常」與「異常」？誰決定什麼是「科學」、什麼是「迷信」？這些知識分類本身就是權力的行使。</span>
+            <span class="lang-en">Foucault argued that <strong>power and knowledge are inseparable</strong> (power/knowledge). Knowledge is not neutral or objective -- the production of knowledge is itself an exercise of power. Conversely, power also needs knowledge to sustain and expand itself. Who defines "normal" and "abnormal"? Who decides what counts as "science" and what as "superstition"? These knowledge classifications are themselves exercises of power.</span>
+          </p>
+          <p>
+            <span class="lang-zh">在AI時代，<strong>數據就是知識</strong>，而<strong>演算法就是權力/知識的結合</strong>。AI系統將海量數據轉化為「知識」（預測、分類、排序），而這種「知識」又反過來塑造社會現實。</span>
+            <span class="lang-en">In the AI era, <strong>data is knowledge</strong>, and <strong>algorithms are the combination of power/knowledge</strong>. AI systems transform massive data into "knowledge" (predictions, classifications, rankings), and this "knowledge" in turn shapes social reality.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Discourse -->
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">深入探討：論述 (Discourse)</span>
+          <span class="lang-en">Deep Dive: Discourse</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh"><strong>論述</strong>（discourse）是傅柯分析知識與權力關係的關鍵概念。論述不只是「語言」，而是一整套規則、實踐與制度，決定了什麼可以被說、被想、被認知。論述塑造了「可思考的範圍」——在論述之外的想法，連被思考的可能性都不存在。</span>
+            <span class="lang-en"><strong>Discourse</strong> is a key concept in Foucault's analysis of the relationship between knowledge and power. Discourse is not just "language" but an entire system of rules, practices, and institutions that determines what can be said, thought, and known. Discourse shapes the "realm of the thinkable" -- ideas outside the discourse do not even have the possibility of being thought.</span>
+          </p>
+          <p>
+            <span class="lang-zh">在數位時代，演算法決定了哪些資訊可見、哪些被隱藏，事實上正在塑造一種新的「數位論述」——它定義了我們關於世界的「知識」的邊界。</span>
+            <span class="lang-en">In the digital age, algorithms determine which information is visible and which is hidden, effectively shaping a new "digital discourse" -- defining the boundaries of our "knowledge" about the world.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 4: AI and Modern Power -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">三、AI與現代權力</span>
+        <span class="lang-en">III. AI and Modern Power</span>
+      </h2>
+      <p>
+        <span class="lang-zh">Coeckelbergh運用傅柯的分析框架，探討AI和數據技術如何構成了新的權力形式。他特別關注「監控資本主義」、「數位全景監獄」和「演算法治理」等現象。</span>
+        <span class="lang-en">Coeckelbergh applies Foucault's analytical framework to examine how AI and data technologies constitute new forms of power. He focuses particularly on "surveillance capitalism," the "digital panopticon," and "algorithmic governance."</span>
+      </p>
+
+      <!-- Surveillance Capitalism -->
+      <h3>
+        <span class="lang-zh">1. 監控資本主義 (Surveillance Capitalism)</span>
+        <span class="lang-en">1. Surveillance Capitalism</span>
+      </h3>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">肖莎娜．祖博夫 (Shoshana Zuboff, 1951-)</span>
+          <span class="lang-en">Shoshana Zuboff (1951-)</span>
+        </div>
+        <p>
+          <span class="lang-zh">哈佛商學院榮譽教授，在《監控資本主義時代》(The Age of Surveillance Capitalism, 2019) 中提出了「監控資本主義」概念。她指出，Google、Facebook等科技公司開創了一種全新的經濟模式：將人類的行為數據作為免費原料加以開採，轉化為「預測產品」，然後在「行為期貨市場」上出售給廣告商。人類經驗成為被榨取利潤的「行為剩餘」(behavioral surplus)。</span>
+          <span class="lang-en">Professor Emerita at Harvard Business School, who coined "surveillance capitalism" in <em>The Age of Surveillance Capitalism</em> (2019). She argued that tech companies like Google and Facebook pioneered a new economic model: extracting human behavioral data as free raw material, transforming it into "prediction products," and selling them on "behavioral futures markets" to advertisers. Human experience becomes "behavioral surplus" from which profits are extracted.</span>
+        </p>
+      </div>
+
+      <!-- SVG 2: Surveillance Capitalism Cycle -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="max-width:650px;">
+          <defs>
+            <marker id="cycleArrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#2b6cb0"/>
+            </marker>
+          </defs>
+
+          <!-- Title -->
+          <text x="350" y="30" text-anchor="middle" font-size="15" fill="#1a365d" font-weight="700">
+            <tspan class="lang-zh">監控資本主義循環</tspan>
+            <tspan class="lang-en">The Surveillance Capitalism Cycle</tspan>
+          </text>
+
+          <!-- Step 1: Data Extraction -->
+          <g class="clickable" onmouseover="showTooltip(event, '數據提取：科技公司透過免費服務（搜尋引擎、社群媒體、地圖、電郵）收集用戶的行為數據。這些數據遠超提供服務所需——多餘的部分就是「行為剩餘」。', 'Data Extraction: Tech companies collect behavioral data through free services (search engines, social media, maps, email). This data far exceeds what is needed — the excess is &quot;behavioral surplus.&quot;')" onmouseout="hideTooltip()">
+            <rect x="40" y="70" width="160" height="90" rx="12" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="2"/>
+            <text x="120" y="100" text-anchor="middle" font-size="13" fill="#1a365d" font-weight="700">
+              <tspan class="lang-zh">數據提取</tspan>
+              <tspan class="lang-en">Data Extraction</tspan>
+            </text>
+            <text x="120" y="120" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">行為剩餘的開採</tspan>
+              <tspan class="lang-en">Mining behavioral surplus</tspan>
+            </text>
+            <text x="120" y="145" text-anchor="middle" font-size="22">&#128270;</text>
+          </g>
+
+          <!-- Step 2: Prediction -->
+          <g class="clickable" onmouseover="showTooltip(event, '預測產品：透過機器學習和AI，行為數據被轉化為預測產品——預測你接下來會做什麼、想要什麼、購買什麼。這些預測的精準度就是利潤的來源。', 'Prediction Products: Through machine learning and AI, behavioral data is transformed into prediction products — predicting what you will do next, what you want, what you will buy. The accuracy of these predictions is the source of profit.')" onmouseout="hideTooltip()">
+            <rect x="270" y="70" width="160" height="90" rx="12" fill="#fefce8" stroke="#ed8936" stroke-width="2"/>
+            <text x="350" y="100" text-anchor="middle" font-size="13" fill="#975a16" font-weight="700">
+              <tspan class="lang-zh">預測產品</tspan>
+              <tspan class="lang-en">Prediction Products</tspan>
+            </text>
+            <text x="350" y="120" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">AI/機器學習分析</tspan>
+              <tspan class="lang-en">AI / ML analysis</tspan>
+            </text>
+            <text x="350" y="145" text-anchor="middle" font-size="22">&#129302;</text>
+          </g>
+
+          <!-- Step 3: Behavioral Futures Market -->
+          <g class="clickable" onmouseover="showTooltip(event, '行為期貨市場：預測產品在「行為期貨市場」上出售——廣告商付費購買「接觸最可能購買其產品的人」的機會。這是監控資本主義的核心商業模式。', 'Behavioral Futures Market: Prediction products are sold on &quot;behavioral futures markets&quot; — advertisers pay for the opportunity to reach people most likely to buy their products. This is surveillance capitalism&#39;s core business model.')" onmouseout="hideTooltip()">
+            <rect x="500" y="70" width="160" height="90" rx="12" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+            <text x="580" y="100" text-anchor="middle" font-size="13" fill="#276749" font-weight="700">
+              <tspan class="lang-zh">行為期貨市場</tspan>
+              <tspan class="lang-en">Behavioral Futures</tspan>
+            </text>
+            <text x="580" y="120" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">出售預測給廣告商</tspan>
+              <tspan class="lang-en">Selling predictions</tspan>
+            </text>
+            <text x="580" y="145" text-anchor="middle" font-size="22">&#128176;</text>
+          </g>
+
+          <!-- Step 4: Behavioral Modification -->
+          <g class="clickable" onmouseover="showTooltip(event, '行為修正：為了提高預測精準度，科技公司不只「預測」行為，還積極「修正」行為——通過推力、通知、介面設計等手段，引導用戶走向可預測的方向。用戶從「數據來源」變成「被操控的對象」。', 'Behavioral Modification: To improve prediction accuracy, tech companies don&#39;t just &quot;predict&quot; behavior but actively &quot;modify&quot; it — through nudges, notifications, and interface design, guiding users toward predictable outcomes. Users shift from &quot;data sources&quot; to &quot;objects of manipulation.&quot;')" onmouseout="hideTooltip()">
+            <rect x="500" y="260" width="160" height="90" rx="12" fill="#fff5f5" stroke="#fc8181" stroke-width="2"/>
+            <text x="580" y="290" text-anchor="middle" font-size="13" fill="#c53030" font-weight="700">
+              <tspan class="lang-zh">行為修正</tspan>
+              <tspan class="lang-en">Behavioral Modification</tspan>
+            </text>
+            <text x="580" y="310" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">推力、通知、介面設計</tspan>
+              <tspan class="lang-en">Nudges, notifications, UX</tspan>
+            </text>
+            <text x="580" y="335" text-anchor="middle" font-size="22">&#128064;</text>
+          </g>
+
+          <!-- Step 5: Profit -->
+          <g class="clickable" onmouseover="showTooltip(event, '利潤累積：科技公司獲取巨額利潤，但與用戶不分享。用戶是「產品」而非「客戶」——他們的注意力和數據被賣給真正的客戶（廣告商）。利潤再投入更強大的監控技術，形成正向循環。', 'Profit Accumulation: Tech companies accumulate enormous profits but do not share them with users. Users are the &quot;product,&quot; not the &quot;customer&quot; — their attention and data are sold to the real customers (advertisers). Profits are reinvested in more powerful surveillance technology, creating a positive feedback loop.')" onmouseout="hideTooltip()">
+            <rect x="270" y="260" width="160" height="90" rx="12" fill="#e9d8fd" stroke="#805ad5" stroke-width="2"/>
+            <text x="350" y="290" text-anchor="middle" font-size="13" fill="#553c9a" font-weight="700">
+              <tspan class="lang-zh">利潤累積</tspan>
+              <tspan class="lang-en">Profit Accumulation</tspan>
+            </text>
+            <text x="350" y="310" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">再投資於監控技術</tspan>
+              <tspan class="lang-en">Reinvested in surveillance</tspan>
+            </text>
+            <text x="350" y="335" text-anchor="middle" font-size="22">&#128200;</text>
+          </g>
+
+          <!-- Step 6: Users -->
+          <g class="clickable" onmouseover="showTooltip(event, '用戶/數據來源：我們「免費」使用科技公司的服務，代價是我們的行為數據。我們既是原料供應者，也是行為修正的對象。正如俗語所說：「如果你不付錢，你就是產品。」', 'Users / Data Sources: We &quot;freely&quot; use tech company services, at the cost of our behavioral data. We are both raw material suppliers and targets of behavioral modification. As the saying goes: &quot;If you&#39;re not paying, you are the product.&quot;')" onmouseout="hideTooltip()">
+            <rect x="40" y="260" width="160" height="90" rx="12" fill="#edf2f7" stroke="#a0aec0" stroke-width="2"/>
+            <text x="120" y="290" text-anchor="middle" font-size="13" fill="#4a5568" font-weight="700">
+              <tspan class="lang-zh">用戶（數據來源）</tspan>
+              <tspan class="lang-en">Users (Data Sources)</tspan>
+            </text>
+            <text x="120" y="310" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">「免費」服務的代價</tspan>
+              <tspan class="lang-en">"Free" services' cost</tspan>
+            </text>
+            <text x="120" y="335" text-anchor="middle" font-size="22">&#128100;</text>
+          </g>
+
+          <!-- Arrows connecting the cycle -->
+          <line x1="200" y1="115" x2="268" y2="115" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+          <line x1="430" y1="115" x2="498" y2="115" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+          <line x1="580" y1="162" x2="580" y2="258" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+          <line x1="500" y1="305" x2="432" y2="305" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+          <line x1="270" y1="305" x2="202" y2="305" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+          <line x1="120" y1="260" x2="120" y2="162" stroke="#2b6cb0" stroke-width="2" marker-end="url(#cycleArrow)"/>
+
+          <!-- Caption -->
+          <text x="350" y="400" text-anchor="middle" font-size="11" fill="#718096" font-style="italic">
+            <tspan class="lang-zh">Shoshana Zuboff, The Age of Surveillance Capitalism (2019)</tspan>
+            <tspan class="lang-en">Shoshana Zuboff, The Age of Surveillance Capitalism (2019)</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption">
+          <span class="lang-zh">監控資本主義的循環機制：數據提取 > 預測 > 銷售 > 行為修正 > 利潤 > 再提取。將滑鼠移至各階段查看詳細說明。</span>
+          <span class="lang-en">The cycle of surveillance capitalism: extraction > prediction > selling > behavioral modification > profit > re-extraction. Hover over each stage for details.</span>
+        </p>
+      </div>
+
+      <!-- Digital Panopticon -->
+      <h3>
+        <span class="lang-zh">2. 數位全景監獄 (Digital Panopticon)</span>
+        <span class="lang-en">2. The Digital Panopticon</span>
+      </h3>
+      <p>
+        <span class="lang-zh">Coeckelbergh指出，我們今天生活在一個<strong>數位全景監獄</strong>之中。智慧型手機、社群媒體、物聯網設備、監視攝影機、信用卡交易記錄——這些構成了一個無處不在的監視網絡。但與邊沁/傅柯的全景監獄有一個關鍵差異：<strong>我們是自願走入這座監獄的</strong>。</span>
+        <span class="lang-en">Coeckelbergh argues that we live today in a <strong>digital panopticon</strong>. Smartphones, social media, IoT devices, surveillance cameras, credit card transaction records -- these constitute a ubiquitous surveillance network. But there is a key difference from Bentham/Foucault's panopticon: <strong>we walked into this prison voluntarily</strong>.</span>
+      </p>
+
+      <div class="comparison-grid">
+        <div class="comparison-card">
+          <h4>
+            <span class="lang-zh">傳統全景監獄</span>
+            <span class="lang-en">Traditional Panopticon</span>
+          </h4>
+          <p>
+            <span class="lang-zh">- 實體空間（監獄建築）<br>- 強制監禁<br>- 囚犯知道自己被監視<br>- 單一監視者（守衛）<br>- 目的：社會控制與矯正</span>
+            <span class="lang-en">- Physical space (prison architecture)<br>- Forced confinement<br>- Inmates know they are watched<br>- Single observer (guard)<br>- Purpose: social control and correction</span>
+          </p>
+        </div>
+        <div class="comparison-card">
+          <h4>
+            <span class="lang-zh">數位全景監獄</span>
+            <span class="lang-en">Digital Panopticon</span>
+          </h4>
+          <p>
+            <span class="lang-zh">- 虛擬空間（數據網絡）<br>- 「自願」參與<br>- 用戶未必意識到被監視<br>- 多重監視者（科技公司、政府、廣告商）<br>- 目的：利潤提取與行為控制</span>
+            <span class="lang-en">- Virtual space (data networks)<br>- "Voluntary" participation<br>- Users may not realize they're watched<br>- Multiple observers (tech companies, governments, advertisers)<br>- Purpose: profit extraction and behavioral control</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Algorithmic Governance -->
+      <h3>
+        <span class="lang-zh">3. 演算法治理 (Algorithmic Governance)</span>
+        <span class="lang-en">3. Algorithmic Governance</span>
+      </h3>
+      <p>
+        <span class="lang-zh"><strong>演算法治理</strong>指的是自動化決策系統越來越多地取代人類判斷，成為一種新的治理形式。從信用評分到犯罪風險評估，從社會福利分配到邊境管制——演算法正在「統治」我們的生活。這種治理看似客觀中立，實則隱藏了特定的價值判斷和權力結構。</span>
+        <span class="lang-en"><strong>Algorithmic governance</strong> refers to automated decision-making systems increasingly replacing human judgment, becoming a new form of governance. From credit scoring to criminal risk assessment, from social welfare allocation to border control -- algorithms are "governing" our lives. This governance appears objective and neutral but conceals specific value judgments and power structures.</span>
+      </p>
+
+      <div class="example-box">
+        <div class="example-title">
+          <span class="lang-zh">演算法治理的實例</span>
+          <span class="lang-en">Examples of Algorithmic Governance</span>
+        </div>
+        <p>
+          <span class="lang-zh"><strong>預測性警務</strong>（predictive policing）：演算法分析歷史犯罪數據，預測「犯罪熱點」和「高風險個人」。但若歷史數據反映了種族歧視的執法模式，演算法就會強化這種歧視——這是權力與偏見的共謀。<br><br><strong>社會信用系統</strong>：中國的社會信用體系對公民行為進行全面評分，高分者獲得獎勵，低分者受到懲罰。這是傅柯全景監獄在數位時代的極致實現——透過數據對每個人進行持續的、全面的監控和評判。</span>
+          <span class="lang-en"><strong>Predictive policing</strong>: Algorithms analyze historical crime data to predict "crime hotspots" and "high-risk individuals." But if historical data reflects racially discriminatory policing patterns, the algorithm reinforces this discrimination -- a collusion of power and bias.<br><br><strong>Social credit systems</strong>: China's social credit system comprehensively scores citizens' behavior, rewarding high scores and punishing low ones. This is the ultimate digital realization of Foucault's panopticon -- continuous, comprehensive surveillance and judgment of every individual through data.</span>
+        </p>
+      </div>
+
+      <!-- Platform Power -->
+      <h3>
+        <span class="lang-zh">4. 平台權力與數據權力</span>
+        <span class="lang-en">4. Platform Power and Data Power</span>
+      </h3>
+      <p>
+        <span class="lang-zh"><strong>平台權力</strong>（platform power）指的是大型科技平台（如Google、Meta、Amazon、Apple）作為數位基礎設施的控制者，擁有了類似「準主權實體」（quasi-sovereign entities）的權力。它們能夠決定誰可以發言、什麼內容可見、如何分配注意力——這些決策影響了數十億人的日常生活。</span>
+        <span class="lang-en"><strong>Platform power</strong> refers to large tech platforms (Google, Meta, Amazon, Apple) as controllers of digital infrastructure, wielding power akin to "quasi-sovereign entities." They can decide who can speak, what content is visible, how attention is distributed -- decisions affecting the daily lives of billions.</span>
+      </p>
+      <p>
+        <span class="lang-zh"><strong>數據權力</strong>（data power）是一個更廣泛的概念：<strong>誰控制了數據，誰就控制了社會</strong>。在馬克思的框架中，如果「生產資料」是權力的基礎，那麼在數位時代，「數據」就是新的生產資料。科技公司對數據的壟斷，正如同過去資本家對工廠和土地的壟斷。</span>
+        <span class="lang-en"><strong>Data power</strong> is a broader concept: <strong>whoever controls data controls society</strong>. In Marx's framework, if the "means of production" is the foundation of power, then in the digital age, "data" is the new means of production. Tech companies' monopoly over data parallels capitalists' past monopoly over factories and land.</span>
+      </p>
+
+      <!-- Nudging -->
+      <h3>
+        <span class="lang-zh">5. 推力作為軟性權力</span>
+        <span class="lang-en">5. Nudging as Soft Power</span>
+      </h3>
+      <p>
+        <span class="lang-zh"><strong>推力</strong>（nudging）是透過「選擇架構」（choice architecture）來引導人們的行為，而不直接限制選擇。例如，將健康食品放在自助餐的顯眼位置，或者將器官捐贈設為「預設同意」。在數位環境中，推力無處不在：app的預設設定、介面的佈局、通知的時機——這些都是精心設計來影響你行為的。</span>
+        <span class="lang-en"><strong>Nudging</strong> guides people's behavior through "choice architecture" without directly restricting choices. For example, placing healthy food in prominent positions at a buffet, or setting organ donation to "opt-out." In digital environments, nudges are everywhere: app default settings, interface layouts, notification timing -- all carefully designed to influence your behavior.</span>
+      </p>
+
+      <div class="warning-box">
+        <div class="warning-title">
+          <span class="lang-zh">推力的權力問題</span>
+          <span class="lang-en">The Power Problem of Nudging</span>
+        </div>
+        <p>
+          <span class="lang-zh">推力看似溫和、「為你好」，但它是一種隱蔽的權力行使。<strong>誰決定「好」的方向？</strong>當科技公司設計推力時，它們是在為用戶著想，還是在為自己的利潤最大化設計？「暗黑模式」（dark patterns）就是推力的濫用——利用人類心理弱點，誘導用戶做出對自己不利但對公司有利的選擇。</span>
+          <span class="lang-en">Nudging seems gentle, even benevolent, but it is a covert exercise of power. <strong>Who decides what the "good" direction is?</strong> When tech companies design nudges, are they acting in users' interests or maximizing their own profits? "Dark patterns" are the abuse of nudging -- exploiting human psychological weaknesses to induce choices that harm users but benefit the company.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 5: Evolution of Power (SVG 3) -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">四、權力形式的演變</span>
+        <span class="lang-en">IV. The Evolution of Power</span>
+      </h2>
+      <p>
+        <span class="lang-zh">從霍布斯到傅柯到祖博夫，我們可以看到權力形式經歷了深刻的轉變。下圖展示了從主權權力到數據權力的演變軌跡。</span>
+        <span class="lang-en">From Hobbes to Foucault to Zuboff, we can observe a profound transformation in the forms of power. The following diagram shows the evolution from sovereign power to data power.</span>
+      </p>
+
+      <!-- SVG 3: Evolution of Power -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 750 440" xmlns="http://www.w3.org/2000/svg" style="max-width:700px;">
+          <defs>
+            <marker id="evoArrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#ed8936"/>
+            </marker>
+            <linearGradient id="evoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#1a365d;stop-opacity:0.15"/>
+              <stop offset="100%" style="stop-color:#ed8936;stop-opacity:0.15"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Background bar -->
+          <rect x="30" y="170" width="690" height="80" rx="12" fill="url(#evoGrad)"/>
+
+          <!-- Arrow line -->
+          <line x1="50" y1="210" x2="700" y2="210" stroke="#a0aec0" stroke-width="2"/>
+
+          <!-- Labels along the arrow -->
+          <text x="375" y="420" text-anchor="middle" font-size="11" fill="#718096">
+            <tspan class="lang-zh">權力從「可見的暴力」逐步轉化為「不可見的數據控制」</tspan>
+            <tspan class="lang-en">Power evolves from "visible violence" to "invisible data control"</tspan>
+          </text>
+
+          <!-- Stage 1: Sovereign Power -->
+          <g class="clickable" onmouseover="showTooltip(event, '主權權力（16-17世紀）：霍布斯式的集中、由上而下的強制權力。國王或君主擁有生殺大權，透過公開的暴力和懲罰來維持秩序。權力是壯觀的、可見的。', 'Sovereign Power (16th-17th c.): Hobbesian centralized, top-down coercive power. Kings or monarchs hold the power of life and death, maintaining order through public violence and punishment. Power is spectacular and visible.')" onmouseout="hideTooltip()">
+            <rect x="40" y="60" width="140" height="100" rx="10" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="2"/>
+            <text x="110" y="85" text-anchor="middle" font-size="12" fill="#1a365d" font-weight="700">
+              <tspan class="lang-zh">主權權力</tspan>
+              <tspan class="lang-en">Sovereign Power</tspan>
+            </text>
+            <text x="110" y="105" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">霍布斯</tspan>
+              <tspan class="lang-en">Hobbes</tspan>
+            </text>
+            <text x="110" y="125" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">由上而下</tspan>
+              <tspan class="lang-en">Top-down</tspan>
+            </text>
+            <text x="110" y="145" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">可見暴力</tspan>
+              <tspan class="lang-en">Visible violence</tspan>
+            </text>
+            <circle cx="110" cy="210" r="8" fill="#2b6cb0"/>
+          </g>
+
+          <!-- Arrow 1-2 -->
+          <line x1="185" y1="210" x2="225" y2="210" stroke="#ed8936" stroke-width="2.5" marker-end="url(#evoArrow)"/>
+
+          <!-- Stage 2: Disciplinary Power -->
+          <g class="clickable" onmouseover="showTooltip(event, '規訓權力（18-19世紀）：傅柯描述的規訓社會。透過機構（監獄、學校、醫院）對個體身體進行持續的監視、規範化和考試。全景監獄是其理想模型。權力變得隱微、持續、滲透性。', 'Disciplinary Power (18th-19th c.): Foucault&#39;s disciplinary society. Continuous surveillance, normalization, and examination of individual bodies through institutions (prisons, schools, hospitals). The panopticon is its ideal model. Power becomes subtle, continuous, pervasive.')" onmouseout="hideTooltip()">
+            <rect x="230" y="60" width="140" height="100" rx="10" fill="#fefce8" stroke="#ed8936" stroke-width="2"/>
+            <text x="300" y="85" text-anchor="middle" font-size="12" fill="#975a16" font-weight="700">
+              <tspan class="lang-zh">規訓權力</tspan>
+              <tspan class="lang-en">Disciplinary Power</tspan>
+            </text>
+            <text x="300" y="105" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">傅柯</tspan>
+              <tspan class="lang-en">Foucault</tspan>
+            </text>
+            <text x="300" y="125" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">機構監視</tspan>
+              <tspan class="lang-en">Institutional surveillance</tspan>
+            </text>
+            <text x="300" y="145" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">規範化個體</tspan>
+              <tspan class="lang-en">Normalizing individuals</tspan>
+            </text>
+            <circle cx="300" cy="210" r="8" fill="#ed8936"/>
+          </g>
+
+          <!-- Arrow 2-3 -->
+          <line x1="375" y1="210" x2="415" y2="210" stroke="#ed8936" stroke-width="2.5" marker-end="url(#evoArrow)"/>
+
+          <!-- Stage 3: Biopower -->
+          <g class="clickable" onmouseover="showTooltip(event, '生命權力（19-20世紀）：傅柯的另一個重要概念。權力不再只針對個體，而是針對整個人口。透過統計學、公共衛生、人口政策來管理「生命本身」。國家成為人口的管理者。', 'Biopower (19th-20th c.): Another important Foucauldian concept. Power no longer targets just individuals but entire populations. Managing &quot;life itself&quot; through statistics, public health, and population policies. The state becomes the manager of populations.')" onmouseout="hideTooltip()">
+            <rect x="420" y="60" width="140" height="100" rx="10" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+            <text x="490" y="85" text-anchor="middle" font-size="12" fill="#276749" font-weight="700">
+              <tspan class="lang-zh">生命權力</tspan>
+              <tspan class="lang-en">Biopower</tspan>
+            </text>
+            <text x="490" y="105" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">傅柯</tspan>
+              <tspan class="lang-en">Foucault</tspan>
+            </text>
+            <text x="490" y="125" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">人口管理</tspan>
+              <tspan class="lang-en">Population management</tspan>
+            </text>
+            <text x="490" y="145" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">統計與公衛</tspan>
+              <tspan class="lang-en">Statistics &amp; public health</tspan>
+            </text>
+            <circle cx="490" cy="210" r="8" fill="#48bb78"/>
+          </g>
+
+          <!-- Arrow 3-4 -->
+          <line x1="565" y1="210" x2="605" y2="210" stroke="#ed8936" stroke-width="2.5" marker-end="url(#evoArrow)"/>
+
+          <!-- Stage 4: Data Power -->
+          <g class="clickable" onmouseover="showTooltip(event, '數據權力（21世紀）：AI和大數據時代的權力形式。透過持續的數據收集、演算法分析和行為預測來監控和塑造個體與人口。監控資本主義將數據商品化，權力變得無形卻無所不在。', 'Data Power (21st c.): The form of power in the AI and big data era. Monitoring and shaping individuals and populations through continuous data collection, algorithmic analysis, and behavioral prediction. Surveillance capitalism commodifies data; power becomes invisible yet omnipresent.')" onmouseout="hideTooltip()">
+            <rect x="610" y="60" width="120" height="100" rx="10" fill="#e9d8fd" stroke="#805ad5" stroke-width="2"/>
+            <text x="670" y="85" text-anchor="middle" font-size="12" fill="#553c9a" font-weight="700">
+              <tspan class="lang-zh">數據權力</tspan>
+              <tspan class="lang-en">Data Power</tspan>
+            </text>
+            <text x="670" y="105" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">祖博夫等</tspan>
+              <tspan class="lang-en">Zuboff et al.</tspan>
+            </text>
+            <text x="670" y="125" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">演算法監控</tspan>
+              <tspan class="lang-en">Algorithmic surveillance</tspan>
+            </text>
+            <text x="670" y="145" text-anchor="middle" font-size="10" fill="#718096">
+              <tspan class="lang-zh">行為預測與修正</tspan>
+              <tspan class="lang-en">Prediction &amp; modification</tspan>
+            </text>
+            <circle cx="670" cy="210" r="8" fill="#805ad5"/>
+          </g>
+
+          <!-- Bottom description boxes -->
+          <g>
+            <rect x="40" y="270" width="140" height="55" rx="6" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="110" y="292" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">「聽我的，否則死」</tspan>
+              <tspan class="lang-en">"Obey or die"</tspan>
+            </text>
+            <text x="110" y="310" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">公開處決、刑罰</tspan>
+              <tspan class="lang-en">Public execution, punishment</tspan>
+            </text>
+          </g>
+          <g>
+            <rect x="230" y="270" width="140" height="55" rx="6" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="300" y="292" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">「我在看著你」</tspan>
+              <tspan class="lang-en">"I am watching you"</tspan>
+            </text>
+            <text x="300" y="310" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">全景監獄、考試</tspan>
+              <tspan class="lang-en">Panopticon, examination</tspan>
+            </text>
+          </g>
+          <g>
+            <rect x="420" y="270" width="140" height="55" rx="6" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="490" y="292" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">「為了你的健康」</tspan>
+              <tspan class="lang-en">"For your health"</tspan>
+            </text>
+            <text x="490" y="310" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">人口統計、公衛</tspan>
+              <tspan class="lang-en">Demographics, public health</tspan>
+            </text>
+          </g>
+          <g>
+            <rect x="600" y="270" width="140" height="55" rx="6" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="670" y="292" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">「你可能也喜歡...」</tspan>
+              <tspan class="lang-en">"You may also like..."</tspan>
+            </text>
+            <text x="670" y="310" text-anchor="middle" font-size="9" fill="#718096">
+              <tspan class="lang-zh">推薦演算法、推力</tspan>
+              <tspan class="lang-en">Recommendation, nudging</tspan>
+            </text>
+          </g>
+
+          <!-- Visibility spectrum -->
+          <text x="80" y="375" text-anchor="middle" font-size="10" fill="#1a365d" font-weight="600">
+            <tspan class="lang-zh">高度可見</tspan>
+            <tspan class="lang-en">Highly Visible</tspan>
+          </text>
+          <text x="670" y="375" text-anchor="middle" font-size="10" fill="#805ad5" font-weight="600">
+            <tspan class="lang-zh">幾乎不可見</tspan>
+            <tspan class="lang-en">Nearly Invisible</tspan>
+          </text>
+          <line x1="140" y1="370" x2="610" y2="370" stroke="#a0aec0" stroke-width="1" stroke-dasharray="4,3"/>
+          <text x="375" y="395" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">權力可見度 (Power Visibility)</tspan>
+            <tspan class="lang-en">Power Visibility Spectrum</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption">
+          <span class="lang-zh">權力形式的歷史演變：從可見的主權暴力到不可見的數據控制。將滑鼠移至各階段查看詳細說明。</span>
+          <span class="lang-en">Historical evolution of power: from visible sovereign violence to invisible data control. Hover over each stage for details.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 6: Self-Disciplining by Data -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">五、經由數據的自我規訓</span>
+        <span class="lang-en">V. Self-Disciplining by Data</span>
+      </h2>
+      <p>
+        <span class="lang-zh">Coeckelbergh特別關注AI時代中<strong>自我規訓</strong>的新面貌。在傅柯的分析中，自我規訓是全景監獄效應的結果——人們因為害怕被監視而規範自己。但在數位時代，情況更為複雜：人們不僅因為恐懼而自我監控，更因為<strong>追求效率、健康或社會認同</strong>而主動擁抱監控技術。</span>
+        <span class="lang-en">Coeckelbergh pays special attention to the new face of <strong>self-disciplining</strong> in the AI age. In Foucault's analysis, self-disciplining results from the panopticon effect -- people regulate themselves out of fear of being watched. But in the digital age, the situation is more complex: people self-monitor not only out of fear, but because they actively embrace surveillance technology in the <strong>pursuit of efficiency, health, or social recognition</strong>.</span>
+      </p>
+
+      <h3>
+        <span class="lang-zh">1. 量化自我 (The Quantified Self)</span>
+        <span class="lang-en">1. The Quantified Self</span>
+      </h3>
+      <p>
+        <span class="lang-zh">「量化自我」運動鼓勵人們使用各種設備和應用來追蹤自己的身體數據：步數、心率、睡眠品質、卡路里攝取、運動距離等。這些工具被視為「自我優化」的手段，但從傅柯的角度來看，它們同時也是<strong>自我規訓的工具</strong>。</span>
+        <span class="lang-en">The "quantified self" movement encourages people to use devices and apps to track their bodily data: steps, heart rate, sleep quality, calorie intake, exercise distance, etc. These tools are seen as means of "self-optimization," but from a Foucauldian perspective, they are also <strong>tools of self-disciplining</strong>.</span>
+      </p>
+
+      <div class="example-box">
+        <div class="example-title">
+          <span class="lang-zh">量化自我的日常實例</span>
+          <span class="lang-en">Everyday Examples of the Quantified Self</span>
+        </div>
+        <p>
+          <span class="lang-zh"><strong>智慧手環/手錶</strong>：「今天還差2000步！」——你的身體活動被數據化、被評判。未達標會產生焦慮感。<br><br><strong>健康App</strong>：記錄每一餐的卡路里、營養成分，身體成為需要被「管理」的對象。<br><br><strong>睡眠追蹤器</strong>：「你昨晚的深度睡眠只有1.5小時」——連睡眠都成為需要被「優化」的績效指標。<br><br><strong>冥想App</strong>：記錄你的冥想「連續天數」——就連放鬆都被遊戲化和績效化。</span>
+          <span class="lang-en"><strong>Smart bands/watches</strong>: "You're 2,000 steps short today!" -- your physical activity is datafied and judged. Falling short produces anxiety.<br><br><strong>Health apps</strong>: Recording calories and nutrients for every meal; the body becomes an object to be "managed."<br><br><strong>Sleep trackers</strong>: "Your deep sleep was only 1.5 hours last night" -- even sleep becomes a performance metric to be "optimized."<br><br><strong>Meditation apps</strong>: Tracking your meditation "streak" -- even relaxation is gamified and performance-measured.</span>
+        </p>
+      </div>
+
+      <h3>
+        <span class="lang-zh">2. 數位勞動 (Digital Labor)</span>
+        <span class="lang-en">2. Digital Labor</span>
+      </h3>
+      <p>
+        <span class="lang-zh">每次你在Google搜尋、在Instagram按讚、在YouTube觀看影片、對Siri說話——你都在進行<strong>數位勞動</strong>（digital labor）。你的每一次點擊、每一個搜尋查詢、每一次停留都在產生數據，這些數據被用來訓練AI系統、優化廣告投放、改進產品。你是監控資本主義的「免費勞工」。</span>
+        <span class="lang-en">Every time you search on Google, like on Instagram, watch on YouTube, or speak to Siri -- you are performing <strong>digital labor</strong>. Every click, every search query, every moment of viewing produces data used to train AI systems, optimize ad delivery, and improve products. You are surveillance capitalism's "free labor."</span>
+      </p>
+
+      <div class="concept-box">
+        <div class="concept-title">
+          <span class="lang-zh">馬克思的剝削概念在數位時代的重新詮釋</span>
+          <span class="lang-en">Marx's Concept of Exploitation Reinterpreted for the Digital Age</span>
+        </div>
+        <p>
+          <span class="lang-zh">如果以馬克思的框架來分析：用戶產生的數據是「勞動產品」，但用戶得到的回報（免費服務）遠低於數據的實際價值。差額就是「數據剩餘價值」——被科技公司無償佔有。數據成為新的「生產資料」，而科技公司成為新的「資產階級」。</span>
+          <span class="lang-en">Analyzed through Marx's framework: data produced by users is a "product of labor," but the return users receive (free services) is far less than the data's actual value. The difference is "data surplus value" -- appropriated by tech companies for free. Data becomes the new "means of production," and tech companies become the new "bourgeoisie."</span>
+        </p>
+      </div>
+
+      <h3>
+        <span class="lang-zh">3. 監控的內化與自由的悖論</span>
+        <span class="lang-en">3. The Internalization of Surveillance and the Paradox of Freedom</span>
+      </h3>
+      <p>
+        <span class="lang-zh">數位時代自我規訓最弔詭的面向在於：人們是<strong>以自由之名接受監控</strong>。我們「自由地」選擇使用智慧手機、社群媒體、健身追蹤器——沒有人強迫我們。但正是這種「自由選擇」使得監控更加有效：你不會反抗一個你自己選擇的枷鎖。</span>
+        <span class="lang-en">The most paradoxical aspect of digital self-disciplining is that people <strong>accept surveillance in the name of freedom</strong>. We "freely" choose to use smartphones, social media, fitness trackers -- no one forces us. But it is precisely this "free choice" that makes surveillance more effective: you won't rebel against shackles you chose yourself.</span>
+      </p>
+
+      <div class="thinker-box">
+        <div class="thinker-name">
+          <span class="lang-zh">韓炳哲 (Byung-Chul Han, 1959-)</span>
+          <span class="lang-en">Byung-Chul Han (1959-)</span>
+        </div>
+        <p>
+          <span class="lang-zh">韓裔德國哲學家韓炳哲在其著作《精神政治學》(Psychopolitics, 2014) 中提出了「自我剝削」（self-exploitation）的概念。他認為，新自由主義社會的主體不再是傅柯所描述的「馴服的身體」，而是「績效主體」（achievement subject）——不是被他人強迫勞動，而是<strong>自我驅動地過度勞動</strong>。數位技術強化了這種自我剝削：永遠在線、不斷優化、持續追求更高的績效。這不再是壓迫——這是一種更精緻的統治形式。</span>
+          <span class="lang-en">Korean-German philosopher Byung-Chul Han proposed the concept of "self-exploitation" in <em>Psychopolitics</em> (2014). He argues that the neoliberal subject is no longer Foucault's "docile body" but an "achievement subject" -- not forced to labor by others but <strong>self-driven to overwork</strong>. Digital technology intensifies this self-exploitation: always online, constantly optimizing, ceaselessly pursuing higher performance. This is no longer oppression -- it is a more sophisticated form of domination.</span>
+        </p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">
+          <span class="lang-zh">智慧音箱與居家監控</span>
+          <span class="lang-en">Smart Speakers and Home Surveillance</span>
+        </div>
+        <p>
+          <span class="lang-zh">Amazon Echo、Google Home等智慧音箱被放置在家中最私密的空間——客廳、臥室、廚房。它們「隨時聆聽」喚醒詞，但同時也在收集環境音頻數據。我們<strong>自願</strong>將一個永遠在聽的麥克風放在家中，只是為了更方便地播放音樂或查詢天氣。這是數位時代自我規訓的極致——<strong>我們不僅走入了全景監獄，還把瞭望塔搬進了自己的家</strong>。</span>
+          <span class="lang-en">Amazon Echo, Google Home, and other smart speakers are placed in the most private spaces -- living rooms, bedrooms, kitchens. They are "always listening" for wake words, while also collecting ambient audio data. We <strong>voluntarily</strong> place an ever-listening microphone in our homes, just for the convenience of playing music or checking the weather. This is the ultimate self-disciplining of the digital age -- <strong>we not only entered the panopticon but brought the watchtower into our own homes</strong>.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 7: Timeline -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">六、監控與權力概念的演變年表</span>
+        <span class="lang-en">VI. Timeline of Surveillance and Power Concepts</span>
+      </h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1651 — 霍布斯《利維坦》</span>
+            <span class="lang-en">1651 — Hobbes, <em>Leviathan</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">提出社會契約論與主權權力概念。國家作為「人造的人」（利維坦），擁有絕對權力以維持社會秩序。</span>
+            <span class="lang-en">Proposed social contract theory and the concept of sovereign power. The state as an "artificial person" (Leviathan) holding absolute power to maintain social order.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1791 — 邊沁提出全景監獄設計</span>
+            <span class="lang-en">1791 — Bentham proposes the Panopticon</span>
+          </div>
+          <p>
+            <span class="lang-zh">設計了一種環形監獄，中央瞭望塔可監視所有囚犯。原意是提高監獄管理效率，後被傅柯重新詮釋為現代權力的隱喻。</span>
+            <span class="lang-en">Designed a circular prison where a central watchtower could observe all inmates. Originally intended to improve prison management efficiency; later reinterpreted by Foucault as a metaphor for modern power.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1848 — 馬克思與恩格斯《共產黨宣言》</span>
+            <span class="lang-en">1848 — Marx & Engels, <em>Communist Manifesto</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">提出階級鬥爭理論，分析資本主義社會中資產階級對無產階級的剝削。「一切社會的歷史都是階級鬥爭的歷史」。</span>
+            <span class="lang-en">Proposed class struggle theory, analyzing bourgeois exploitation of the proletariat in capitalist society.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1922 — 韋伯《經濟與社會》（遺著）</span>
+            <span class="lang-en">1922 — Weber, <em>Economy and Society</em> (posthumous)</span>
+          </div>
+          <p>
+            <span class="lang-zh">系統性地區分了三種合法權威類型：傳統型、魅力型、法理型。為理解權力的正當性提供了經典框架。</span>
+            <span class="lang-en">Systematically distinguished three types of legitimate authority: traditional, charismatic, and legal-rational. Provided a classical framework for understanding the legitimacy of power.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1974 — 盧克斯《權力：激進的觀點》</span>
+            <span class="lang-en">1974 — Lukes, <em>Power: A Radical View</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">提出權力的三個維度：決策、非決策（議程設定）、塑造慾望。第三維度揭示了最隱蔽的權力形式。</span>
+            <span class="lang-en">Proposed three dimensions of power: decision-making, non-decision-making (agenda setting), and shaping desires. The third dimension reveals the most covert form of power.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1975 — 傅柯《規訓與懲罰》</span>
+            <span class="lang-en">1975 — Foucault, <em>Discipline and Punish</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">分析權力從公開處決到規訓體系的轉變。全景監獄成為規訓社會的核心隱喻。提出「馴服的身體」、規範化、自我規訓等概念。</span>
+            <span class="lang-en">Analyzed the transition from public execution to disciplinary systems. The panopticon became the central metaphor for disciplinary society. Introduced concepts of "docile bodies," normalization, and self-disciplining.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">1976 — 傅柯《性史》第一卷</span>
+            <span class="lang-en">1976 — Foucault, <em>History of Sexuality</em> Vol. 1</span>
+          </div>
+          <p>
+            <span class="lang-zh">提出「生命權力」（biopower）概念，分析權力如何從個體身體延伸到人口管理。區分「人體解剖政治學」與「人口生命政治學」。</span>
+            <span class="lang-en">Introduced the concept of "biopower," analyzing how power extends from individual bodies to population management. Distinguished "anatomo-politics" from "biopolitics."</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">2014 — 韓炳哲《精神政治學》</span>
+            <span class="lang-en">2014 — Byung-Chul Han, <em>Psychopolitics</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">提出數位時代的「精神政治學」取代了傅柯的「生命政治學」。權力不再規訓身體，而是操控心靈。「自我剝削」比「他人剝削」更有效。</span>
+            <span class="lang-en">Argued that digital "psychopolitics" replaces Foucault's "biopolitics." Power no longer disciplines the body but manipulates the psyche. "Self-exploitation" is more effective than exploitation by others.</span>
+          </p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">
+            <span class="lang-zh">2019 — 祖博夫《監控資本主義時代》</span>
+            <span class="lang-en">2019 — Zuboff, <em>The Age of Surveillance Capitalism</em></span>
+          </div>
+          <p>
+            <span class="lang-zh">系統性地分析了科技公司如何將人類行為數據商品化，建立了「監控資本主義」這一全新經濟模式的理論框架。</span>
+            <span class="lang-en">Systematically analyzed how tech companies commodify human behavioral data, establishing the theoretical framework for "surveillance capitalism" as a new economic model.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 8: Key Concepts Comparison -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">七、權力理論比較</span>
+        <span class="lang-en">VII. Comparing Power Theories</span>
+      </h2>
+
+      <table class="styled-table">
+        <thead>
+          <tr class="lang-zh">
+            <th>思想家</th>
+            <th>權力類型</th>
+            <th>運作方式</th>
+            <th>AI時代的對應</th>
+          </tr>
+          <tr class="lang-en">
+            <th>Thinker</th>
+            <th>Power Type</th>
+            <th>How It Operates</th>
+            <th>AI-Age Equivalent</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="lang-zh">
+            <td>霍布斯</td>
+            <td>主權權力</td>
+            <td>由上而下的強制</td>
+            <td>政府的數位監控系統</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Hobbes</td>
+            <td>Sovereign Power</td>
+            <td>Top-down coercion</td>
+            <td>Government digital surveillance</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>馬克思</td>
+            <td>階級權力</td>
+            <td>經濟剝削</td>
+            <td>數據剝削、數位勞動</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Marx</td>
+            <td>Class Power</td>
+            <td>Economic exploitation</td>
+            <td>Data exploitation, digital labor</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>韋伯</td>
+            <td>合法權威</td>
+            <td>正當性與官僚體制</td>
+            <td>演算法的「客觀性」權威</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Weber</td>
+            <td>Legitimate Authority</td>
+            <td>Legitimacy and bureaucracy</td>
+            <td>Algorithm's "objectivity" authority</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>盧克斯</td>
+            <td>三維度權力</td>
+            <td>塑造慾望與偏好</td>
+            <td>推薦演算法塑造偏好</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Lukes</td>
+            <td>Three Dimensions</td>
+            <td>Shaping desires/preferences</td>
+            <td>Recommendation algorithms shaping preferences</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>傅柯</td>
+            <td>規訓/生命權力</td>
+            <td>監視、規範化、治理</td>
+            <td>數位全景監獄、大數據管理</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Foucault</td>
+            <td>Disciplinary/Biopower</td>
+            <td>Surveillance, normalization, governance</td>
+            <td>Digital panopticon, big data management</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>祖博夫</td>
+            <td>監控資本主義</td>
+            <td>數據提取與行為預測</td>
+            <td>科技巨頭的商業模式</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Zuboff</td>
+            <td>Surveillance Capitalism</td>
+            <td>Data extraction and behavioral prediction</td>
+            <td>Big Tech's business model</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>韓炳哲</td>
+            <td>精神政治學</td>
+            <td>心靈操控、自我剝削</td>
+            <td>量化自我、績效焦慮</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Han</td>
+            <td>Psychopolitics</td>
+            <td>Psychic manipulation, self-exploitation</td>
+            <td>Quantified self, performance anxiety</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 9: Reflection and Critical Analysis -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">八、反思與批判</span>
+        <span class="lang-en">VIII. Reflection and Critical Analysis</span>
+      </h2>
+
+      <h3>
+        <span class="lang-zh">我們能抵抗數據權力嗎？</span>
+        <span class="lang-en">Can We Resist Data Power?</span>
+      </h3>
+      <p>
+        <span class="lang-zh">Coeckelbergh承認，面對無所不在的數據監控，個人的抵抗力量有限。但他認為政治行動仍然是必要的和可能的。以下是幾種可能的回應路徑：</span>
+        <span class="lang-en">Coeckelbergh acknowledges that individual resistance against ubiquitous data surveillance is limited. But he argues that political action remains both necessary and possible. Here are several possible response paths:</span>
+      </p>
+
+      <div class="comparison-grid">
+        <div class="comparison-card">
+          <h4>
+            <span class="lang-zh">法律與規範途徑</span>
+            <span class="lang-en">Legal and Regulatory</span>
+          </h4>
+          <p>
+            <span class="lang-zh">- 數據保護法規（如GDPR）<br>- 反壟斷法的更新<br>- 演算法透明度要求<br>- 數據權利立法</span>
+            <span class="lang-en">- Data protection regulations (e.g., GDPR)<br>- Updated antitrust laws<br>- Algorithmic transparency requirements<br>- Data rights legislation</span>
+          </p>
+        </div>
+        <div class="comparison-card">
+          <h4>
+            <span class="lang-zh">技術與個人途徑</span>
+            <span class="lang-en">Technical and Individual</span>
+          </h4>
+          <p>
+            <span class="lang-zh">- 隱私增強技術<br>- 數據最小化原則<br>- 數位素養教育<br>- 批判性地使用科技</span>
+            <span class="lang-en">- Privacy-enhancing technologies<br>- Data minimization principles<br>- Digital literacy education<br>- Critical use of technology</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">延伸思考：科技公司的權力是否需要民主問責？</span>
+          <span class="lang-en">Further Reflection: Should Tech Company Power Be Democratically Accountable?</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh">如果科技公司的權力已經相當於「準主權實體」——它們決定數十億人能看到什麼、能說什麼、能買到什麼——那麼它們是否應該像政府一樣接受民主問責？但科技公司是私人企業，受市場邏輯而非民主邏輯驅動。這個矛盾是AI政治哲學的核心挑戰之一。</span>
+            <span class="lang-en">If tech companies' power is equivalent to that of "quasi-sovereign entities" -- they determine what billions can see, say, and buy -- should they be democratically accountable like governments? But tech companies are private enterprises driven by market logic, not democratic logic. This contradiction is one of the core challenges of the political philosophy of AI.</span>
+          </p>
+          <p>
+            <span class="lang-zh">可能的方案包括：多方利害關係人治理、數位公民權利法案、演算法影響評估、用戶數據合作社等。但每種方案都有其局限性，這需要持續的公共討論和政治行動。</span>
+            <span class="lang-en">Possible approaches include: multi-stakeholder governance, digital bill of rights, algorithmic impact assessments, and user data cooperatives. But each approach has its limitations, requiring ongoing public discussion and political action.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle">
+          <span class="lang-zh">延伸思考：傅柯的「抵抗」概念</span>
+          <span class="lang-en">Further Reflection: Foucault's Concept of "Resistance"</span>
+        </button>
+        <div class="collapsible-content">
+          <p>
+            <span class="lang-zh">傅柯曾說：「哪裡有權力，哪裡就有抵抗」（Where there is power, there is resistance）。權力不是單向的壓迫，而是多方向的關係網絡。即使在最嚴密的監控體系中，抵抗的可能性也始終存在。</span>
+            <span class="lang-en">Foucault stated: "Where there is power, there is resistance." Power is not unidirectional oppression but a multidirectional network of relations. Even in the most thorough surveillance systems, the possibility of resistance always exists.</span>
+          </p>
+          <p>
+            <span class="lang-zh">在數位時代，抵抗可以採取多種形式：使用加密通訊、VPN、匿名瀏覽；參與數據權利運動；開發去中心化的替代平台；進行「數據罷工」（拒絕提供數據）。但我們也必須警惕，個人層面的「抵抗」可能只是讓我們忽略結構性問題的安慰劑。</span>
+            <span class="lang-en">In the digital age, resistance can take many forms: using encrypted communications, VPNs, anonymous browsing; participating in data rights movements; developing decentralized alternative platforms; engaging in "data strikes" (refusing to provide data). But we must also be wary that individual-level "resistance" may be merely a placebo that distracts from structural issues.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 10: Key Vocabulary -->
+    <div class="content-card">
+      <h2>
+        <span class="lang-zh">九、關鍵詞彙對照</span>
+        <span class="lang-en">IX. Key Vocabulary</span>
+      </h2>
+      <table class="styled-table">
+        <thead>
+          <tr class="lang-zh">
+            <th>英文術語</th>
+            <th>中文翻譯</th>
+            <th>提出者</th>
+          </tr>
+          <tr class="lang-en">
+            <th>English Term</th>
+            <th>Chinese Translation</th>
+            <th>Originator</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="lang-zh">
+            <td>Sovereign Power</td>
+            <td>主權權力</td>
+            <td>霍布斯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Sovereign Power</td>
+            <td>主權權力</td>
+            <td>Hobbes</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Disciplinary Power</td>
+            <td>規訓權力</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Disciplinary Power</td>
+            <td>規訓權力</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Panopticon</td>
+            <td>全景監獄</td>
+            <td>邊沁 / 傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Panopticon</td>
+            <td>全景監獄</td>
+            <td>Bentham / Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Biopower</td>
+            <td>生命權力</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Biopower</td>
+            <td>生命權力</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Governmentality</td>
+            <td>治理術</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Governmentality</td>
+            <td>治理術</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Power/Knowledge</td>
+            <td>權力/知識</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Power/Knowledge</td>
+            <td>權力/知識</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Discourse</td>
+            <td>論述</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Discourse</td>
+            <td>論述</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Surveillance Capitalism</td>
+            <td>監控資本主義</td>
+            <td>祖博夫</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Surveillance Capitalism</td>
+            <td>監控資本主義</td>
+            <td>Zuboff</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Behavioral Surplus</td>
+            <td>行為剩餘</td>
+            <td>祖博夫</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Behavioral Surplus</td>
+            <td>行為剩餘</td>
+            <td>Zuboff</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Self-exploitation</td>
+            <td>自我剝削</td>
+            <td>韓炳哲</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Self-exploitation</td>
+            <td>自我剝削</td>
+            <td>Byung-Chul Han</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Docile Bodies</td>
+            <td>馴服的身體</td>
+            <td>傅柯</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Docile Bodies</td>
+            <td>馴服的身體</td>
+            <td>Foucault</td>
+          </tr>
+          <tr class="lang-zh">
+            <td>Nudging</td>
+            <td>推力</td>
+            <td>Thaler & Sunstein</td>
+          </tr>
+          <tr class="lang-en">
+            <td>Nudging</td>
+            <td>推力</td>
+            <td>Thaler & Sunstein</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Chapter Navigation -->
+    <nav class="chapter-nav">
+      <a href="ch4-democracy.html">
+        <span class="lang-zh">&larr; 第四章：民主</span>
+        <span class="lang-en">&larr; Chapter 4: Democracy</span>
+      </a>
+      <a href="ch6-non-humans.html">
+        <span class="lang-zh">第六章：關於非人類的問題 &rarr;</span>
+        <span class="lang-en">Chapter 6: Non-Humans &rarr;</span>
+      </a>
+    </nav>
+
+    <!-- Quiz Section -->
+    <div class="quiz-section">
+      <h2>
+        <span class="lang-zh">隨堂測驗</span>
+        <span class="lang-en">Chapter Quiz</span>
+      </h2>
+      <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 1rem;">
+        <span class="lang-zh">系統將從題庫中隨機抽取10題，測試你對本章內容的掌握程度。</span>
+        <span class="lang-en">The system will randomly select 10 questions from the question bank to test your understanding of this chapter.</span>
+      </p>
+      <div id="quiz-container"></div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="lang-zh">本教材僅供教學使用，內容基於 Mark Coeckelbergh 原著整理</p>
+      <p class="lang-en">This material is for educational use only, based on the original work by Mark Coeckelbergh</p>
+      <p class="copyright" style="margin-top: 0.5rem;">&copy; 2025 葉欲禾 (Gary Yu-Ho Yeh). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+  window.quizQuestions = [
+    {
+      question_zh: "傅柯的「全景監獄」（Panopticon）概念最初源自哪位思想家的設計？",
+      question_en: "Foucault's concept of the 'Panopticon' originally derives from the design of which thinker?",
+      options: [
+        { zh: "湯瑪斯．霍布斯", en: "Thomas Hobbes" },
+        { zh: "傑瑞米．邊沁", en: "Jeremy Bentham" },
+        { zh: "卡爾．馬克思", en: "Karl Marx" },
+        { zh: "馬克斯．韋伯", en: "Max Weber" }
+      ],
+      correct: 1,
+      explanation_zh: "全景監獄最初由英國功利主義哲學家邊沁（Jeremy Bentham）於1791年提出的監獄設計方案。傅柯在《規訓與懲罰》中將其提升為現代權力運作的核心隱喻。",
+      explanation_en: "The Panopticon was originally a prison design proposed by English utilitarian philosopher Jeremy Bentham in 1791. Foucault elevated it in Discipline and Punish into a core metaphor for the operation of modern power."
+    },
+    {
+      question_zh: "根據傅柯的分析，全景監獄最重要的效果是什麼？",
+      question_en: "According to Foucault's analysis, what is the most important effect of the Panopticon?",
+      options: [
+        { zh: "降低監獄管理成本", en: "Reducing prison management costs" },
+        { zh: "使囚犯內化監視的目光，實現自我規訓", en: "Making inmates internalize the gaze and achieve self-disciplining" },
+        { zh: "增加守衛的監視能力", en: "Increasing the guards' surveillance capability" },
+        { zh: "提高懲罰的效率", en: "Improving the efficiency of punishment" }
+      ],
+      correct: 1,
+      explanation_zh: "傅柯強調，全景監獄最重要的效果不是物理上的監控，而是使囚犯「內化」（internalize）被監視的感覺，從而自動規範自己的行為——這就是「自我規訓」。",
+      explanation_en: "Foucault emphasized that the panopticon's most important effect is not physical surveillance, but making inmates 'internalize' the feeling of being watched, thus automatically regulating their own behavior — this is 'self-disciplining.'"
+    },
+    {
+      question_zh: "祖博夫（Zuboff）提出的「行為剩餘」（behavioral surplus）指的是什麼？",
+      question_en: "What does Zuboff's concept of 'behavioral surplus' refer to?",
+      options: [
+        { zh: "用戶主動分享的個人資訊", en: "Personal information users actively share" },
+        { zh: "超出服務所需而被科技公司額外收集的行為數據", en: "Behavioral data collected by tech companies beyond what is needed for service" },
+        { zh: "消費者剩餘的經濟學概念", en: "The economic concept of consumer surplus" },
+        { zh: "用戶多餘的上網時間", en: "Users' excess time spent online" }
+      ],
+      correct: 1,
+      explanation_zh: "「行為剩餘」是指科技公司收集的行為數據中，超出提供服務所需的那一部分。這些多餘的數據被用來製造「預測產品」，在行為期貨市場上出售給廣告商。",
+      explanation_en: "Behavioral surplus refers to the portion of behavioral data collected by tech companies that exceeds what is needed to provide the service. This excess data is used to create 'prediction products' sold on behavioral futures markets to advertisers."
+    },
+    {
+      question_zh: "盧克斯（Lukes）的權力第三維度指的是什麼？",
+      question_en: "What does Lukes's third dimension of power refer to?",
+      options: [
+        { zh: "能夠在公開衝突中獲勝的決策權力", en: "Decision-making power to win in open conflicts" },
+        { zh: "透過議程設定排除議題的非決策權力", en: "Non-decision-making power that excludes issues through agenda setting" },
+        { zh: "塑造人們的慾望、偏好和信念的權力", en: "Power to shape people's desires, preferences, and beliefs" },
+        { zh: "透過暴力威脅來強制服從的權力", en: "Power to compel obedience through threats of violence" }
+      ],
+      correct: 2,
+      explanation_zh: "盧克斯的第三維度是最深層的權力形式——能夠塑造人們的慾望和偏好，使人們「自願」接受不利於自己的安排，甚至不知道自己的利益被侵害。這與AI推薦系統高度相關。",
+      explanation_en: "Lukes's third dimension is the deepest form of power — the ability to shape people's desires and preferences, making them 'voluntarily' accept arrangements against their interests, without even knowing their interests are being harmed. This is highly relevant to AI recommendation systems."
+    },
+    {
+      question_zh: "傅柯的「規訓權力」通過哪三種主要技術來運作？",
+      question_en: "Foucault's 'disciplinary power' operates through which three main techniques?",
+      options: [
+        { zh: "暴力、威脅、懲罰", en: "Violence, threats, punishment" },
+        { zh: "法律、法規、制裁", en: "Laws, regulations, sanctions" },
+        { zh: "監視、規範化、考試", en: "Surveillance, normalization, examination" },
+        { zh: "宣傳、教育、洗腦", en: "Propaganda, education, brainwashing" }
+      ],
+      correct: 2,
+      explanation_zh: "傅柯指出規訓權力通過三種技術運作：監視（surveillance）讓個體處於可見狀態；規範化（normalization）設定行為標準；考試（examination）結合監視與規範化，將個體分類和記錄。",
+      explanation_en: "Foucault identified three techniques of disciplinary power: surveillance makes individuals visible; normalization sets behavioral standards; examination combines surveillance and normalization to classify and record individuals."
+    },
+    {
+      question_zh: "以下哪項最能體現「數位全景監獄」與傳統全景監獄的關鍵差異？",
+      question_en: "Which of the following best illustrates the key difference between the 'digital panopticon' and the traditional panopticon?",
+      options: [
+        { zh: "數位全景監獄的監控範圍更廣", en: "The digital panopticon has broader surveillance" },
+        { zh: "數位全景監獄中的「囚犯」是自願進入的", en: "The 'inmates' of the digital panopticon enter voluntarily" },
+        { zh: "數位全景監獄使用電子設備", en: "The digital panopticon uses electronic devices" },
+        { zh: "數位全景監獄更容易逃離", en: "The digital panopticon is easier to escape" }
+      ],
+      correct: 1,
+      explanation_zh: "傳統全景監獄中，囚犯是被強制監禁的。但在數位全景監獄中，我們「自願」使用智慧手機、社群媒體和各種連網設備——沒有人強迫我們，這使得監控更加有效且難以抵抗。",
+      explanation_en: "In the traditional panopticon, inmates are forcibly confined. But in the digital panopticon, we 'voluntarily' use smartphones, social media, and connected devices — no one forces us, making surveillance more effective and harder to resist."
+    },
+    {
+      question_zh: "韓炳哲（Byung-Chul Han）提出的「自我剝削」概念如何超越傅柯的分析？",
+      question_en: "How does Byung-Chul Han's concept of 'self-exploitation' go beyond Foucault's analysis?",
+      options: [
+        { zh: "他認為暴力仍然是主要的權力工具", en: "He argues that violence remains the main tool of power" },
+        { zh: "他認為權力不再規訓身體而是操控心靈，主體自我驅動地過度勞動", en: "He argues power no longer disciplines the body but manipulates the psyche, with subjects self-driven to overwork" },
+        { zh: "他認為國家權力比企業權力更重要", en: "He argues state power is more important than corporate power" },
+        { zh: "他反對傅柯的所有觀點", en: "He opposes all of Foucault's views" }
+      ],
+      correct: 1,
+      explanation_zh: "韓炳哲認為，在新自由主義社會中，主體不再是傅柯所描述的「馴服的身體」，而是「績效主體」——不是被他人壓迫，而是自我驅動地過度工作。數位技術強化了這種「自我剝削」。",
+      explanation_en: "Han argues that in neoliberal society, the subject is no longer Foucault's 'docile body' but an 'achievement subject' — not oppressed by others but self-driven to overwork. Digital technology intensifies this 'self-exploitation.'"
+    },
+    {
+      question_zh: "傅柯的「生命權力」（biopower）與「規訓權力」的主要差異是什麼？",
+      question_en: "What is the main difference between Foucault's 'biopower' and 'disciplinary power'?",
+      options: [
+        { zh: "生命權力使用暴力，規訓權力不使用暴力", en: "Biopower uses violence, disciplinary power does not" },
+        { zh: "規訓權力針對個體身體，生命權力針對人口整體", en: "Disciplinary power targets individual bodies, biopower targets populations as a whole" },
+        { zh: "生命權力只存在於醫療機構中", en: "Biopower exists only in medical institutions" },
+        { zh: "規訓權力是現代的，生命權力是古代的", en: "Disciplinary power is modern, biopower is ancient" }
+      ],
+      correct: 1,
+      explanation_zh: "規訓權力針對的是個別的身體（人體解剖政治學），通過機構來規訓個體。生命權力則針對的是整個人口（人口生命政治學），通過統計、公共衛生等手段來管理生命本身。",
+      explanation_en: "Disciplinary power targets individual bodies (anatomo-politics), disciplining individuals through institutions. Biopower targets entire populations (biopolitics), managing life itself through statistics, public health, and similar means."
+    },
+    {
+      question_zh: "「監控資本主義」的商業模式中，真正的「客戶」是誰？",
+      question_en: "In the business model of 'surveillance capitalism,' who are the real 'customers'?",
+      options: [
+        { zh: "使用免費服務的用戶", en: "Users of free services" },
+        { zh: "購買預測產品的廣告商", en: "Advertisers who buy prediction products" },
+        { zh: "政府監管機構", en: "Government regulatory agencies" },
+        { zh: "AI研究人員", en: "AI researchers" }
+      ],
+      correct: 1,
+      explanation_zh: "在監控資本主義的模式中，用戶不是客戶而是「產品」——他們的數據被提取並轉化為預測產品。真正的客戶是購買這些預測產品的廣告商。正如俗語所說：「如果你不付錢，你就是產品。」",
+      explanation_en: "In the surveillance capitalism model, users are not customers but the 'product' — their data is extracted and transformed into prediction products. The real customers are the advertisers who buy these prediction products. As the saying goes: 'If you're not paying, you are the product.'"
+    },
+    {
+      question_zh: "傅柯的「權力/知識」（power/knowledge）概念意味著什麼？",
+      question_en: "What does Foucault's concept of 'power/knowledge' mean?",
+      options: [
+        { zh: "知識就是力量——讀越多書就越有權力", en: "Knowledge is power — the more you read, the more powerful you are" },
+        { zh: "權力和知識相互獨立，互不影響", en: "Power and knowledge are independent and do not affect each other" },
+        { zh: "權力與知識不可分割——知識的生產本身就是權力的運作", en: "Power and knowledge are inseparable — the production of knowledge is itself an exercise of power" },
+        { zh: "只有科學家才擁有權力", en: "Only scientists have power" }
+      ],
+      correct: 2,
+      explanation_zh: "傅柯的「權力/知識」概念指出，知識不是中立客觀的——知識的生產、分類和傳播本身就涉及權力關係。誰定義「正常」、誰決定什麼算「科學」，這些都是權力的行使。同時，權力也需要知識來維持自身。",
+      explanation_en: "Foucault's power/knowledge concept points out that knowledge is not neutral or objective — the production, classification, and dissemination of knowledge itself involves power relations. Who defines 'normal,' who decides what counts as 'science' — these are all exercises of power. At the same time, power needs knowledge to sustain itself."
+    },
+    {
+      question_zh: "馬克思的權力理論在AI時代如何被重新詮釋？",
+      question_en: "How is Marx's power theory reinterpreted in the AI age?",
+      options: [
+        { zh: "工廠仍然是最重要的生產資料", en: "Factories remain the most important means of production" },
+        { zh: "數據成為新的「生產資料」，科技公司成為新的「資產階級」", en: "Data becomes the new 'means of production,' tech companies become the new 'bourgeoisie'" },
+        { zh: "階級鬥爭已經完全消失", en: "Class struggle has completely disappeared" },
+        { zh: "馬克思的理論在AI時代完全不適用", en: "Marx's theory is entirely inapplicable in the AI age" }
+      ],
+      correct: 1,
+      explanation_zh: "在馬克思的框架下，如果「生產資料」是權力的基礎，那麼在數位時代，「數據」就是新的生產資料。科技公司壟斷數據就如同過去資本家壟斷工廠和土地。用戶的「數位勞動」產生的剩餘價值被科技公司無償佔有。",
+      explanation_en: "In Marx's framework, if the 'means of production' is the foundation of power, then in the digital age, 'data' is the new means of production. Tech companies' monopoly on data parallels capitalists' past monopoly on factories and land. The surplus value of users' 'digital labor' is appropriated by tech companies without compensation."
+    },
+    {
+      question_zh: "韋伯的三種合法權威類型中，哪一種最可能被用來描述演算法的「客觀性」權威？",
+      question_en: "Which of Weber's three types of legitimate authority best describes the 'objectivity' authority of algorithms?",
+      options: [
+        { zh: "傳統型權威", en: "Traditional authority" },
+        { zh: "魅力型權威", en: "Charismatic authority" },
+        { zh: "法理型權威", en: "Legal-rational authority" },
+        { zh: "以上皆非", en: "None of the above" }
+      ],
+      correct: 2,
+      explanation_zh: "演算法常被賦予一種類似「法理型權威」的正當性——人們相信它們是「客觀的」、「理性的」、「基於數據的」，因此應該被信任。這種對演算法「理性客觀」的信任，類似於韋伯所描述的法理型權威的正當性基礎。",
+      explanation_en: "Algorithms are often given a legitimacy akin to 'legal-rational authority' — people believe they are 'objective,' 'rational,' and 'data-based,' and therefore should be trusted. This trust in algorithmic 'rational objectivity' resembles the legitimacy basis of Weber's legal-rational authority."
+    },
+    {
+      question_zh: "「推力」（nudging）作為一種權力形式，其最大的問題是什麼？",
+      question_en: "As a form of power, what is the biggest problem with 'nudging'?",
+      options: [
+        { zh: "推力總是具有強制性的", en: "Nudging is always coercive" },
+        { zh: "推力無法影響人的行為", en: "Nudging cannot influence behavior" },
+        { zh: "推力看似溫和但隱藏了「誰決定好方向」的權力問題", en: "Nudging appears gentle but hides the power question of 'who decides the good direction'" },
+        { zh: "推力只在線下環境中有效", en: "Nudging is only effective in offline environments" }
+      ],
+      correct: 2,
+      explanation_zh: "推力看似溫和且「為你好」，但核心問題在於：誰決定什麼是「好」的方向？當科技公司設計推力時，它們可能是在追求自身利潤而非用戶利益。「暗黑模式」（dark patterns）就是推力被濫用的例子。",
+      explanation_en: "Nudging seems gentle and benevolent, but the core problem is: who decides what the 'good' direction is? When tech companies design nudges, they may be pursuing their own profit rather than user interests. 'Dark patterns' are examples of nudging being abused."
+    },
+    {
+      question_zh: "以下哪個例子最能體現傅柯「治理術」（governmentality）概念在數位時代的延伸？",
+      question_en: "Which example best illustrates the extension of Foucault's 'governmentality' concept in the digital age?",
+      options: [
+        { zh: "政府用警察維持治安", en: "Government using police to maintain order" },
+        { zh: "AI推薦系統引導用戶行為走向特定方向", en: "AI recommendation systems guiding user behavior in particular directions" },
+        { zh: "法院審判罪犯", en: "Courts prosecuting criminals" },
+        { zh: "軍隊保衛國家安全", en: "Military defending national security" }
+      ],
+      correct: 1,
+      explanation_zh: "治理術強調「引導行為的行為」——不是強制你做什麼，而是巧妙地塑造你的選擇環境，引導你走向特定方向。AI推薦系統正是這種治理術在數位時代的典型表現：它不禁止你做什麼，而是通過選擇架構來引導你的行為。",
+      explanation_en: "Governmentality emphasizes 'the conduct of conduct' — not forcing you to do anything, but subtly shaping your choice environment to guide you in particular directions. AI recommendation systems are a typical manifestation of this in the digital age: they don't prohibit anything, but guide your behavior through choice architecture."
+    },
+    {
+      question_zh: "「量化自我」（Quantified Self）運動從傅柯的角度來看，為什麼是一種自我規訓？",
+      question_en: "From Foucault's perspective, why is the 'Quantified Self' movement a form of self-disciplining?",
+      options: [
+        { zh: "因為它使用科技產品", en: "Because it uses technology products" },
+        { zh: "因為它被政府強制推行", en: "Because it is mandated by the government" },
+        { zh: "因為用戶自願將身體數據化，並以數據來監控、評判和優化自己的行為", en: "Because users voluntarily datafy their bodies and use data to monitor, judge, and optimize their own behavior" },
+        { zh: "因為它只適用於運動員", en: "Because it only applies to athletes" }
+      ],
+      correct: 2,
+      explanation_zh: "量化自我完美體現了傅柯的自我規訓概念：用戶自願將自己的身體活動、飲食、睡眠等數據化，然後根據這些數據來評判和「矯正」自己的行為。不需要外部的「守衛」——你自己就成了全景監獄中的守衛和囚犯。",
+      explanation_en: "The Quantified Self perfectly embodies Foucault's self-disciplining: users voluntarily datafy their physical activity, diet, sleep, etc., then judge and 'correct' their behavior based on this data. No external 'guard' is needed — you become both the guard and the inmate of the panopticon."
+    }
+  ];
+  </script>
+
+</body>
+</html>

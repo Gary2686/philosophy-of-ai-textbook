@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第四章：民主 | Chapter 4: Democracy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="site-title">
+        <span class="lang-zh">AI世代 — 互動式教材</span>
+        <span class="lang-en">Philosophy of AI — Interactive Textbook</span>
+      </a>
+      <button class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <section class="chapter-hero">
+    <div class="container">
+      <div class="chapter-number"><span class="lang-zh">第四章</span><span class="lang-en">Chapter 4</span></div>
+      <h1><span class="lang-zh">民主：同溫層效應與機器極權主義</span><span class="lang-en">Democracy: Echo Chambers and Machine Totalitarianism</span></h1>
+      <p class="subtitle"><span class="lang-zh">AI對民主制度的挑戰與威脅</span><span class="lang-en">AI's challenges and threats to democratic institutions</span></p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Learning Objectives -->
+    <div class="objectives">
+      <h3><span class="lang-zh">學習目標</span><span class="lang-en">Learning Objectives</span></h3>
+      <ul>
+        <li><span class="lang-zh">理解民主的多種形式及其核心價值</span><span class="lang-en">Understand multiple forms of democracy and their core values</span></li>
+        <li><span class="lang-zh">分析同溫層效應與過濾泡泡如何削弱民主對話</span><span class="lang-en">Analyze how echo chambers and filter bubbles undermine democratic dialogue</span></li>
+        <li><span class="lang-zh">辨識AI驅動的假新聞、深偽技術與微定向對民主的危害</span><span class="lang-en">Identify how AI-driven fake news, deepfakes, and micro-targeting harm democracy</span></li>
+        <li><span class="lang-zh">理解極權主義與機器極權主義的概念與風險</span><span class="lang-en">Understand the concepts and risks of totalitarianism and machine totalitarianism</span></li>
+        <li><span class="lang-zh">評估數位民主的可能性與侷限</span><span class="lang-en">Evaluate the possibilities and limitations of digital democracy</span></li>
+        <li><span class="lang-zh">認識關鍵思想家對民主與科技的反思</span><span class="lang-en">Recognize key thinkers' reflections on democracy and technology</span></li>
+      </ul>
+    </div>
+
+    <!-- ===== SECTION 1: Democracy and Its Values ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.1 民主及其價值</span><span class="lang-en">4.1 Democracy and Its Values</span></h2>
+
+      <p><span class="lang-zh">民主（democracy）源自希臘文 <em>demos</em>（人民）與 <em>kratos</em>（統治），字面意義為「人民的統治」。民主不僅是一種政治制度，更是一套關於自治、平等參與和公共審議的價值體系。在AI時代，理解民主的多種形式至關重要，因為不同形式的民主面臨著不同的技術威脅。</span><span class="lang-en">Democracy derives from the Greek words <em>demos</em> (people) and <em>kratos</em> (rule), literally meaning "rule by the people." Democracy is not merely a political system but a set of values concerning self-governance, equal participation, and public deliberation. In the age of AI, understanding the multiple forms of democracy is crucial, as different forms face different technological threats.</span></p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">核心概念：民主的基本原則</span><span class="lang-en">Core Concept: Fundamental Principles of Democracy</span></div>
+        <p><span class="lang-zh">民主的核心包括：<strong>人民主權</strong>（政治權力來自人民）、<strong>自治</strong>（公民自我治理）、<strong>公共審議</strong>（透過理性討論達成共識）、以及<strong>平等參與</strong>（每位公民的聲音同等重要）。AI技術正在從根本上改變這些原則的實踐方式。</span><span class="lang-en">The core of democracy includes: <strong>popular sovereignty</strong> (political power derives from the people), <strong>self-governance</strong> (citizens govern themselves), <strong>public deliberation</strong> (reaching consensus through rational discussion), and <strong>equal participation</strong> (every citizen's voice matters equally). AI technology is fundamentally changing how these principles are practiced.</span></p>
+      </div>
+
+      <!-- Tabs: Types of Democracy -->
+      <h3><span class="lang-zh">民主的多種形式</span><span class="lang-en">Multiple Forms of Democracy</span></h3>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="tab-liberal"><span class="lang-zh">自由民主</span><span class="lang-en">Liberal</span></button>
+          <button class="tab-btn" data-tab="tab-deliberative"><span class="lang-zh">審議民主</span><span class="lang-en">Deliberative</span></button>
+          <button class="tab-btn" data-tab="tab-participatory"><span class="lang-zh">參與式民主</span><span class="lang-en">Participatory</span></button>
+          <button class="tab-btn" data-tab="tab-agonistic"><span class="lang-zh">競爭式民主</span><span class="lang-en">Agonistic</span></button>
+        </div>
+
+        <div class="tab-panel active" id="tab-liberal">
+          <h4><span class="lang-zh">自由民主 (Liberal Democracy)</span><span class="lang-en">Liberal Democracy</span></h4>
+          <p><span class="lang-zh">自由民主是當今最常見的民主形式，強調<strong>個人權利的保障</strong>、<strong>法治</strong>（rule of law）和<strong>權力分立</strong>。在自由民主體制中，政府的權力受到憲法的限制，公民享有言論自由、新聞自由、結社自由等基本權利。選舉制度確保權力的和平轉移。</span><span class="lang-en">Liberal democracy is the most common form of democracy today, emphasizing the <strong>protection of individual rights</strong>, the <strong>rule of law</strong>, and the <strong>separation of powers</strong>. In a liberal democratic system, government power is constrained by a constitution, and citizens enjoy basic rights such as freedom of speech, freedom of the press, and freedom of association. Electoral systems ensure the peaceful transfer of power.</span></p>
+          <p><span class="lang-zh"><strong>AI威脅：</strong>演算法控制的資訊流可能削弱新聞自由的實質意義；大規模監控可能侵蝕個人隱私權；AI在選舉中的使用可能扭曲民主選擇。</span><span class="lang-en"><strong>AI threats:</strong> Algorithmically controlled information flows may undermine the substantive meaning of press freedom; mass surveillance may erode individual privacy rights; AI use in elections may distort democratic choices.</span></p>
+        </div>
+
+        <div class="tab-panel" id="tab-deliberative">
+          <h4><span class="lang-zh">審議民主 (Deliberative Democracy)</span><span class="lang-en">Deliberative Democracy</span></h4>
+          <p><span class="lang-zh">由哈伯瑪斯（Habermas）等學者提倡，審議民主強調<strong>理性論述</strong>（rational discourse）和<strong>公共領域</strong>（public sphere）的重要性。在理想的審議過程中，公民透過<strong>溝通行動</strong>（communicative action），以理由和論證來說服彼此，而非以權力或金錢來操縱。審議的結果具有正當性，因為它是在自由平等的條件下產生的。</span><span class="lang-en">Advocated by scholars such as Habermas, deliberative democracy emphasizes the importance of <strong>rational discourse</strong> and the <strong>public sphere</strong>. In an ideal deliberative process, citizens engage in <strong>communicative action</strong>, persuading one another through reasons and arguments rather than through manipulation by power or money. The outcome of deliberation is legitimate because it is produced under conditions of freedom and equality.</span></p>
+          <p><span class="lang-zh"><strong>AI威脅：</strong>同溫層效應和過濾泡泡直接破壞了公共領域的理性對話，使人們無法接觸到不同觀點。AI生成的假資訊污染了審議的基礎。</span><span class="lang-en"><strong>AI threats:</strong> Echo chambers and filter bubbles directly undermine rational dialogue in the public sphere, preventing people from encountering different viewpoints. AI-generated misinformation pollutes the foundations of deliberation.</span></p>
+        </div>
+
+        <div class="tab-panel" id="tab-participatory">
+          <h4><span class="lang-zh">參與式民主 (Participatory Democracy)</span><span class="lang-en">Participatory Democracy</span></h4>
+          <p><span class="lang-zh">參與式民主強調公民的<strong>直接參與</strong>，不僅僅限於投票，還包括社區組織、公民倡議、公眾諮詢等形式的草根參與。這種觀點認為，民主不僅是一種政府形式，更是一種生活方式，公民應該積極參與影響自己生活的決策過程。</span><span class="lang-en">Participatory democracy emphasizes citizens' <strong>direct involvement</strong>, not limited to voting but also including community organizing, citizen initiatives, public consultations, and other forms of grassroots engagement. This view holds that democracy is not merely a form of government but a way of life, and citizens should actively participate in decision-making processes that affect their lives.</span></p>
+          <p><span class="lang-zh"><strong>AI機會與威脅：</strong>數位平台可以擴大參與管道，但同時也可能因數位落差（digital divide）而加劇不平等，使得只有技術能力較強的群體能有效參與。</span><span class="lang-en"><strong>AI opportunities and threats:</strong> Digital platforms can expand channels for participation, but they may also exacerbate inequality through the digital divide, allowing only technologically proficient groups to participate effectively.</span></p>
+        </div>
+
+        <div class="tab-panel" id="tab-agonistic">
+          <h4><span class="lang-zh">競爭式民主 (Agonistic Democracy)</span><span class="lang-en">Agonistic Democracy</span></h4>
+          <p><span class="lang-zh">由穆芙（Chantal Mouffe）提出，競爭式民主認為衝突是民主的<strong>固有特徵</strong>，而非需要消除的問題。民主政治的核心不是達成共識，而是將「敵人」（enemies）轉化為「對手」（adversaries）——即我們雖然不同意對方的觀點，但承認對方有權表達這些觀點。這種<strong>具有生產力的衝突</strong>（productive conflict）是民主活力的來源。</span><span class="lang-en">Proposed by Chantal Mouffe, agonistic democracy holds that conflict is an <strong>inherent feature</strong> of democracy, not a problem to be eliminated. The core of democratic politics is not reaching consensus but transforming "enemies" into "adversaries"--those whose views we disagree with but whose right to hold those views we acknowledge. This <strong>productive conflict</strong> is the source of democratic vitality.</span></p>
+          <p><span class="lang-zh"><strong>AI威脅：</strong>同溫層效應使人們無法理解對手的觀點，將政治對手視為不可理喻的敵人，從而破壞了民主所需的「對手關係」。演算法驅動的極化將競爭式民主扭曲為不健康的兩極對立。</span><span class="lang-en"><strong>AI threats:</strong> Echo chambers prevent people from understanding their adversaries' viewpoints, turning political opponents into incomprehensible enemies, thereby destroying the "adversarial relationship" that democracy requires. Algorithm-driven polarization distorts agonistic democracy into unhealthy binary opposition.</span></p>
+        </div>
+      </div>
+
+      <!-- Diagram 1: Types of Democracy -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Types of Democracy Comparison">
+          <defs>
+            <linearGradient id="gd1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1a365d;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#2b6cb0;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="gd2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#2b6cb0;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#4299e1;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="gd3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#2f855a;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#48bb78;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="gd4" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#b7791f;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#ed8936;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <!-- Title -->
+          <text x="400" y="35" text-anchor="middle" font-size="18" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">民主的四種形式</tspan>
+            <tspan class="lang-en">Four Forms of Democracy</tspan>
+          </text>
+          <!-- Central circle -->
+          <circle cx="400" cy="210" r="55" fill="#f7fafc" stroke="#1a365d" stroke-width="2.5"/>
+          <text x="400" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">民主</tspan>
+            <tspan class="lang-en">Democracy</tspan>
+          </text>
+          <text x="400" y="222" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">人民主權</tspan>
+            <tspan class="lang-en">Popular Sovereignty</tspan>
+          </text>
+
+          <!-- Liberal Democracy - Top Left -->
+          <rect x="40" y="70" width="200" height="120" rx="12" fill="url(#gd1)" class="clickable"
+                onmouseover="showTooltip(event, '自由民主強調個人權利、法治和權力分立，是當今最普遍的民主形式。', 'Liberal democracy emphasizes individual rights, rule of law, and separation of powers. It is the most prevalent form of democracy today.')"
+                onmouseout="hideTooltip()"/>
+          <text x="140" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="white">
+            <tspan class="lang-zh">自由民主</tspan>
+            <tspan class="lang-en">Liberal Democracy</tspan>
+          </text>
+          <text x="140" y="138" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.85)">
+            <tspan class="lang-zh">個人權利 / 法治 / 權力分立</tspan>
+            <tspan class="lang-en">Rights / Rule of Law / Separation</tspan>
+          </text>
+          <text x="140" y="155" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)">
+            <tspan class="lang-zh">代表人物：洛克、孟德斯鳩</tspan>
+            <tspan class="lang-en">Thinkers: Locke, Montesquieu</tspan>
+          </text>
+          <line x1="240" y1="155" x2="350" y2="190" stroke="#1a365d" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+          <!-- Deliberative Democracy - Top Right -->
+          <rect x="560" y="70" width="200" height="120" rx="12" fill="url(#gd2)" class="clickable"
+                onmouseover="showTooltip(event, '審議民主強調理性論述與公共領域中的溝通行動，由哈伯瑪斯提倡。', 'Deliberative democracy emphasizes rational discourse and communicative action in the public sphere, advocated by Habermas.')"
+                onmouseout="hideTooltip()"/>
+          <text x="660" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="white">
+            <tspan class="lang-zh">審議民主</tspan>
+            <tspan class="lang-en">Deliberative Democracy</tspan>
+          </text>
+          <text x="660" y="138" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.85)">
+            <tspan class="lang-zh">理性論述 / 公共領域 / 溝通行動</tspan>
+            <tspan class="lang-en">Rational Discourse / Public Sphere</tspan>
+          </text>
+          <text x="660" y="155" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)">
+            <tspan class="lang-zh">代表人物：哈伯瑪斯</tspan>
+            <tspan class="lang-en">Thinker: Habermas</tspan>
+          </text>
+          <line x1="560" y1="155" x2="450" y2="190" stroke="#2b6cb0" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+          <!-- Participatory Democracy - Bottom Left -->
+          <rect x="40" y="250" width="200" height="120" rx="12" fill="url(#gd3)" class="clickable"
+                onmouseover="showTooltip(event, '參與式民主強調公民的直接參與，認為民主是一種生活方式。', 'Participatory democracy emphasizes citizens\' direct involvement and views democracy as a way of life.')"
+                onmouseout="hideTooltip()"/>
+          <text x="140" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="white">
+            <tspan class="lang-zh">參與式民主</tspan>
+            <tspan class="lang-en">Participatory Democracy</tspan>
+          </text>
+          <text x="140" y="318" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.85)">
+            <tspan class="lang-zh">直接參與 / 草根運動 / 公民倡議</tspan>
+            <tspan class="lang-en">Direct Involvement / Grassroots</tspan>
+          </text>
+          <text x="140" y="335" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)">
+            <tspan class="lang-zh">代表人物：乾草、巴伯</tspan>
+            <tspan class="lang-en">Thinkers: Pateman, Barber</tspan>
+          </text>
+          <line x1="240" y1="290" x2="350" y2="230" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+          <!-- Agonistic Democracy - Bottom Right -->
+          <rect x="560" y="250" width="200" height="120" rx="12" fill="url(#gd4)" class="clickable"
+                onmouseover="showTooltip(event, '競爭式民主認為衝突是民主的固有特徵，應將敵人轉化為對手。由穆芙提出。', 'Agonistic democracy views conflict as inherent to democracy: enemies should become adversaries. Proposed by Mouffe.')"
+                onmouseout="hideTooltip()"/>
+          <text x="660" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="white">
+            <tspan class="lang-zh">競爭式民主</tspan>
+            <tspan class="lang-en">Agonistic Democracy</tspan>
+          </text>
+          <text x="660" y="318" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.85)">
+            <tspan class="lang-zh">生產性衝突 / 對手政治</tspan>
+            <tspan class="lang-en">Productive Conflict / Adversaries</tspan>
+          </text>
+          <text x="660" y="335" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)">
+            <tspan class="lang-zh">代表人物：穆芙</tspan>
+            <tspan class="lang-en">Thinker: Mouffe</tspan>
+          </text>
+          <line x1="560" y1="290" x2="450" y2="230" stroke="#b7791f" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+          <!-- Bottom label -->
+          <text x="400" y="408" text-anchor="middle" font-size="11" fill="#718096" font-style="italic">
+            <tspan class="lang-zh">（懸停方塊查看詳細說明）</tspan>
+            <tspan class="lang-en">(Hover over boxes for details)</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption"><span class="lang-zh">圖 4.1：民主的四種主要形式及其核心特徵</span><span class="lang-en">Figure 4.1: Four major forms of democracy and their core features</span></p>
+      </div>
+
+      <!-- Thinker: Tocqueville -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：亞歷西斯·德·托克維爾 (Alexis de Tocqueville, 1805-1859)</span><span class="lang-en">Thinker: Alexis de Tocqueville (1805-1859)</span></div>
+        <p><span class="lang-zh">法國政治思想家托克維爾在《民主在美國》（<em>Democracy in America</em>, 1835-1840）中提出了兩個深具預見性的概念。<strong>多數的暴政</strong>（tyranny of the majority）指的是民主社會中多數人的意見可能壓制少數人的自由和權利。<strong>溫和的專制</strong>（soft despotism）則描述了一種溫和、無所不在的控制形式：政府像慈父般「照顧」公民的一切需求，但這種照顧最終會使公民變得被動和依賴，喪失自主思考和行動的能力。</span><span class="lang-en">French political thinker Tocqueville, in <em>Democracy in America</em> (1835-1840), proposed two remarkably prescient concepts. The <strong>tyranny of the majority</strong> refers to how, in democratic societies, the opinions of the majority can suppress the freedoms and rights of minorities. <strong>Soft despotism</strong> describes a gentle, all-encompassing form of control: the government, like a benevolent father, "cares for" all citizens' needs, but this care ultimately renders citizens passive and dependent, losing their capacity for autonomous thought and action.</span></p>
+        <p><span class="lang-zh"><strong>與AI的關聯：</strong>托克維爾的「溫和的專制」概念被Coeckelbergh用來描述AI系統如何以便利為名，逐步削弱公民的自主性和批判思考能力。</span><span class="lang-en"><strong>Connection to AI:</strong> Tocqueville's concept of "soft despotism" is used by Coeckelbergh to describe how AI systems, in the name of convenience, gradually undermine citizens' autonomy and critical thinking capacities.</span></p>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 2: Echo Chambers and Filter Bubbles ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.2 同溫層效應與過濾泡泡</span><span class="lang-en">4.2 Echo Chambers and Filter Bubbles</span></h2>
+
+      <p><span class="lang-zh">在AI驅動的社群媒體時代，民主面臨的最直接威脅之一來自<strong>同溫層效應</strong>（echo chambers）和<strong>過濾泡泡</strong>（filter bubbles）。這些現象破壞了民主運作所需的共同事實基礎和跨群體對話。</span><span class="lang-en">In the age of AI-driven social media, one of the most direct threats to democracy comes from <strong>echo chambers</strong> and <strong>filter bubbles</strong>. These phenomena destroy the shared factual basis and cross-group dialogue that democracy requires to function.</span></p>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">核心概念：同溫層效應 (Echo Chambers)</span><span class="lang-en">Core Concept: Echo Chambers</span></div>
+        <p><span class="lang-zh">同溫層效應指的是人們傾向於與<strong>志同道合</strong>的人聚集在一起，形成封閉的資訊環境。在這個環境中，人們的既有信念不斷被<strong>強化和放大</strong>，而相反的觀點則被排斥或忽略。法律學者桑斯坦（Cass Sunstein）在《#Republic》中警告，當民主公民只聽到自己認同的聲音時，他們的觀點會變得更加極端，社會共識將變得不可能。</span><span class="lang-en">Echo chambers refer to the tendency of people to gather with <strong>like-minded</strong> individuals, forming closed information environments. In these environments, people's existing beliefs are continually <strong>reinforced and amplified</strong>, while opposing viewpoints are excluded or ignored. Legal scholar Cass Sunstein warns in <em>#Republic</em> that when democratic citizens hear only voices they agree with, their views become more extreme and social consensus becomes impossible.</span></p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">核心概念：過濾泡泡 (Filter Bubbles)</span><span class="lang-en">Core Concept: Filter Bubbles</span></div>
+        <p><span class="lang-zh">由帕里瑟（Eli Pariser）在2011年提出，過濾泡泡指的是<strong>演算法個人化</strong>所創造的資訊孤島。與同溫層效應不同的是，過濾泡泡是由<strong>技術系統主動建構</strong>的——搜尋引擎、社群媒體和新聞推送演算法根據用戶的過往行為，自動篩選並呈現「他們想看的」內容，同時隱藏「不符合其偏好的」內容。用戶往往不知道自己處於泡泡之中。</span><span class="lang-en">Coined by Eli Pariser in 2011, filter bubbles refer to the information silos created by <strong>algorithmic personalization</strong>. Unlike echo chambers, filter bubbles are <strong>actively constructed by technical systems</strong>--search engines, social media, and news feed algorithms automatically filter and present content "users want to see" based on their past behavior, while hiding content "that doesn't match their preferences." Users often don't realize they are inside a bubble.</span></p>
+      </div>
+
+      <!-- Diagram 2: Filter Bubble / Echo Chamber Flow -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How Filter Bubbles and Echo Chambers Work">
+          <defs>
+            <radialGradient id="bubble1" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" style="stop-color:#bee3f8;stop-opacity:0.3"/>
+              <stop offset="100%" style="stop-color:#2b6cb0;stop-opacity:0.15"/>
+            </radialGradient>
+            <radialGradient id="bubble2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" style="stop-color:#fed7d7;stop-opacity:0.3"/>
+              <stop offset="100%" style="stop-color:#c53030;stop-opacity:0.15"/>
+            </radialGradient>
+            <marker id="arrowBlue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#2b6cb0"/>
+            </marker>
+            <marker id="arrowRed" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#c53030"/>
+            </marker>
+            <marker id="arrowGray" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+              <polygon points="0 0, 10 3.5, 0 7" fill="#718096"/>
+            </marker>
+          </defs>
+          <!-- Title -->
+          <text x="400" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">過濾泡泡與同溫層效應的運作機制</tspan>
+            <tspan class="lang-en">How Filter Bubbles and Echo Chambers Work</tspan>
+          </text>
+
+          <!-- Stage 1: Diverse Information -->
+          <text x="120" y="65" text-anchor="middle" font-size="12" font-weight="600" fill="#1a365d">
+            <tspan class="lang-zh">1. 多元資訊來源</tspan>
+            <tspan class="lang-en">1. Diverse Information</tspan>
+          </text>
+          <!-- Info dots -->
+          <circle cx="60" cy="100" r="10" fill="#2b6cb0" opacity="0.8"/>
+          <circle cx="90" cy="85" r="10" fill="#48bb78" opacity="0.8"/>
+          <circle cx="120" cy="105" r="10" fill="#ed8936" opacity="0.8"/>
+          <circle cx="150" cy="88" r="10" fill="#e53e3e" opacity="0.8"/>
+          <circle cx="75" cy="120" r="10" fill="#805ad5" opacity="0.8"/>
+          <circle cx="135" cy="125" r="10" fill="#38b2ac" opacity="0.8"/>
+          <circle cx="105" cy="140" r="10" fill="#d69e2e" opacity="0.8"/>
+          <text x="120" y="168" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">新聞、觀點、事實</tspan>
+            <tspan class="lang-en">News, opinions, facts</tspan>
+          </text>
+
+          <!-- Arrow to Algorithm -->
+          <line x1="180" y1="110" x2="265" y2="110" stroke="#718096" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+          <!-- Stage 2: Algorithm Filter -->
+          <rect x="275" y="65" width="130" height="90" rx="10" fill="#edf2f7" stroke="#1a365d" stroke-width="2"/>
+          <text x="340" y="95" text-anchor="middle" font-size="11" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">AI 演算法</tspan>
+            <tspan class="lang-en">AI Algorithm</tspan>
+          </text>
+          <text x="340" y="115" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">個人化推薦系統</tspan>
+            <tspan class="lang-en">Personalization Engine</tspan>
+          </text>
+          <text x="340" y="135" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">過濾、排序、推送</tspan>
+            <tspan class="lang-en">Filter, Rank, Push</tspan>
+          </text>
+
+          <!-- Stage 2 description -->
+          <rect x="275" y="160" width="130" height="35" rx="6" fill="none" stroke="#ed8936" stroke-width="1.5" stroke-dasharray="3,2" class="clickable"
+                onmouseover="showTooltip(event, '演算法根據你的點擊、按讚、停留時間等數據，自動決定你看到什麼內容。這個過程對用戶是不透明的。', 'The algorithm automatically decides what content you see based on your clicks, likes, dwell time, and other data. This process is opaque to the user.')"
+                onmouseout="hideTooltip()"/>
+          <text x="340" y="181" text-anchor="middle" font-size="9" fill="#ed8936">
+            <tspan class="lang-zh">如何篩選？</tspan>
+            <tspan class="lang-en">How does it filter?</tspan>
+          </text>
+
+          <!-- Arrows from Algorithm to User A and B -->
+          <line x1="405" y1="90" x2="500" y2="75" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrowBlue)"/>
+          <line x1="405" y1="130" x2="500" y2="145" stroke="#c53030" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+          <!-- Filter Bubble A (Blue) -->
+          <ellipse cx="600" cy="80" rx="140" ry="75" fill="url(#bubble1)" stroke="#2b6cb0" stroke-width="1.5" stroke-dasharray="5,3"/>
+          <text x="600" y="45" text-anchor="middle" font-size="11" font-weight="600" fill="#2b6cb0">
+            <tspan class="lang-zh">用戶 A 的過濾泡泡</tspan>
+            <tspan class="lang-en">User A's Filter Bubble</tspan>
+          </text>
+          <!-- Only blue/green dots -->
+          <circle cx="540" cy="75" r="8" fill="#2b6cb0" opacity="0.7"/>
+          <circle cx="570" cy="90" r="8" fill="#2b6cb0" opacity="0.6"/>
+          <circle cx="600" cy="70" r="8" fill="#48bb78" opacity="0.7"/>
+          <circle cx="630" cy="95" r="8" fill="#2b6cb0" opacity="0.5"/>
+          <circle cx="660" cy="75" r="8" fill="#48bb78" opacity="0.6"/>
+          <!-- Person icon A -->
+          <circle cx="600" cy="105" r="12" fill="none" stroke="#1a365d" stroke-width="2"/>
+          <circle cx="600" cy="99" r="4" fill="#1a365d"/>
+          <path d="M 590 117 Q 600 112 610 117" fill="none" stroke="#1a365d" stroke-width="2"/>
+
+          <!-- Filter Bubble B (Red) -->
+          <ellipse cx="600" cy="230" rx="140" ry="75" fill="url(#bubble2)" stroke="#c53030" stroke-width="1.5" stroke-dasharray="5,3"/>
+          <text x="600" y="195" text-anchor="middle" font-size="11" font-weight="600" fill="#c53030">
+            <tspan class="lang-zh">用戶 B 的過濾泡泡</tspan>
+            <tspan class="lang-en">User B's Filter Bubble</tspan>
+          </text>
+          <!-- Only red/orange dots -->
+          <circle cx="540" cy="230" r="8" fill="#e53e3e" opacity="0.7"/>
+          <circle cx="570" cy="245" r="8" fill="#ed8936" opacity="0.6"/>
+          <circle cx="600" cy="225" r="8" fill="#e53e3e" opacity="0.7"/>
+          <circle cx="630" cy="248" r="8" fill="#e53e3e" opacity="0.5"/>
+          <circle cx="660" cy="228" r="8" fill="#ed8936" opacity="0.6"/>
+          <!-- Person icon B -->
+          <circle cx="600" cy="258" r="12" fill="none" stroke="#c53030" stroke-width="2"/>
+          <circle cx="600" cy="252" r="4" fill="#c53030"/>
+          <path d="M 590 270 Q 600 265 610 270" fill="none" stroke="#c53030" stroke-width="2"/>
+
+          <!-- X mark between bubbles showing no communication -->
+          <text x="600" y="162" text-anchor="middle" font-size="22" font-weight="700" fill="#e53e3e">X</text>
+          <text x="600" y="178" text-anchor="middle" font-size="9" fill="#e53e3e">
+            <tspan class="lang-zh">對話斷裂</tspan>
+            <tspan class="lang-en">Dialogue broken</tspan>
+          </text>
+
+          <!-- Stage 4: Consequence -->
+          <rect x="50" y="230" width="220" height="80" rx="10" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5"/>
+          <text x="160" y="255" text-anchor="middle" font-size="11" font-weight="600" fill="#c53030">
+            <tspan class="lang-zh">後果：群體極化</tspan>
+            <tspan class="lang-en">Result: Group Polarization</tspan>
+          </text>
+          <text x="160" y="275" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">觀點越來越極端，共識不可能</tspan>
+            <tspan class="lang-en">Views become more extreme, consensus impossible</tspan>
+          </text>
+          <text x="160" y="295" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">民主審議的基礎遭到破壞</tspan>
+            <tspan class="lang-en">Foundation of democratic deliberation destroyed</tspan>
+          </text>
+
+          <!-- Feedback loop -->
+          <text x="400" y="340" text-anchor="middle" font-size="12" font-weight="600" fill="#1a365d">
+            <tspan class="lang-zh">反饋迴路</tspan>
+            <tspan class="lang-en">Feedback Loop</tspan>
+          </text>
+          <!-- Circular arrows -->
+          <path d="M 300 365 C 300 400, 500 400, 500 365" fill="none" stroke="#ed8936" stroke-width="2" marker-end="url(#arrowGray)"/>
+          <text x="400" y="395" text-anchor="middle" font-size="9" fill="#718096">
+            <tspan class="lang-zh">用戶點擊 → 演算法學習 → 更多同類內容 → 觀點強化 → 更多點擊...</tspan>
+            <tspan class="lang-en">User clicks → Algorithm learns → More similar content → Views reinforced → More clicks...</tspan>
+          </text>
+
+          <!-- Legend -->
+          <rect x="120" y="430" width="560" height="45" rx="8" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1"/>
+          <circle cx="165" cy="452" r="7" fill="#2b6cb0" opacity="0.7"/>
+          <circle cx="182" cy="452" r="7" fill="#48bb78" opacity="0.7"/>
+          <text x="200" y="457" font-size="9" fill="#718096">
+            <tspan class="lang-zh">= A 偏好的觀點</tspan>
+            <tspan class="lang-en">= Views A prefers</tspan>
+          </text>
+          <circle cx="365" cy="452" r="7" fill="#e53e3e" opacity="0.7"/>
+          <circle cx="382" cy="452" r="7" fill="#ed8936" opacity="0.7"/>
+          <text x="400" y="457" font-size="9" fill="#718096">
+            <tspan class="lang-zh">= B 偏好的觀點</tspan>
+            <tspan class="lang-en">= Views B prefers</tspan>
+          </text>
+          <text x="570" y="457" font-size="9" fill="#718096" font-style="italic">
+            <tspan class="lang-zh">（懸停查看更多）</tspan>
+            <tspan class="lang-en">(Hover for more)</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption"><span class="lang-zh">圖 4.2：過濾泡泡與同溫層效應的運作機制——AI演算法如何隔離不同觀點的公民</span><span class="lang-en">Figure 4.2: How filter bubbles and echo chambers work -- AI algorithms isolate citizens with different viewpoints</span></p>
+      </div>
+
+      <!-- Thinker: Pariser -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：伊萊·帕里瑟 (Eli Pariser, 1980-)</span><span class="lang-en">Thinker: Eli Pariser (1980-)</span></div>
+        <p><span class="lang-zh">帕里瑟是美國網路活動家和作家，他在2011年的著作《過濾泡泡》（<em>The Filter Bubble: What the Internet Is Hiding from You</em>）中首次提出「過濾泡泡」概念。他注意到，Google搜尋結果會因用戶而異——兩個人搜尋同一個詞，可能會得到完全不同的結果。他警告，這種看不見的演算法編輯正在創造一個「個人化的資訊宇宙」，在其中我們只看到我們已經同意的觀點。</span><span class="lang-en">Pariser is an American internet activist and author who first introduced the "filter bubble" concept in his 2011 book <em>The Filter Bubble: What the Internet Is Hiding from You</em>. He noticed that Google search results varied by user--two people searching for the same term might receive entirely different results. He warned that this invisible algorithmic editing was creating a "personalized information universe" in which we only see viewpoints we already agree with.</span></p>
+      </div>
+
+      <!-- Thinker: Sunstein -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：乘斯·桑斯坦 (Cass Sunstein, 1954-)</span><span class="lang-en">Thinker: Cass Sunstein (1954-)</span></div>
+        <p><span class="lang-zh">哈佛法學教授桑斯坦在《#Republic》等著作中分析了<strong>群體極化</strong>（group polarization）現象：當志同道合的人只與彼此交流時，他們的觀點會朝著更極端的方向移動。他認為，網路本來可以是促進跨群體對話的工具，但社群媒體的設計實際上加劇了極化。他主張，健康的民主需要「意外的遭遇」（unchosen encounters）——即不期然地接觸到不同的觀點。</span><span class="lang-en">Harvard law professor Sunstein, in works such as <em>#Republic</em>, analyzed the phenomenon of <strong>group polarization</strong>: when like-minded people communicate only with each other, their views shift toward more extreme positions. He argued that the internet could have been a tool for promoting cross-group dialogue, but social media design actually intensifies polarization. He advocates that healthy democracy needs "unchosen encounters"--unexpectedly encountering different viewpoints.</span></p>
+      </div>
+
+      <!-- Example: Everyday Filter Bubbles -->
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">生活實例：日常生活中的過濾泡泡</span><span class="lang-en">Real-World Example: Filter Bubbles in Daily Life</span></div>
+        <p><span class="lang-zh"><strong>Facebook動態消息：</strong>Facebook的演算法會根據你過去的互動（按讚、留言、分享），決定在你的動態消息中顯示哪些朋友的貼文。如果你經常與某些朋友互動，他們的內容就會更頻繁地出現，而其他朋友的聲音則逐漸消失。</span><span class="lang-en"><strong>Facebook News Feed:</strong> Facebook's algorithm decides which friends' posts appear in your news feed based on your past interactions (likes, comments, shares). If you frequently interact with certain friends, their content appears more often while other friends' voices gradually disappear.</span></p>
+        <p><span class="lang-zh"><strong>YouTube推薦：</strong>看了一個關於氣候變遷的影片後，YouTube可能會推薦更多同一立場的影片。如果你看了一個持懷疑態度的影片，推薦系統可能帶你進入一個充滿氣候否認論的「兔子洞」（rabbit hole）。</span><span class="lang-en"><strong>YouTube Recommendations:</strong> After watching a video about climate change, YouTube may recommend more videos from the same perspective. If you watched a skeptical video, the recommendation system might lead you down a "rabbit hole" of climate denial content.</span></p>
+        <p><span class="lang-zh"><strong>Google搜尋：</strong>同一個搜尋詞在不同用戶那裡可能產生不同的結果，因為Google會根據你的搜尋歷史、地理位置和瀏覽行為來個人化搜尋結果。</span><span class="lang-en"><strong>Google Search:</strong> The same search query may produce different results for different users, as Google personalizes search results based on your search history, geographic location, and browsing behavior.</span></p>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle"><span class="lang-zh">同溫層效應 vs. 過濾泡泡：有何不同？</span><span class="lang-en">Echo Chambers vs. Filter Bubbles: What's the Difference?</span></button>
+        <div class="collapsible-content">
+          <table class="styled-table">
+            <thead>
+              <tr>
+                <th><span class="lang-zh">特徵</span><span class="lang-en">Feature</span></th>
+                <th><span class="lang-zh">同溫層效應</span><span class="lang-en">Echo Chambers</span></th>
+                <th><span class="lang-zh">過濾泡泡</span><span class="lang-en">Filter Bubbles</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="lang-zh">成因</span><span class="lang-en">Cause</span></td>
+                <td><span class="lang-zh">人的自然傾向（確認偏誤）</span><span class="lang-en">Human natural tendency (confirmation bias)</span></td>
+                <td><span class="lang-zh">演算法的主動篩選</span><span class="lang-en">Active algorithmic filtering</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">自願性</span><span class="lang-en">Voluntariness</span></td>
+                <td><span class="lang-zh">部分自願（選擇同溫群體）</span><span class="lang-en">Partially voluntary (choosing like-minded groups)</span></td>
+                <td><span class="lang-zh">非自願（用戶不知情）</span><span class="lang-en">Involuntary (users unaware)</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">可見性</span><span class="lang-en">Visibility</span></td>
+                <td><span class="lang-zh">可被意識到</span><span class="lang-en">Can be recognized</span></td>
+                <td><span class="lang-zh">大多不可見</span><span class="lang-en">Mostly invisible</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">歷史</span><span class="lang-en">History</span></td>
+                <td><span class="lang-zh">古已有之（村莊、教會）</span><span class="lang-en">Has always existed (villages, churches)</span></td>
+                <td><span class="lang-zh">網路時代的新現象</span><span class="lang-en">New phenomenon of the internet age</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">主要驅動者</span><span class="lang-en">Primary driver</span></td>
+                <td><span class="lang-zh">社會心理學因素</span><span class="lang-en">Social psychology factors</span></td>
+                <td><span class="lang-zh">科技公司的商業模式</span><span class="lang-en">Tech companies' business models</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 3: Fake News and Post-Truth ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.3 假新聞、後真相與民主危機</span><span class="lang-en">4.3 Fake News, Post-Truth, and Democratic Crisis</span></h2>
+
+      <p><span class="lang-zh">過濾泡泡和同溫層效應不僅隔離了不同觀點的群體，還為<strong>假新聞</strong>（fake news）和<strong>虛假資訊</strong>（disinformation）的傳播創造了理想的溫床。當人們失去了共同的事實基礎，民主審議就失去了意義——我們進入了所謂的<strong>後真相</strong>（post-truth）時代。</span><span class="lang-en">Filter bubbles and echo chambers not only isolate groups with different viewpoints but also create ideal breeding grounds for the spread of <strong>fake news</strong> and <strong>disinformation</strong>. When people lose their shared factual basis, democratic deliberation loses its meaning--we enter the so-called <strong>post-truth</strong> era.</span></p>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">警示：AI驅動的虛假資訊威脅</span><span class="lang-en">Warning: AI-Driven Disinformation Threats</span></div>
+        <p><span class="lang-zh">AI技術使虛假資訊的創造和傳播達到了前所未有的規模和精細度。<strong>深偽技術</strong>（deepfakes）可以生成逼真的假影片和假音訊；<strong>大型語言模型</strong>可以大量產生看似可信的假文章；<strong>機器人軍團</strong>（bot armies）可以在社群媒體上模擬真人帳號，營造假的輿論風向。這些工具使得辨別真假變得極其困難，從根本上動搖了民主所需的知情決策基礎。</span><span class="lang-en">AI technology enables the creation and spread of disinformation at unprecedented scale and sophistication. <strong>Deepfakes</strong> can generate realistic fake videos and audio; <strong>large language models</strong> can produce massive quantities of seemingly credible fake articles; <strong>bot armies</strong> can simulate real accounts on social media, creating false public sentiment. These tools make distinguishing truth from falsehood extremely difficult, fundamentally undermining the informed decision-making basis that democracy requires.</span></p>
+      </div>
+
+      <h3><span class="lang-zh">微定向與政治操縱</span><span class="lang-en">Micro-Targeting and Political Manipulation</span></h3>
+
+      <p><span class="lang-zh"><strong>微定向</strong>（micro-targeting）指的是利用大數據和AI分析個人的心理特徵、政治傾向和行為模式，從而向特定個人投放量身定製的政治訊息。這種技術使得政治宣傳從「對所有人說同一件事」轉變為「對每個人說他想聽的話」。</span><span class="lang-en"><strong>Micro-targeting</strong> refers to using big data and AI to analyze individuals' psychological traits, political leanings, and behavioral patterns, then delivering customized political messages to specific individuals. This technology transforms political campaigning from "saying the same thing to everyone" to "telling each person what they want to hear."</span></p>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：劍橋分析公司醜聞 (Cambridge Analytica, 2018)</span><span class="lang-en">Case Study: Cambridge Analytica Scandal (2018)</span></div>
+        <p><span class="lang-zh"><strong>劍橋分析公司</strong>（Cambridge Analytica）是一家英國政治諮詢公司，在2016年美國總統大選和英國脫歐公投中扮演了關鍵角色。該公司通過Facebook上的一個性格測驗應用程式，未經同意收集了約<strong>8,700萬名用戶</strong>的個人資料。利用這些資料，劍橋分析公司建立了詳細的心理檔案，並針對個別選民推送精心設計的政治廣告。</span><span class="lang-en"><strong>Cambridge Analytica</strong> was a British political consulting firm that played a key role in the 2016 U.S. presidential election and the Brexit referendum. Through a personality quiz app on Facebook, the company harvested personal data from approximately <strong>87 million users</strong> without their consent. Using this data, Cambridge Analytica built detailed psychological profiles and delivered carefully crafted political ads to individual voters.</span></p>
+        <p><span class="lang-zh">這個案例揭示了幾個關鍵問題：(1) 個人資料如何被武器化用於政治目的；(2) 社群媒體平台在資料保護方面的失職；(3) 民主選舉如何被大規模資料操縱所扭曲。</span><span class="lang-en">This case revealed several key issues: (1) how personal data can be weaponized for political purposes; (2) social media platforms' failures in data protection; (3) how democratic elections can be distorted by large-scale data manipulation.</span></p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">生活實例：假新聞在通訊軟體中的傳播</span><span class="lang-en">Real-World Example: Fake News Spread via Messaging Apps</span></div>
+        <p><span class="lang-zh"><strong>WhatsApp與LINE的假資訊：</strong>在印度、巴西、台灣等地，通訊軟體成為假新聞傳播的主要管道。由於這些平台使用端到端加密，平台方難以監控和過濾虛假內容。假資訊在家族群組和朋友圈中被轉發，往往被接收者視為來自可信來源的資訊。在印度，WhatsApp上的假消息甚至引發了暴力私刑事件。</span><span class="lang-en"><strong>WhatsApp and LINE misinformation:</strong> In countries like India, Brazil, and Taiwan, messaging apps have become major channels for fake news dissemination. Because these platforms use end-to-end encryption, it is difficult for the platforms to monitor and filter false content. Fake information is forwarded in family groups and friend circles, often perceived by recipients as information from trusted sources. In India, fake news on WhatsApp has even triggered mob violence.</span></p>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">生活實例：政治廣告的微定向</span><span class="lang-en">Real-World Example: Micro-Targeted Political Ads</span></div>
+        <p><span class="lang-zh"><strong>Facebook政治廣告：</strong>在選舉期間，政治候選人可以利用Facebook的廣告系統，根據用戶的年齡、性別、地理位置、興趣愛好甚至政治傾向來投放廣告。例如，同一個候選人可能對環保人士強調氣候政策，對企業主強調減稅計畫，對退伍軍人強調國防承諾——即使這些訊息可能互相矛盾。選民看到的是一個「量身定製」的候選人形象，而非候選人的真實全貌。</span><span class="lang-en"><strong>Facebook political ads:</strong> During elections, political candidates can use Facebook's advertising system to target ads based on users' age, gender, location, interests, and even political leanings. For example, the same candidate might emphasize climate policy to environmentalists, tax cuts to business owners, and defense commitments to veterans--even if these messages contradict each other. Voters see a "tailored" image of the candidate rather than their true complete picture.</span></p>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 4: Totalitarianism and Machine Totalitarianism ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.4 極權主義與機器極權主義</span><span class="lang-en">4.4 Totalitarianism and Machine Totalitarianism</span></h2>
+
+      <p><span class="lang-zh">Coeckelbergh將討論從民主的當前威脅延伸到更極端的可能性：如果AI技術被濫用到極致，我們是否可能面臨一種新形式的極權主義——<strong>機器極權主義</strong>（machine totalitarianism）？要理解這個概念，我們需要先回顧極權主義的經典分析。</span><span class="lang-en">Coeckelbergh extends the discussion from current threats to democracy to more extreme possibilities: if AI technology is misused to its fullest extent, could we face a new form of totalitarianism--<strong>machine totalitarianism</strong>? To understand this concept, we need to first revisit classic analyses of totalitarianism.</span></p>
+
+      <!-- Thinker: Arendt -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：漢娜·鄂蘭 (Hannah Arendt, 1906-1975)</span><span class="lang-en">Thinker: Hannah Arendt (1906-1975)</span></div>
+        <p><span class="lang-zh">德裔美國政治哲學家鄂蘭在《極權主義的起源》（<em>The Origins of Totalitarianism</em>, 1951）中分析了納粹德國和史達林蘇聯的極權體制。她指出，極權主義不同於傳統的獨裁或暴政，它追求的是<strong>全面支配</strong>（total domination）——不僅控制人們的行為，還要控制他們的思想和感受。極權主義消除了<strong>公共領域和私人領域的區別</strong>，使得一切——包括最私密的想法——都成為國家控制的對象。</span><span class="lang-en">German-American political philosopher Arendt analyzed the totalitarian regimes of Nazi Germany and Stalinist Soviet Union in <em>The Origins of Totalitarianism</em> (1951). She argued that totalitarianism differs from traditional dictatorship or tyranny in that it seeks <strong>total domination</strong>--controlling not just people's behavior but also their thoughts and feelings. Totalitarianism eliminates the <strong>distinction between public and private realms</strong>, making everything--including the most intimate thoughts--a target of state control.</span></p>
+        <p><span class="lang-zh">鄂蘭強調，極權主義的關鍵工具包括：<strong>意識形態</strong>（一套不容質疑的全面性解釋體系）、<strong>恐怖</strong>（使人們相互隔離、不敢信任任何人）、以及<strong>孤立</strong>（摧毀人與人之間的連結，使個人無力抵抗）。</span><span class="lang-en">Arendt emphasized that key tools of totalitarianism include: <strong>ideology</strong> (a comprehensive explanatory system that cannot be questioned), <strong>terror</strong> (isolating people from one another, making them afraid to trust anyone), and <strong>atomization</strong> (destroying bonds between people, rendering individuals powerless to resist).</span></p>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">核心概念：機器極權主義 (Machine Totalitarianism)</span><span class="lang-en">Core Concept: Machine Totalitarianism</span></div>
+        <p><span class="lang-zh">Coeckelbergh提出的「機器極權主義」概念描述了一種由AI技術實現的新型全面控制。與傳統極權主義依靠秘密警察和告密者不同，機器極權主義通過<strong>數據收集</strong>、<strong>演算法監控</strong>和<strong>自動化決策</strong>來實現全面支配。在這種體制下，AI系統可以追蹤每個人的一舉一動、預測他們的行為、甚至在他們「違規」之前就予以干預。最可怕的是，這種控制可能以效率、安全或便利的名義進行，使人們在不知不覺中接受它。</span><span class="lang-en">Coeckelbergh's concept of "machine totalitarianism" describes a new form of total control enabled by AI technology. Unlike traditional totalitarianism that relied on secret police and informants, machine totalitarianism achieves total domination through <strong>data collection</strong>, <strong>algorithmic surveillance</strong>, and <strong>automated decision-making</strong>. Under such a regime, AI systems can track everyone's every move, predict their behavior, and even intervene before they "transgress." Most terrifying is that this control may be conducted in the name of efficiency, security, or convenience, leading people to accept it unwittingly.</span></p>
+      </div>
+
+      <!-- Diagram 3: Democracy to Machine Totalitarianism Spectrum -->
+      <div class="diagram-container">
+        <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Spectrum from Democracy to Machine Totalitarianism">
+          <defs>
+            <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#48bb78;stop-opacity:1"/>
+              <stop offset="35%" style="stop-color:#ed8936;stop-opacity:1"/>
+              <stop offset="65%" style="stop-color:#e53e3e;stop-opacity:1"/>
+              <stop offset="100%" style="stop-color:#1a202c;stop-opacity:1"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Title -->
+          <text x="400" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1a365d">
+            <tspan class="lang-zh">從民主到機器極權主義的光譜</tspan>
+            <tspan class="lang-en">Spectrum from Democracy to Machine Totalitarianism</tspan>
+          </text>
+
+          <!-- Main spectrum bar -->
+          <rect x="50" y="60" width="700" height="30" rx="15" fill="url(#spectrum)"/>
+
+          <!-- Markers on spectrum -->
+          <!-- Democracy -->
+          <line x1="100" y1="60" x2="100" y2="95" stroke="#276749" stroke-width="2"/>
+          <circle cx="100" cy="75" r="5" fill="white" stroke="#276749" stroke-width="2"/>
+
+          <!-- Soft Despotism -->
+          <line x1="310" y1="60" x2="310" y2="95" stroke="#975a16" stroke-width="2"/>
+          <circle cx="310" cy="75" r="5" fill="white" stroke="#975a16" stroke-width="2"/>
+
+          <!-- Algorithmic Governance -->
+          <line x1="500" y1="60" x2="500" y2="95" stroke="#c53030" stroke-width="2"/>
+          <circle cx="500" cy="75" r="5" fill="white" stroke="#c53030" stroke-width="2"/>
+
+          <!-- Machine Totalitarianism -->
+          <line x1="700" y1="60" x2="700" y2="95" stroke="#1a202c" stroke-width="2"/>
+          <circle cx="700" cy="75" r="5" fill="white" stroke="#1a202c" stroke-width="2"/>
+
+          <!-- Labels -->
+          <text x="100" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#276749">
+            <tspan class="lang-zh">民主</tspan>
+            <tspan class="lang-en">Democracy</tspan>
+          </text>
+          <text x="310" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#975a16">
+            <tspan class="lang-zh">溫和的專制</tspan>
+            <tspan class="lang-en">Soft Despotism</tspan>
+          </text>
+          <text x="500" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#c53030">
+            <tspan class="lang-zh">演算法治理</tspan>
+            <tspan class="lang-en">Algorithmic Gov.</tspan>
+          </text>
+          <text x="700" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#1a202c">
+            <tspan class="lang-zh">機器極權主義</tspan>
+            <tspan class="lang-en">Machine Totalitarianism</tspan>
+          </text>
+
+          <!-- Description boxes -->
+          <!-- Democracy box -->
+          <rect x="20" y="135" width="165" height="95" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '民主體制：公民享有自由權利，透過選舉和審議參與治理，政府權力受到限制和監督。', 'Democratic system: Citizens enjoy free rights, participate in governance through elections and deliberation, government power is limited and supervised.')"
+                onmouseout="hideTooltip()"/>
+          <text x="103" y="158" text-anchor="middle" font-size="9" fill="#276749">
+            <tspan class="lang-zh">公民自治</tspan>
+            <tspan class="lang-en">Self-governance</tspan>
+          </text>
+          <text x="103" y="175" text-anchor="middle" font-size="9" fill="#276749">
+            <tspan class="lang-zh">權利保障</tspan>
+            <tspan class="lang-en">Rights protection</tspan>
+          </text>
+          <text x="103" y="192" text-anchor="middle" font-size="9" fill="#276749">
+            <tspan class="lang-zh">公共審議</tspan>
+            <tspan class="lang-en">Public deliberation</tspan>
+          </text>
+          <text x="103" y="209" text-anchor="middle" font-size="9" fill="#276749">
+            <tspan class="lang-zh">透明問責</tspan>
+            <tspan class="lang-en">Transparency</tspan>
+          </text>
+
+          <!-- Soft Despotism box -->
+          <rect x="225" y="135" width="165" height="95" rx="8" fill="#fefcbf" stroke="#ed8936" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '托克維爾的溫和專制：政府以父愛式的關懷取代公民的自主性，人們自願放棄自由以換取舒適與便利。AI推薦系統和智慧家居正在創造這種依賴。', 'Tocqueville\'s soft despotism: Government replaces citizens\' autonomy with paternalistic care. People voluntarily surrender freedom in exchange for comfort and convenience. AI recommendation systems and smart homes are creating this dependency.')"
+                onmouseout="hideTooltip()"/>
+          <text x="308" y="158" text-anchor="middle" font-size="9" fill="#975a16">
+            <tspan class="lang-zh">父愛式控制</tspan>
+            <tspan class="lang-en">Paternalistic control</tspan>
+          </text>
+          <text x="308" y="175" text-anchor="middle" font-size="9" fill="#975a16">
+            <tspan class="lang-zh">以便利換自由</tspan>
+            <tspan class="lang-en">Trading freedom for ease</tspan>
+          </text>
+          <text x="308" y="192" text-anchor="middle" font-size="9" fill="#975a16">
+            <tspan class="lang-zh">公民被動化</tspan>
+            <tspan class="lang-en">Citizen passivity</tspan>
+          </text>
+          <text x="308" y="209" text-anchor="middle" font-size="9" fill="#975a16">
+            <tspan class="lang-zh">溫水煮青蛙</tspan>
+            <tspan class="lang-en">Boiling frog effect</tspan>
+          </text>
+
+          <!-- Algorithmic Governance box -->
+          <rect x="418" y="135" width="165" height="95" rx="8" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '演算法治理：以自動化系統取代人類判斷，用數據驅動的決策取代民主審議。社會信用系統是典型案例。效率提升但民主價值被犧牲。', 'Algorithmic governance: Replacing human judgment with automated systems and democratic deliberation with data-driven decisions. Social credit systems are a typical example. Efficiency increases but democratic values are sacrificed.')"
+                onmouseout="hideTooltip()"/>
+          <text x="500" y="158" text-anchor="middle" font-size="9" fill="#c53030">
+            <tspan class="lang-zh">自動化決策</tspan>
+            <tspan class="lang-en">Automated decisions</tspan>
+          </text>
+          <text x="500" y="175" text-anchor="middle" font-size="9" fill="#c53030">
+            <tspan class="lang-zh">數據取代審議</tspan>
+            <tspan class="lang-en">Data replaces deliberation</tspan>
+          </text>
+          <text x="500" y="192" text-anchor="middle" font-size="9" fill="#c53030">
+            <tspan class="lang-zh">行為評分系統</tspan>
+            <tspan class="lang-en">Behavioral scoring</tspan>
+          </text>
+          <text x="500" y="209" text-anchor="middle" font-size="9" fill="#c53030">
+            <tspan class="lang-zh">預測性執法</tspan>
+            <tspan class="lang-en">Predictive policing</tspan>
+          </text>
+
+          <!-- Machine Totalitarianism box -->
+          <rect x="615" y="135" width="165" height="95" rx="8" fill="#e2e8f0" stroke="#1a202c" stroke-width="1.5" class="clickable"
+                onmouseover="showTooltip(event, '機器極權主義：AI實現全面支配——追蹤一切行為、消除私人領域、預測並阻止異議、以效率之名消除政治多元性。公民成為系統的齒輪。', 'Machine totalitarianism: AI enables total domination — tracking all behavior, eliminating private space, predicting and preventing dissent, eliminating political pluralism in the name of efficiency. Citizens become cogs in the machine.')"
+                onmouseout="hideTooltip()"/>
+          <text x="698" y="158" text-anchor="middle" font-size="9" fill="#1a202c">
+            <tspan class="lang-zh">全面監控</tspan>
+            <tspan class="lang-en">Total surveillance</tspan>
+          </text>
+          <text x="698" y="175" text-anchor="middle" font-size="9" fill="#1a202c">
+            <tspan class="lang-zh">消除私人領域</tspan>
+            <tspan class="lang-en">No private realm</tspan>
+          </text>
+          <text x="698" y="192" text-anchor="middle" font-size="9" fill="#1a202c">
+            <tspan class="lang-zh">預測性壓制</tspan>
+            <tspan class="lang-en">Predictive suppression</tspan>
+          </text>
+          <text x="698" y="209" text-anchor="middle" font-size="9" fill="#1a202c">
+            <tspan class="lang-zh">消除政治多元</tspan>
+            <tspan class="lang-en">No political pluralism</tspan>
+          </text>
+
+          <!-- Arrow showing direction -->
+          <text x="400" y="260" text-anchor="middle" font-size="12" fill="#718096">
+            <tspan class="lang-zh">公民自主性遞減 →</tspan>
+            <tspan class="lang-en">Citizen Autonomy Decreasing →</tspan>
+          </text>
+          <text x="400" y="280" text-anchor="middle" font-size="12" fill="#718096">
+            <tspan class="lang-zh">← 國家/系統控制遞增</tspan>
+            <tspan class="lang-en">← State/System Control Increasing</tspan>
+          </text>
+
+          <!-- Key question -->
+          <rect x="150" y="300" width="500" height="65" rx="10" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5"/>
+          <text x="400" y="325" text-anchor="middle" font-size="12" font-weight="600" fill="#1a365d">
+            <tspan class="lang-zh">關鍵問題：我們現在處於光譜的哪個位置？</tspan>
+            <tspan class="lang-en">Key Question: Where are we on this spectrum now?</tspan>
+          </text>
+          <text x="400" y="348" text-anchor="middle" font-size="10" fill="#718096">
+            <tspan class="lang-zh">我們是否已經在不知不覺中從民主向溫和專制滑動？</tspan>
+            <tspan class="lang-en">Have we been unknowingly sliding from democracy toward soft despotism?</tspan>
+          </text>
+
+          <text x="400" y="390" text-anchor="middle" font-size="10" fill="#718096" font-style="italic">
+            <tspan class="lang-zh">（懸停方塊查看每個階段的詳細說明）</tspan>
+            <tspan class="lang-en">(Hover over boxes for detailed description of each stage)</tspan>
+          </text>
+        </svg>
+        <p class="diagram-caption"><span class="lang-zh">圖 4.3：從民主到機器極權主義的光譜——公民自主性的逐步喪失</span><span class="lang-en">Figure 4.3: Spectrum from democracy to machine totalitarianism -- the gradual loss of citizen autonomy</span></p>
+      </div>
+
+      <h3><span class="lang-zh">社會信用系統：演算法治理的實例</span><span class="lang-en">Social Credit Systems: An Example of Algorithmic Governance</span></h3>
+
+      <p><span class="lang-zh">中國的<strong>社會信用系統</strong>（Social Credit System）是目前最接近「機器極權主義」概念的實際案例。這套系統利用大數據和AI技術，追蹤公民的行為（從財務信用到交通違規、從社交媒體言論到購物習慣），並為每個人分配一個「信用分數」。高分者可以享受各種優待（如更容易取得貸款或出行許可），低分者則面臨各種限制（如被禁止搭飛機或火車、子女入學受限）。</span><span class="lang-en">China's <strong>Social Credit System</strong> is currently the closest real-world example to the concept of "machine totalitarianism." This system uses big data and AI technology to track citizens' behavior (from financial credit to traffic violations, from social media comments to shopping habits) and assigns each person a "credit score." Those with high scores enjoy various privileges (such as easier access to loans or travel permits), while those with low scores face various restrictions (such as being banned from flights or trains, or having their children's school enrollment restricted).</span></p>
+
+      <div class="warning-box">
+        <div class="warning-title"><span class="lang-zh">批判性思考：社會信用系統的民主問題</span><span class="lang-en">Critical Thinking: Democratic Problems with Social Credit Systems</span></div>
+        <p><span class="lang-zh">(1) <strong>缺乏透明度</strong>：公民不知道評分的確切標準是什麼；(2) <strong>缺乏申訴機制</strong>：被降分的公民難以挑戰系統的決定；(3) <strong>寒蟬效應</strong>（chilling effect）：人們因害怕降分而自我審查，不敢表達不同意見；(4) <strong>消除政治異議</strong>：批評政府可能導致分數降低，從而壓制政治多元性。</span><span class="lang-en">(1) <strong>Lack of transparency</strong>: Citizens don't know the exact scoring criteria; (2) <strong>No appeal mechanism</strong>: Citizens with lowered scores find it difficult to challenge the system's decisions; (3) <strong>Chilling effect</strong>: People self-censor out of fear of score reduction, afraid to express dissenting opinions; (4) <strong>Elimination of political dissent</strong>: Criticizing the government may lead to score reduction, thereby suppressing political pluralism.</span></p>
+      </div>
+
+      <!-- Thinker: Habermas -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：尤爾根·哈伯瑪斯 (Jurgen Habermas, 1929-)</span><span class="lang-en">Thinker: Jurgen Habermas (1929-)</span></div>
+        <p><span class="lang-zh">德國哲學家和社會學家哈伯瑪斯是法蘭克福學派的重要代表。他提出的<strong>公共領域</strong>（Offentlichkeit / public sphere）概念，描述了一個公民可以自由討論公共事務、形成公共意見的社會空間。在理想的公共領域中，溝通遵循<strong>理想言說情境</strong>（ideal speech situation）的原則：所有參與者都有平等的發言機會，論述的有效性取決於論點的力量而非權力或金錢。</span><span class="lang-en">German philosopher and sociologist Habermas is an important representative of the Frankfurt School. His concept of the <strong>public sphere</strong> (<em>Offentlichkeit</em>) describes a social space where citizens can freely discuss public affairs and form public opinion. In an ideal public sphere, communication follows the principles of the <strong>ideal speech situation</strong>: all participants have equal opportunities to speak, and the validity of discourse depends on the force of arguments rather than power or money.</span></p>
+        <p><span class="lang-zh"><strong>與AI的關聯：</strong>社群媒體曾被寄望能成為新的公共領域，但同溫層效應、假新聞和演算法操控使得這個期望落空。AI系統不遵循「最好的論點勝出」的原則，而是「最能抓住注意力的內容勝出」——這直接違反了哈伯瑪斯的溝通理性理想。</span><span class="lang-en"><strong>Connection to AI:</strong> Social media was once hoped to become a new public sphere, but echo chambers, fake news, and algorithmic manipulation have dashed this expectation. AI systems don't follow the principle of "the best argument wins" but rather "the most attention-grabbing content wins"--directly violating Habermas's ideal of communicative rationality.</span></p>
+      </div>
+
+      <!-- Thinker: Mouffe -->
+      <div class="thinker-box">
+        <div class="thinker-name"><span class="lang-zh">思想家：乘塔爾·穆芙 (Chantal Mouffe, 1943-)</span><span class="lang-en">Thinker: Chantal Mouffe (1943-)</span></div>
+        <p><span class="lang-zh">比利時政治理論家穆芙與其丈夫拉克勞（Ernesto Laclau）共同發展了<strong>競爭式民主</strong>（agonistic democracy）理論。穆芙批評哈伯瑪斯的審議民主過於理想化，忽視了政治的根本衝突性。她認為，政治的核心是<strong>權力鬥爭</strong>，而非理性對話。民主的目標不是消除衝突，而是為衝突提供合法的表達管道，將敵人（enemies）轉化為對手（adversaries）。</span><span class="lang-en">Belgian political theorist Mouffe, together with her husband Ernesto Laclau, developed the theory of <strong>agonistic democracy</strong>. Mouffe criticizes Habermas's deliberative democracy as overly idealistic, neglecting the fundamentally conflictual nature of politics. She argues that the core of politics is <strong>power struggle</strong>, not rational dialogue. Democracy's goal is not to eliminate conflict but to provide legitimate channels for its expression, transforming enemies into adversaries.</span></p>
+        <p><span class="lang-zh"><strong>與AI的關聯：</strong>從穆芙的觀點看，演算法驅動的極化之所以危險，不是因為它產生了衝突（衝突本身是民主的一部分），而是因為它將政治衝突扭曲為非理性的仇恨，使「對手」退化為「敵人」。</span><span class="lang-en"><strong>Connection to AI:</strong> From Mouffe's perspective, algorithm-driven polarization is dangerous not because it produces conflict (conflict itself is part of democracy) but because it distorts political conflict into irrational hatred, degrading "adversaries" back into "enemies."</span></p>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle"><span class="lang-zh">傳統極權主義 vs. 機器極權主義</span><span class="lang-en">Traditional Totalitarianism vs. Machine Totalitarianism</span></button>
+        <div class="collapsible-content">
+          <table class="styled-table">
+            <thead>
+              <tr>
+                <th><span class="lang-zh">面向</span><span class="lang-en">Dimension</span></th>
+                <th><span class="lang-zh">傳統極權主義</span><span class="lang-en">Traditional Totalitarianism</span></th>
+                <th><span class="lang-zh">機器極權主義</span><span class="lang-en">Machine Totalitarianism</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="lang-zh">控制工具</span><span class="lang-en">Tools of control</span></td>
+                <td><span class="lang-zh">秘密警察、告密者、宣傳機器</span><span class="lang-en">Secret police, informants, propaganda</span></td>
+                <td><span class="lang-zh">演算法、大數據、AI監控</span><span class="lang-en">Algorithms, big data, AI surveillance</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">控制方式</span><span class="lang-en">Mode of control</span></td>
+                <td><span class="lang-zh">恐怖與暴力威脅</span><span class="lang-en">Terror and violence</span></td>
+                <td><span class="lang-zh">便利與效率的誘惑</span><span class="lang-en">Allure of convenience and efficiency</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">可見性</span><span class="lang-en">Visibility</span></td>
+                <td><span class="lang-zh">明顯（人人知道受監控）</span><span class="lang-en">Obvious (everyone knows they're watched)</span></td>
+                <td><span class="lang-zh">隱蔽（融入日常技術）</span><span class="lang-en">Hidden (embedded in everyday tech)</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">人民反應</span><span class="lang-en">People's response</span></td>
+                <td><span class="lang-zh">恐懼、服從或秘密反抗</span><span class="lang-en">Fear, compliance, or secret resistance</span></td>
+                <td><span class="lang-zh">自願接受、甚至歡迎</span><span class="lang-en">Voluntary acceptance, even welcome</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">領導者</span><span class="lang-en">Leader</span></td>
+                <td><span class="lang-zh">獨裁者（希特勒、史達林）</span><span class="lang-en">Dictator (Hitler, Stalin)</span></td>
+                <td><span class="lang-zh">演算法系統（無人負責）</span><span class="lang-en">Algorithmic systems (no one accountable)</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-zh">抵抗可能性</span><span class="lang-en">Possibility of resistance</span></td>
+                <td><span class="lang-zh">可以推翻獨裁者</span><span class="lang-en">Can overthrow the dictator</span></td>
+                <td><span class="lang-zh">系統無處不在，難以抵抗</span><span class="lang-en">System is ubiquitous, hard to resist</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 5: Algorithmic Governance ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.5 演算法治理與民主的張力</span><span class="lang-en">4.5 Algorithmic Governance and Tensions with Democracy</span></h2>
+
+      <p><span class="lang-zh"><strong>演算法治理</strong>（algorithmic governance）指的是使用自動化系統來取代或輔助人類在治理領域的判斷和決策。從交通管理到刑事司法，從社會福利分配到稅務稽核，越來越多的政府職能正在被AI系統所承擔。這引發了一系列深刻的民主問題。</span><span class="lang-en"><strong>Algorithmic governance</strong> refers to the use of automated systems to replace or assist human judgment and decision-making in governance. From traffic management to criminal justice, from social welfare distribution to tax auditing, an increasing number of government functions are being taken over by AI systems. This raises a series of profound democratic questions.</span></p>
+
+      <div class="comparison-grid">
+        <div class="comparison-card">
+          <h4><span class="lang-zh">效率 vs. 正當程序</span><span class="lang-en">Efficiency vs. Due Process</span></h4>
+          <p><span class="lang-zh">AI系統可以更快速地處理案件，但可能犧牲了個案的公正審理。自動化決策是否符合正當程序的要求？被AI系統否決的個人是否有權要求人類重新審查？</span><span class="lang-en">AI systems can process cases more quickly, but may sacrifice fair individual consideration. Do automated decisions meet due process requirements? Do individuals denied by AI systems have the right to demand human review?</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">客觀性 vs. 偏見</span><span class="lang-en">Objectivity vs. Bias</span></h4>
+          <p><span class="lang-zh">AI系統被認為可以消除人類決策中的主觀偏見，但訓練數據中的歷史偏見可能被系統化地放大。這不是消除偏見，而是將偏見「洗白」為看似客觀的技術決定。</span><span class="lang-en">AI systems are thought to eliminate subjective bias in human decisions, but historical biases in training data may be systematically amplified. This doesn't eliminate bias but "launders" it into seemingly objective technical decisions.</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">透明度 vs. 複雜性</span><span class="lang-en">Transparency vs. Complexity</span></h4>
+          <p><span class="lang-zh">民主要求決策過程透明可理解，但深度學習等AI技術本質上是「黑箱」——即使是開發者也無法完全解釋系統為何做出特定決定。</span><span class="lang-en">Democracy requires decision-making processes to be transparent and understandable, but AI technologies like deep learning are inherently "black boxes"--even developers cannot fully explain why the system made a particular decision.</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">問責 vs. 自動化</span><span class="lang-en">Accountability vs. Automation</span></h4>
+          <p><span class="lang-zh">在民主體制中，官員需要對其決策負責。但當決策由AI系統做出時，責任落在誰身上？程式設計師？系統操作員？購買系統的政府官員？這種責任歸屬不清可能導致「責任真空」。</span><span class="lang-en">In democratic systems, officials must be accountable for their decisions. But when decisions are made by AI systems, who bears responsibility? The programmer? The system operator? The government official who purchased the system? This ambiguity may create a "responsibility vacuum."</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 6: Digital Democracy ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.6 數位民主的可能性</span><span class="lang-en">4.6 Digital Democracy Possibilities</span></h2>
+
+      <p><span class="lang-zh">儘管AI對民主構成了嚴峻挑戰，科技也為民主帶來了新的可能性。<strong>數位民主</strong>（digital democracy / e-democracy）涵蓋了利用資訊和通訊技術來增強民主參與和治理的各種嘗試。</span><span class="lang-en">Despite AI posing serious challenges to democracy, technology also brings new possibilities for democracy. <strong>Digital democracy</strong> (e-democracy) encompasses various attempts to use information and communication technologies to enhance democratic participation and governance.</span></p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">電子投票 (E-Voting)</span><span class="lang-en">E-Voting</span></div>
+          <p><span class="lang-zh">線上投票系統可以降低投票門檻，提高投票率，特別是對年輕人和行動不便者有益。但安全性和可驗證性是主要挑戰。愛沙尼亞自2005年起實施網路投票，是最成功的案例之一。</span><span class="lang-en">Online voting systems can lower barriers to voting and increase turnout, especially benefiting young people and those with mobility issues. However, security and verifiability are major challenges. Estonia has implemented internet voting since 2005, one of the most successful cases.</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">開放政府 (Open Government)</span><span class="lang-en">Open Government</span></div>
+          <p><span class="lang-zh">政府將數據公開，讓公民可以監督政府運作、追蹤預算支出、評估政策效果。開放資料（open data）運動使政府更加透明和可問責，但也需要公民具備數據素養才能有效利用這些資訊。</span><span class="lang-en">Governments make data publicly available so citizens can monitor government operations, track budget spending, and evaluate policy outcomes. The open data movement makes governments more transparent and accountable, but also requires citizens to have data literacy to effectively use this information.</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">公民科技 (Civic Tech)</span><span class="lang-en">Civic Tech</span></div>
+          <p><span class="lang-zh">利用科技促進公民參與的各種工具和平台。例如：線上請願平台（如change.org）、參與式預算工具、公民論壇和審議平台。台灣的vTaiwan和Join平台是國際知名的公民科技案例。</span><span class="lang-en">Various tools and platforms using technology to promote citizen engagement. Examples include: online petition platforms (like change.org), participatory budgeting tools, citizen forums and deliberation platforms. Taiwan's vTaiwan and Join platforms are internationally recognized civic tech examples.</span></p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label"><span class="lang-zh">流動式民主 (Liquid Democracy)</span><span class="lang-en">Liquid Democracy</span></div>
+          <p><span class="lang-zh">一種結合直接民主和代議民主的委託投票系統。公民可以選擇直接投票，也可以將自己的投票權委託給信任的人——而且這種委託是可撤銷的、依議題而定的。這種模式試圖在專業性和參與性之間取得平衡。</span><span class="lang-en">A delegative voting system combining direct and representative democracy. Citizens can choose to vote directly or delegate their voting power to someone they trust--and this delegation is revocable and issue-specific. This model attempts to balance expertise with participation.</span></p>
+        </div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title"><span class="lang-zh">案例：台灣的數位民主實驗</span><span class="lang-en">Case Study: Taiwan's Digital Democracy Experiment</span></div>
+        <p><span class="lang-zh">台灣在數位民主方面走在全球前列。<strong>vTaiwan</strong>平台使用Pol.is等工具，讓公民對政策議題進行線上討論和投票。值得注意的是，Pol.is的設計鼓勵用戶尋找共識而非加深分歧——它透過視覺化呈現意見群集，幫助人們識別跨群體的共同立場。前數位政委唐鳳推動的<strong>Join</strong>平台則讓公民可以直接向政府提出政策建議，超過一定門檻的提案必須獲得政府正式回應。</span><span class="lang-en">Taiwan is at the global forefront of digital democracy. The <strong>vTaiwan</strong> platform uses tools like Pol.is to let citizens discuss and vote on policy issues online. Notably, Pol.is is designed to encourage users to find consensus rather than deepen divisions--it visualizes opinion clusters to help people identify common ground across groups. The <strong>Join</strong> platform, promoted by former Digital Minister Audrey Tang, allows citizens to make policy suggestions directly to the government, and proposals reaching a certain threshold must receive a formal government response.</span></p>
+      </div>
+
+      <div class="collapsible">
+        <button class="collapsible-toggle"><span class="lang-zh">數位民主的侷限與挑戰</span><span class="lang-en">Limitations and Challenges of Digital Democracy</span></button>
+        <div class="collapsible-content">
+          <p><span class="lang-zh">數位民主雖然充滿希望，但也面臨諸多挑戰：</span><span class="lang-en">Despite its promise, digital democracy faces numerous challenges:</span></p>
+          <ul>
+            <li><span class="lang-zh"><strong>數位落差</strong>（digital divide）：不是所有公民都有平等的技術使用能力和上網條件，數位工具可能加劇而非減少參與不平等。</span><span class="lang-en"><strong>Digital divide</strong>: Not all citizens have equal technical ability and internet access; digital tools may exacerbate rather than reduce participation inequality.</span></li>
+            <li><span class="lang-zh"><strong>資訊過載</strong>：線上參與平台產生的大量討論可能導致資訊過載，使真正有價值的意見被淹沒。</span><span class="lang-en"><strong>Information overload</strong>: The massive discussions generated by online participation platforms may cause information overload, drowning out genuinely valuable opinions.</span></li>
+            <li><span class="lang-zh"><strong>安全與隱私</strong>：線上投票和參與系統面臨網路攻擊和資料外洩的風險。</span><span class="lang-en"><strong>Security and privacy</strong>: Online voting and participation systems face risks of cyberattacks and data breaches.</span></li>
+            <li><span class="lang-zh"><strong>操縱風險</strong>：數位平台同樣容易受到機器人帳號、假身分和協同操縱的影響。</span><span class="lang-en"><strong>Manipulation risks</strong>: Digital platforms are equally susceptible to bot accounts, fake identities, and coordinated manipulation.</span></li>
+            <li><span class="lang-zh"><strong>效率與民主的張力</strong>：追求效率的技術邏輯可能與民主審議的緩慢和不確定性相衝突。</span><span class="lang-en"><strong>Tension between efficiency and democracy</strong>: The technological logic of efficiency may conflict with the slowness and uncertainty of democratic deliberation.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SECTION 7: Synthesis ===== -->
+    <div class="content-card">
+      <h2><span class="lang-zh">4.7 綜合反思：守護民主的路徑</span><span class="lang-en">4.7 Synthesis: Paths to Safeguarding Democracy</span></h2>
+
+      <p><span class="lang-zh">Coeckelbergh在本章中呈現了一幅複雜的圖像：AI技術既可以成為民主的威脅，也可以成為民主的工具。關鍵在於我們如何設計、規範和使用這些技術。以下是幾個重要的反思方向：</span><span class="lang-en">Coeckelbergh presents a complex picture in this chapter: AI technology can be both a threat to and a tool for democracy. The key lies in how we design, regulate, and use these technologies. Here are several important directions for reflection:</span></p>
+
+      <div class="comparison-grid">
+        <div class="comparison-card">
+          <h4><span class="lang-zh">演算法透明與問責</span><span class="lang-en">Algorithmic Transparency and Accountability</span></h4>
+          <p><span class="lang-zh">要求科技公司公開演算法的運作邏輯，建立獨立的審計機制，讓公民了解影響他們資訊環境的演算法是如何運作的。</span><span class="lang-en">Requiring tech companies to disclose how their algorithms work, establishing independent audit mechanisms, and letting citizens understand the algorithms shaping their information environment.</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">媒體素養教育</span><span class="lang-en">Media Literacy Education</span></h4>
+          <p><span class="lang-zh">培養公民批判性地評估資訊來源、識別假新聞和操縱技術的能力。這是對抗同溫層效應和過濾泡泡的第一道防線。</span><span class="lang-en">Developing citizens' ability to critically evaluate information sources and identify fake news and manipulation techniques. This is the first line of defense against echo chambers and filter bubbles.</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">民主化的技術設計</span><span class="lang-en">Democratic Technology Design</span></h4>
+          <p><span class="lang-zh">將民主價值嵌入技術設計之中。例如，設計鼓勵多元觀點接觸的推薦系統，而非只追求用戶黏著度的演算法。</span><span class="lang-en">Embedding democratic values in technology design. For example, designing recommendation systems that encourage exposure to diverse viewpoints rather than algorithms that only maximize user engagement.</span></p>
+        </div>
+        <div class="comparison-card">
+          <h4><span class="lang-zh">法律與制度規範</span><span class="lang-en">Legal and Institutional Regulation</span></h4>
+          <p><span class="lang-zh">制定針對AI在政治領域使用的法律規範，如限制政治微定向、要求政治廣告透明、禁止機器人帳號等。歐盟的《數位服務法》是一個重要的起步。</span><span class="lang-en">Establishing legal regulations for AI use in the political domain, such as limiting political micro-targeting, requiring transparency in political advertising, and prohibiting bot accounts. The EU's Digital Services Act is an important first step.</span></p>
+        </div>
+      </div>
+
+      <div class="concept-box">
+        <div class="concept-title"><span class="lang-zh">本章核心洞見</span><span class="lang-en">Core Insight of This Chapter</span></div>
+        <p><span class="lang-zh">民主不僅僅是一種投票制度——它是一整套關於公共領域、理性審議、多元觀點和公民自主性的價值體系。AI技術正在從多個維度挑戰這些價值：同溫層效應破壞了公共對話，假新聞破壞了共同事實基礎，微定向破壞了知情決策，而全面監控則威脅著從民主滑向機器極權主義。然而，同樣的技術也可以被用來增強民主參與——前提是我們有意識地選擇這條路。<strong>技術的政治影響不是命中注定的，而是取決於我們的政治選擇。</strong></span><span class="lang-en">Democracy is not just a voting system--it is a complete set of values concerning the public sphere, rational deliberation, pluralism, and citizen autonomy. AI technology is challenging these values on multiple dimensions: echo chambers destroy public dialogue, fake news destroys shared factual foundations, micro-targeting destroys informed decision-making, and total surveillance threatens a slide from democracy toward machine totalitarianism. However, the same technology can also be used to enhance democratic participation--provided we consciously choose this path. <strong>The political impact of technology is not predetermined but depends on our political choices.</strong></span></p>
+      </div>
+    </div>
+
+    <!-- ===== QUIZ SECTION ===== -->
+    <div class="quiz-section">
+      <h2><span class="lang-zh">隨堂測驗</span><span class="lang-en">Chapter Quiz</span></h2>
+      <p class="quiz-progress"><span class="lang-zh">測試你對本章內容的理解</span><span class="lang-en">Test your understanding of this chapter</span></p>
+      <div id="quiz-container"></div>
+    </div>
+
+    <!-- Chapter Navigation -->
+    <nav class="chapter-nav">
+      <a href="ch3-equality-justice.html"><span class="lang-zh">← 上一章：平等與正義</span><span class="lang-en">← Previous: Equality and Justice</span></a>
+      <a href="ch5-power.html"><span class="lang-zh">下一章：權力 →</span><span class="lang-en">Next: Power →</span></a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="lang-zh">本教材僅供教學使用，內容基於 Mark Coeckelbergh 原著整理</p>
+      <p class="lang-en">This material is for educational use only, based on the original work by Mark Coeckelbergh</p>
+      <p class="copyright" style="margin-top: 0.5rem;">&copy; 2025 葉欲禾 (Gary Yu-Ho Yeh). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+window.quizQuestions = [
+  {
+    question_zh: "「民主」（democracy）一詞的希臘文字面意義是什麼？",
+    question_en: "What is the literal meaning of the Greek word 'democracy'?",
+    options: [
+      { zh: "多數統治", en: "Majority rule" },
+      { zh: "人民的統治", en: "Rule by the people" },
+      { zh: "法律的統治", en: "Rule of law" },
+      { zh: "智者的統治", en: "Rule by the wise" }
+    ],
+    correct: 1,
+    explanation_zh: "Democracy 來自希臘文 demos（人民）和 kratos（統治），字面意義為「人民的統治」。",
+    explanation_en: "Democracy comes from the Greek words demos (people) and kratos (rule), literally meaning 'rule by the people.'"
+  },
+  {
+    question_zh: "哈伯瑪斯的審議民主理論強調什麼是民主正當性的基礎？",
+    question_en: "According to Habermas's theory of deliberative democracy, what is the basis of democratic legitimacy?",
+    options: [
+      { zh: "多數人的意志", en: "The will of the majority" },
+      { zh: "自由平等條件下的理性論述", en: "Rational discourse under conditions of freedom and equality" },
+      { zh: "領導者的智慧", en: "The wisdom of leaders" },
+      { zh: "傳統和習俗", en: "Tradition and custom" }
+    ],
+    correct: 1,
+    explanation_zh: "哈伯瑪斯認為，民主的正當性來自於在自由平等條件下進行的理性論述（溝通行動），而非單純的多數決。",
+    explanation_en: "Habermas argues that democratic legitimacy comes from rational discourse (communicative action) conducted under conditions of freedom and equality, not simply majority rule."
+  },
+  {
+    question_zh: "穆芙的競爭式民主理論認為政治衝突應該如何處理？",
+    question_en: "How does Mouffe's agonistic democracy theory propose political conflict should be handled?",
+    options: [
+      { zh: "透過理性對話消除衝突", en: "Eliminating conflict through rational dialogue" },
+      { zh: "將敵人轉化為對手，為衝突提供合法管道", en: "Transforming enemies into adversaries and providing legitimate channels for conflict" },
+      { zh: "由權威人士裁決", en: "Having authority figures adjudicate" },
+      { zh: "避免政治參與", en: "Avoiding political participation" }
+    ],
+    correct: 1,
+    explanation_zh: "穆芙認為衝突是民主的固有特徵，民主的目標不是消除衝突，而是將「敵人」轉化為「對手」，為政治衝突提供合法的表達管道。",
+    explanation_en: "Mouffe argues that conflict is inherent to democracy. The goal of democracy is not to eliminate conflict but to transform 'enemies' into 'adversaries,' providing legitimate channels for political conflict."
+  },
+  {
+    question_zh: "「過濾泡泡」（filter bubble）這個概念是由誰提出的？",
+    question_en: "Who coined the concept of 'filter bubble'?",
+    options: [
+      { zh: "凱斯·桑斯坦 (Cass Sunstein)", en: "Cass Sunstein" },
+      { zh: "伊萊·帕里瑟 (Eli Pariser)", en: "Eli Pariser" },
+      { zh: "漢娜·鄂蘭 (Hannah Arendt)", en: "Hannah Arendt" },
+      { zh: "尤爾根·哈伯瑪斯 (Jurgen Habermas)", en: "Jurgen Habermas" }
+    ],
+    correct: 1,
+    explanation_zh: "帕里瑟（Eli Pariser）在2011年的著作《過濾泡泡》中首次提出這個概念，描述了演算法個人化所創造的資訊孤島。",
+    explanation_en: "Eli Pariser first introduced this concept in his 2011 book 'The Filter Bubble,' describing the information silos created by algorithmic personalization."
+  },
+  {
+    question_zh: "同溫層效應（echo chamber）和過濾泡泡（filter bubble）的主要區別是什麼？",
+    question_en: "What is the main difference between echo chambers and filter bubbles?",
+    options: [
+      { zh: "同溫層效應只在網路上發生，過濾泡泡只在現實中發生", en: "Echo chambers only occur online, filter bubbles only occur in reality" },
+      { zh: "同溫層效應部分出於個人選擇，過濾泡泡是由演算法主動建構", en: "Echo chambers are partly a personal choice, filter bubbles are actively constructed by algorithms" },
+      { zh: "兩者沒有區別，只是不同的名稱", en: "There is no difference, they are just different names for the same thing" },
+      { zh: "同溫層效應比過濾泡泡更危險", en: "Echo chambers are more dangerous than filter bubbles" }
+    ],
+    correct: 1,
+    explanation_zh: "同溫層效應部分源自人的自然傾向（確認偏誤），是半自願的；過濾泡泡則是由演算法主動篩選建構的，用戶往往不知情。",
+    explanation_en: "Echo chambers partly stem from natural human tendencies (confirmation bias) and are semi-voluntary; filter bubbles are actively constructed by algorithmic filtering, often without users' awareness."
+  },
+  {
+    question_zh: "劍橋分析公司醜聞揭露了什麼核心問題？",
+    question_en: "What core issue did the Cambridge Analytica scandal reveal?",
+    options: [
+      { zh: "社群媒體的廣告收費太高", en: "Social media advertising is too expensive" },
+      { zh: "個人資料被武器化用於政治操縱", en: "Personal data was weaponized for political manipulation" },
+      { zh: "Facebook的股價被高估", en: "Facebook's stock price was overvalued" },
+      { zh: "英國脫歐是正確的決定", en: "Brexit was the right decision" }
+    ],
+    correct: 1,
+    explanation_zh: "劍橋分析公司未經同意收集了約8,700萬Facebook用戶的資料，建立心理檔案並用於微定向政治廣告，揭示了個人資料如何被武器化用於操縱選舉。",
+    explanation_en: "Cambridge Analytica harvested data from approximately 87 million Facebook users without consent, built psychological profiles, and used them for micro-targeted political ads, revealing how personal data can be weaponized to manipulate elections."
+  },
+  {
+    question_zh: "漢娜·鄂蘭認為極權主義的核心特徵是什麼？",
+    question_en: "According to Hannah Arendt, what is the core feature of totalitarianism?",
+    options: [
+      { zh: "經濟控制", en: "Economic control" },
+      { zh: "全面支配，消除公共與私人領域的區別", en: "Total domination, eliminating the distinction between public and private realms" },
+      { zh: "軍事獨裁", en: "Military dictatorship" },
+      { zh: "宗教狂熱", en: "Religious fanaticism" }
+    ],
+    correct: 1,
+    explanation_zh: "鄂蘭指出，極權主義追求全面支配，不僅控制行為還要控制思想和感受，消除公共領域和私人領域的區別，使一切都成為國家控制的對象。",
+    explanation_en: "Arendt pointed out that totalitarianism seeks total domination, controlling not just behavior but thoughts and feelings, eliminating the distinction between public and private realms, making everything a target of state control."
+  },
+  {
+    question_zh: "托克維爾的「溫和的專制」（soft despotism）概念描述了什麼？",
+    question_en: "What does Tocqueville's concept of 'soft despotism' describe?",
+    options: [
+      { zh: "暴力統治的溫和版本", en: "A mild version of violent rule" },
+      { zh: "政府以父愛式關懷取代公民自主性，使人民被動依賴", en: "Government replacing citizen autonomy with paternalistic care, making people passive and dependent" },
+      { zh: "軍事統治的過渡期", en: "A transitional period of military rule" },
+      { zh: "共產主義社會的特徵", en: "A feature of communist society" }
+    ],
+    correct: 1,
+    explanation_zh: "托克維爾的「溫和的專制」描述了一種溫和但無所不在的控制：政府像慈父般照顧一切，但最終使公民喪失自主思考和行動的能力。Coeckelbergh用此概念類比AI系統以便利為名削弱公民自主性。",
+    explanation_en: "Tocqueville's 'soft despotism' describes a gentle but all-encompassing control: government cares for everything like a benevolent father, but ultimately renders citizens incapable of autonomous thought and action. Coeckelbergh uses this concept as an analogy for how AI systems undermine citizen autonomy in the name of convenience."
+  },
+  {
+    question_zh: "「機器極權主義」與傳統極權主義的關鍵區別是什麼？",
+    question_en: "What is the key difference between 'machine totalitarianism' and traditional totalitarianism?",
+    options: [
+      { zh: "機器極權主義使用暴力，傳統極權主義不使用", en: "Machine totalitarianism uses violence, traditional totalitarianism does not" },
+      { zh: "機器極權主義透過便利和效率的誘惑實現控制，人民可能自願接受", en: "Machine totalitarianism achieves control through the allure of convenience and efficiency; people may accept it voluntarily" },
+      { zh: "機器極權主義只存在於小國", en: "Machine totalitarianism only exists in small countries" },
+      { zh: "兩者沒有本質區別", en: "There is no essential difference between the two" }
+    ],
+    correct: 1,
+    explanation_zh: "傳統極權主義主要透過恐怖和暴力威脅來控制，人們出於恐懼而服從；機器極權主義則透過便利、效率和安全的誘惑來實現控制，人們可能自願甚至歡迎這種控制，使其更難被察覺和抵抗。",
+    explanation_en: "Traditional totalitarianism controls primarily through terror and violence, with people obeying out of fear; machine totalitarianism achieves control through the allure of convenience, efficiency, and security, with people potentially accepting or even welcoming this control, making it harder to detect and resist."
+  },
+  {
+    question_zh: "中國的社會信用系統引發了哪些民主問題？",
+    question_en: "What democratic issues does China's Social Credit System raise?",
+    options: [
+      { zh: "系統運行速度太慢", en: "The system runs too slowly" },
+      { zh: "缺乏透明度、缺乏申訴機制、產生寒蟬效應", en: "Lack of transparency, no appeal mechanism, and chilling effect" },
+      { zh: "系統太昂貴", en: "The system is too expensive" },
+      { zh: "只對犯罪分子有效", en: "It is only effective for criminals" }
+    ],
+    correct: 1,
+    explanation_zh: "社會信用系統的民主問題包括：評分標準不透明、缺乏有效的申訴機制、產生寒蟬效應使人們自我審查、以及可能被用來壓制政治異議。",
+    explanation_en: "Democratic issues with the social credit system include: opaque scoring criteria, lack of effective appeal mechanisms, chilling effect causing self-censorship, and potential use to suppress political dissent."
+  },
+  {
+    question_zh: "桑斯坦認為健康的民主需要什麼？",
+    question_en: "What does Sunstein believe healthy democracy needs?",
+    options: [
+      { zh: "更多個人化推薦", en: "More personalized recommendations" },
+      { zh: "意外的遭遇——不期然地接觸不同觀點", en: "Unchosen encounters -- unexpectedly encountering different viewpoints" },
+      { zh: "更嚴格的資訊審查", en: "Stricter information censorship" },
+      { zh: "限制上網時間", en: "Limiting internet usage time" }
+    ],
+    correct: 1,
+    explanation_zh: "桑斯坦主張健康的民主需要「意外的遭遇」（unchosen encounters），即公民應不期然地接觸到不同的觀點和資訊，而非被困在同溫層中只聽到自己認同的聲音。",
+    explanation_en: "Sunstein argues that healthy democracy needs 'unchosen encounters,' meaning citizens should unexpectedly encounter different viewpoints and information, rather than being trapped in echo chambers hearing only voices they agree with."
+  },
+  {
+    question_zh: "「微定向」（micro-targeting）在政治中的問題是什麼？",
+    question_en: "What is the problem with 'micro-targeting' in politics?",
+    options: [
+      { zh: "廣告成本太高", en: "Advertising costs are too high" },
+      { zh: "候選人對不同選民說不同的話，選民無法看到候選人的真實全貌", en: "Candidates tell different voters different things; voters cannot see the candidate's true complete picture" },
+      { zh: "技術太複雜，候選人無法使用", en: "The technology is too complex for candidates to use" },
+      { zh: "只對年輕選民有效", en: "It is only effective for young voters" }
+    ],
+    correct: 1,
+    explanation_zh: "微定向的問題在於，候選人可以根據每個選民的心理特徵投放量身定製的政治訊息，甚至對不同群體說互相矛盾的話。選民看到的是一個「客製化」的候選人形象，而非真實全貌。",
+    explanation_en: "The problem with micro-targeting is that candidates can deliver customized political messages based on each voter's psychological profile, even making contradictory claims to different groups. Voters see a 'customized' image of the candidate rather than the true complete picture."
+  },
+  {
+    question_zh: "演算法治理面臨的核心民主問題之一是什麼？",
+    question_en: "What is one core democratic problem facing algorithmic governance?",
+    options: [
+      { zh: "演算法運行速度太快", en: "Algorithms run too fast" },
+      { zh: "AI決策是「黑箱」，缺乏透明度，且責任歸屬不清", en: "AI decisions are 'black boxes' lacking transparency, and accountability is unclear" },
+      { zh: "演算法只能處理簡單問題", en: "Algorithms can only handle simple problems" },
+      { zh: "政府官員不懂技術", en: "Government officials don't understand technology" }
+    ],
+    correct: 1,
+    explanation_zh: "演算法治理的核心民主問題包括：深度學習等AI技術本質上是「黑箱」，難以解釋決策邏輯；當AI做出錯誤決策時，責任歸屬不清（程式設計師？操作員？政府官員？），形成「責任真空」。",
+    explanation_en: "Core democratic issues with algorithmic governance include: deep learning AI technologies are inherently 'black boxes' with difficult-to-explain decision logic; when AI makes wrong decisions, accountability is unclear (programmer? operator? government official?), creating a 'responsibility vacuum.'"
+  },
+  {
+    question_zh: "「流動式民主」（liquid democracy）的特點是什麼？",
+    question_en: "What characterizes 'liquid democracy'?",
+    options: [
+      { zh: "只在網路上進行的投票", en: "Voting that only takes place online" },
+      { zh: "公民可以直接投票或將投票權委託給信任的人，且委託可撤銷、依議題而定", en: "Citizens can vote directly or delegate their voting power to someone trusted, with revocable and issue-specific delegation" },
+      { zh: "國家不設固定的領導人", en: "No fixed leader for the country" },
+      { zh: "每天都進行全民投票", en: "National votes are held every day" }
+    ],
+    correct: 1,
+    explanation_zh: "流動式民主結合了直接民主和代議民主：公民可以選擇直接投票，也可以按議題將投票權委託給信任的人，而且這種委託是可以隨時撤銷的。",
+    explanation_en: "Liquid democracy combines direct and representative democracy: citizens can choose to vote directly or delegate their voting power to a trusted person on a per-issue basis, and this delegation can be revoked at any time."
+  },
+  {
+    question_zh: "Coeckelbergh在本章的核心主張是什麼？",
+    question_en: "What is Coeckelbergh's core argument in this chapter?",
+    options: [
+      { zh: "AI技術必然會摧毀民主", en: "AI technology will inevitably destroy democracy" },
+      { zh: "技術的政治影響不是命中注定的，而是取決於我們的政治選擇", en: "The political impact of technology is not predetermined but depends on our political choices" },
+      { zh: "我們應該全面禁止AI", en: "We should completely ban AI" },
+      { zh: "民主制度已經過時", en: "Democratic systems are already outdated" }
+    ],
+    correct: 1,
+    explanation_zh: "Coeckelbergh強調，AI技術既可以威脅民主（同溫層、假新聞、機器極權主義），也可以增強民主（數位民主工具）。關鍵在於我們做出什麼政治選擇——技術的影響取決於我們如何設計、規範和使用它。",
+    explanation_en: "Coeckelbergh emphasizes that AI technology can both threaten democracy (echo chambers, fake news, machine totalitarianism) and enhance it (digital democracy tools). The key lies in what political choices we make -- the impact of technology depends on how we design, regulate, and use it."
+  }
+];
+  </script>
+</body>
+</html>
